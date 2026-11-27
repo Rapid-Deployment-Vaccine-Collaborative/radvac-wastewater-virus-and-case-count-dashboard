@@ -1,0 +1,68 @@
+{
+  "audit_date": "2026-10-04",
+  "raw_unique_sites": 2038,
+  "current_map_unique_sites": 1907,
+  "current_map_site_pathogen_rows": 3395,
+  "by_country": {
+    "US": {
+      "raw_sites": 1828,
+      "mapped_sites": 1820,
+      "raw_coordinates": 0,
+      "metadata_conflicts": 28,
+      "latest_metadata_ties": 0,
+      "raw_by_pathogen": {
+        "sars_cov_2": 1816,
+        "influenza_a": 1350
+      },
+      "mapped_by_pathogen": {
+        "sars_cov_2": 1808,
+        "influenza_a": 1344
+      }
+    },
+    "NZ": {
+      "raw_sites": 135,
+      "mapped_sites": 12,
+      "raw_coordinates": 12,
+      "metadata_conflicts": 0,
+      "latest_metadata_ties": 0,
+      "raw_by_pathogen": {
+        "sars_cov_2": 135
+      },
+      "mapped_by_pathogen": {
+        "sars_cov_2": 12
+      }
+    },
+    "CA": {
+      "raw_sites": 75,
+      "mapped_sites": 75,
+      "raw_coordinates": 0,
+      "metadata_conflicts": 0,
+      "latest_metadata_ties": 0,
+      "raw_by_pathogen": {
+        "influenza_a": 52,
+        "influenza_b": 52,
+        "rsv": 52,
+        "sars_cov_2": 75
+      },
+      "mapped_by_pathogen": {
+        "influenza_a": 52,
+        "influenza_b": 52,
+        "rsv": 52,
+        "sars_cov_2": 75
+      }
+    }
+  },
+  "nz": {
+    "resolved": 135,
+    "currently_in_metadata": 12,
+    "coordinate_conflicts": 4,
+    "excluded_invalid_revisions": [
+      "27ed70446cea159ab550d11b6b49a48406d5ce04"
+    ]
+  },
+  "us": {
+    "county": 1689,
+    "multi_county": 119,
+    "unresolved": 20
+  }
+}

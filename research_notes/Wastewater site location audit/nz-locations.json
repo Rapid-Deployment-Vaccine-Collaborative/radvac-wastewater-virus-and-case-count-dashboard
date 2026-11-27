@@ -1,0 +1,3393 @@
+[
+  {
+    "site_id": "esr_nz:AU_ArmyBay",
+    "site_name": "Army Bay",
+    "currently_mapped": false,
+    "latest_date": "2023-04-16",
+    "lat": -36.599255,
+    "lon": 174.818359,
+    "admin1": "Auckland",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -36.599255,
+        "lon": 174.818359
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:AU_Beachlands",
+    "site_name": "Beachlands",
+    "currently_mapped": false,
+    "latest_date": "2023-06-11",
+    "lat": -36.913914,
+    "lon": 175.026276,
+    "admin1": "Auckland",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -36.913914,
+        "lon": 175.026276
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:AU_Central",
+    "site_name": "Auckland Central",
+    "currently_mapped": true,
+    "latest_date": "2026-09-20",
+    "lat": -36.953251,
+    "lon": 174.777333,
+    "admin1": "Auckland",
+    "sha": "55bdc006d016e418ddd7e782cfcb701a2485aca0",
+    "source_revision_date": "2025-03-20T03:05:11Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/55bdc006d016e418ddd7e782cfcb701a2485aca0/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": true,
+    "historical_coordinate_variants": [
+      {
+        "lat": -36.953251,
+        "lon": 174.777333
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:AU_ClarksBeach",
+    "site_name": "Clarks Beach",
+    "currently_mapped": false,
+    "latest_date": "2022-10-02",
+    "lat": -37.142021,
+    "lon": 174.69751,
+    "admin1": "Auckland",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -37.142021,
+        "lon": 174.69751
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:AU_Eastern",
+    "site_name": "Auckland East",
+    "currently_mapped": true,
+    "latest_date": "2026-09-20",
+    "lat": -36.964212,
+    "lon": 174.780127,
+    "admin1": "Auckland",
+    "sha": "55bdc006d016e418ddd7e782cfcb701a2485aca0",
+    "source_revision_date": "2025-03-20T03:05:11Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/55bdc006d016e418ddd7e782cfcb701a2485aca0/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": true,
+    "historical_coordinate_variants": [
+      {
+        "lat": -36.964212,
+        "lon": 174.780127
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:AU_Helensville",
+    "site_name": "Helensville",
+    "currently_mapped": false,
+    "latest_date": "2023-04-16",
+    "lat": -36.659721,
+    "lon": 174.442947,
+    "admin1": "Auckland",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -36.659721,
+        "lon": 174.442947
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:AU_KawakawaBay",
+    "site_name": "Kawakawa Bay",
+    "currently_mapped": false,
+    "latest_date": "2023-04-16",
+    "lat": -36.960484,
+    "lon": 175.172714,
+    "admin1": "Auckland",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -36.960484,
+        "lon": 175.172714
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:AU_Kingseat",
+    "site_name": "Kingseat",
+    "currently_mapped": false,
+    "latest_date": "2022-08-07",
+    "lat": -37.121754,
+    "lon": 174.794144,
+    "admin1": "Auckland",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -37.121754,
+        "lon": 174.794144
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:AU_Mangere",
+    "site_name": "Auckland (Combined)",
+    "currently_mapped": false,
+    "latest_date": "2026-09-20",
+    "lat": -36.965011,
+    "lon": 174.777565,
+    "admin1": "Auckland",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -36.965011,
+        "lon": 174.777565
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:AU_Omaha",
+    "site_name": "Omaha",
+    "currently_mapped": false,
+    "latest_date": "2022-11-06",
+    "lat": -36.35371,
+    "lon": 174.747467,
+    "admin1": "Auckland",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -36.35371,
+        "lon": 174.747467
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:AU_Pukekohe",
+    "site_name": "Pukekohe",
+    "currently_mapped": false,
+    "latest_date": "2024-06-30",
+    "lat": -37.264019,
+    "lon": 174.914917,
+    "admin1": "Auckland",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -37.264019,
+        "lon": 174.914917
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:AU_Rosedale",
+    "site_name": "North Shore",
+    "currently_mapped": true,
+    "latest_date": "2026-09-20",
+    "lat": -36.749115,
+    "lon": 174.71579,
+    "admin1": "Auckland",
+    "sha": "55bdc006d016e418ddd7e782cfcb701a2485aca0",
+    "source_revision_date": "2025-03-20T03:05:11Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/55bdc006d016e418ddd7e782cfcb701a2485aca0/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": true,
+    "historical_coordinate_variants": [
+      {
+        "lat": -36.749115,
+        "lon": 174.71579
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:AU_SnellsAlgies",
+    "site_name": "Snells/Algies",
+    "currently_mapped": false,
+    "latest_date": "2023-05-28",
+    "lat": -36.421993,
+    "lon": 174.717865,
+    "admin1": "Auckland",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -36.421993,
+        "lon": 174.717865
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:AU_SouthWestern",
+    "site_name": "Auckland Southwest",
+    "currently_mapped": true,
+    "latest_date": "2026-09-20",
+    "lat": -36.967643,
+    "lon": 174.778084,
+    "admin1": "Auckland",
+    "sha": "55bdc006d016e418ddd7e782cfcb701a2485aca0",
+    "source_revision_date": "2025-03-20T03:05:11Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/55bdc006d016e418ddd7e782cfcb701a2485aca0/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": true,
+    "historical_coordinate_variants": [
+      {
+        "lat": -36.967643,
+        "lon": 174.778084
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:AU_Waiuku",
+    "site_name": "Waiuku",
+    "currently_mapped": false,
+    "latest_date": "2023-02-05",
+    "lat": -37.222649,
+    "lon": 174.728836,
+    "admin1": "Auckland",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -37.222649,
+        "lon": 174.728836
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:AU_Warkworth",
+    "site_name": "Warkworth",
+    "currently_mapped": false,
+    "latest_date": "2023-06-11",
+    "lat": -36.402466,
+    "lon": 174.673767,
+    "admin1": "Auckland",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -36.402466,
+        "lon": 174.673767
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:AU_Wellsford",
+    "site_name": "Wellsford",
+    "currently_mapped": false,
+    "latest_date": "2022-10-02",
+    "lat": -36.309563,
+    "lon": 174.541229,
+    "admin1": "Auckland",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -36.309563,
+        "lon": 174.541229
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:AU_Western",
+    "site_name": "Auckland West",
+    "currently_mapped": true,
+    "latest_date": "2025-02-16",
+    "lat": -36.953251,
+    "lon": 174.777333,
+    "admin1": "Auckland",
+    "sha": "55bdc006d016e418ddd7e782cfcb701a2485aca0",
+    "source_revision_date": "2025-03-20T03:05:11Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/55bdc006d016e418ddd7e782cfcb701a2485aca0/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": true,
+    "historical_coordinate_variants": [
+      {
+        "lat": -36.953251,
+        "lon": 174.777333
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:BP_Katikati",
+    "site_name": "Katikati",
+    "currently_mapped": false,
+    "latest_date": "2023-07-09",
+    "lat": -37.557453,
+    "lon": 175.934662,
+    "admin1": "Bay of Plenty",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -37.557453,
+        "lon": 175.934662
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:BP_Kawerau",
+    "site_name": "Kawerau",
+    "currently_mapped": false,
+    "latest_date": "2024-06-30",
+    "lat": -38.072414,
+    "lon": 176.713272,
+    "admin1": "Bay of Plenty",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -38.072414,
+        "lon": 176.713272
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:BP_Maketu",
+    "site_name": "Maketu",
+    "currently_mapped": false,
+    "latest_date": "2023-04-16",
+    "lat": -37.767056,
+    "lon": 176.466736,
+    "admin1": "Bay of Plenty",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -37.767056,
+        "lon": 176.466736
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:BP_Opotiki",
+    "site_name": "Opotiki",
+    "currently_mapped": false,
+    "latest_date": "2023-06-11",
+    "lat": -37.994747,
+    "lon": 177.276978,
+    "admin1": "Bay of Plenty",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -37.994747,
+        "lon": 177.276978
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:BP_Rotorua",
+    "site_name": "Rotorua",
+    "currently_mapped": true,
+    "latest_date": "2026-09-20",
+    "lat": -38.145237,
+    "lon": 176.264511,
+    "admin1": "Bay of Plenty",
+    "sha": "55bdc006d016e418ddd7e782cfcb701a2485aca0",
+    "source_revision_date": "2025-03-20T03:05:11Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/55bdc006d016e418ddd7e782cfcb701a2485aca0/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": true,
+    "historical_coordinate_variants": [
+      {
+        "lat": -38.145237,
+        "lon": 176.264511
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:BP_Tauranga",
+    "site_name": "Tauranga",
+    "currently_mapped": false,
+    "latest_date": "2024-06-30",
+    "lat": -37.672436,
+    "lon": 176.163956,
+    "admin1": "Bay of Plenty",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -37.672436,
+        "lon": 176.163956
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:BP_TeMaunga",
+    "site_name": "Mt Maunganui/Papamoa",
+    "currently_mapped": false,
+    "latest_date": "2024-08-11",
+    "lat": -37.688576,
+    "lon": 176.229858,
+    "admin1": "Bay of Plenty",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -37.688576,
+        "lon": 176.229858
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:BP_TePuke",
+    "site_name": "Te Puke",
+    "currently_mapped": false,
+    "latest_date": "2023-07-09",
+    "lat": -37.782524,
+    "lon": 176.337112,
+    "admin1": "Bay of Plenty",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -37.782524,
+        "lon": 176.337112
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:BP_WaihiBeach",
+    "site_name": "Waihi Beach",
+    "currently_mapped": false,
+    "latest_date": "2023-06-11",
+    "lat": -37.42762,
+    "lon": 175.938263,
+    "admin1": "Bay of Plenty",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -37.42762,
+        "lon": 175.938263
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:BP_Whakatane",
+    "site_name": "Whakatane",
+    "currently_mapped": false,
+    "latest_date": "2024-06-23",
+    "lat": -37.948666,
+    "lon": 176.959686,
+    "admin1": "Bay of Plenty",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -37.948666,
+        "lon": 176.959686
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:CA_Amberley",
+    "site_name": "Amberley",
+    "currently_mapped": false,
+    "latest_date": "2022-08-28",
+    "lat": -43.179146,
+    "lon": 172.766846,
+    "admin1": "Canterbury",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -43.179146,
+        "lon": 172.766846
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:CA_Ashburton",
+    "site_name": "Ashburton",
+    "currently_mapped": false,
+    "latest_date": "2024-06-30",
+    "lat": -43.939781,
+    "lon": 171.758606,
+    "admin1": "Canterbury",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -43.939781,
+        "lon": 171.758606
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:CA_Christchurch",
+    "site_name": "Christchurch",
+    "currently_mapped": true,
+    "latest_date": "2026-09-20",
+    "lat": -43.530003,
+    "lon": 172.699997,
+    "admin1": "Canterbury",
+    "sha": "55bdc006d016e418ddd7e782cfcb701a2485aca0",
+    "source_revision_date": "2025-03-20T03:05:11Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/55bdc006d016e418ddd7e782cfcb701a2485aca0/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": true,
+    "historical_coordinate_variants": [
+      {
+        "lat": -43.530003,
+        "lon": 172.699997
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:CA_HanmerSprings",
+    "site_name": "Hanmer Springs",
+    "currently_mapped": false,
+    "latest_date": "2022-08-28",
+    "lat": -42.541325,
+    "lon": 172.81311,
+    "admin1": "Canterbury",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -42.541325,
+        "lon": 172.81311
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:CA_Kaiapoi",
+    "site_name": "Kaiapoi",
+    "currently_mapped": false,
+    "latest_date": "2023-06-11",
+    "lat": -43.37851,
+    "lon": 172.660706,
+    "admin1": "Canterbury",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -43.37851,
+        "lon": 172.660706
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:CA_Kaikoura",
+    "site_name": "Kaikoura",
+    "currently_mapped": false,
+    "latest_date": "2022-07-24",
+    "lat": -42.366737,
+    "lon": 173.687042,
+    "admin1": "Canterbury",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -42.366737,
+        "lon": 173.687042
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:CA_Leeston",
+    "site_name": "Leeston",
+    "currently_mapped": false,
+    "latest_date": "2023-06-04",
+    "lat": -43.763245,
+    "lon": 172.306595,
+    "admin1": "Canterbury",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -43.763245,
+        "lon": 172.306595
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:CA_Rangiora",
+    "site_name": "Rangiora",
+    "currently_mapped": false,
+    "latest_date": "2023-07-09",
+    "lat": -43.303963,
+    "lon": 172.597061,
+    "admin1": "Canterbury",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -43.303963,
+        "lon": 172.597061
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:CA_Rolleston",
+    "site_name": "Rolleston & Eastern Selwyn",
+    "currently_mapped": false,
+    "latest_date": "2024-06-30",
+    "lat": -43.618198,
+    "lon": 172.335938,
+    "admin1": "Canterbury",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -43.618198,
+        "lon": 172.335938
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:CA_Timaru",
+    "site_name": "Timaru",
+    "currently_mapped": false,
+    "latest_date": "2024-07-14",
+    "lat": -44.350075,
+    "lon": 171.261246,
+    "admin1": "Canterbury",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -44.350075,
+        "lon": 171.261246
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:CA_Woodend",
+    "site_name": "Woodend",
+    "currently_mapped": false,
+    "latest_date": "2023-07-09",
+    "lat": -43.321461,
+    "lon": 172.665604,
+    "admin1": "Canterbury",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -43.321461,
+        "lon": 172.665604
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:GI_Gisborne",
+    "site_name": "Gisborne",
+    "currently_mapped": false,
+    "latest_date": "2024-08-04",
+    "lat": -38.665752,
+    "lon": 178.003662,
+    "admin1": "Gisborne",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -38.665752,
+        "lon": 178.003662
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:HB_Hastings",
+    "site_name": "Hastings",
+    "currently_mapped": false,
+    "latest_date": "2024-08-11",
+    "lat": -39.58839,
+    "lon": 176.936035,
+    "admin1": "Hawke's Bay",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -39.58839,
+        "lon": 176.936035
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:HB_Mahia",
+    "site_name": "Mahia",
+    "currently_mapped": false,
+    "latest_date": "2022-07-31",
+    "lat": -39.016009,
+    "lon": 177.83598,
+    "admin1": "Hawke's Bay",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -39.016009,
+        "lon": 177.83598
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:HB_Napier",
+    "site_name": "Napier",
+    "currently_mapped": false,
+    "latest_date": "2024-06-30",
+    "lat": -39.5438,
+    "lon": 176.91777,
+    "admin1": "Hawke's Bay",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -39.5438,
+        "lon": 176.91777
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:HB_Otane",
+    "site_name": "Otane",
+    "currently_mapped": false,
+    "latest_date": "2022-10-23",
+    "lat": -39.894382,
+    "lon": 176.636292,
+    "admin1": "Hawke's Bay",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -39.894382,
+        "lon": 176.636292
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:HB_Porangahau",
+    "site_name": "Porangahau",
+    "currently_mapped": false,
+    "latest_date": "2022-10-23",
+    "lat": -40.306343,
+    "lon": 176.620453,
+    "admin1": "Hawke's Bay",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -40.306343,
+        "lon": 176.620453
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:HB_Takapau",
+    "site_name": "Takapau",
+    "currently_mapped": false,
+    "latest_date": "2022-10-23",
+    "lat": -40.011784,
+    "lon": 176.358002,
+    "admin1": "Hawke's Bay",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -40.011784,
+        "lon": 176.358002
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:HB_TePaerahi",
+    "site_name": "Te Paerahi",
+    "currently_mapped": false,
+    "latest_date": "2022-10-23",
+    "lat": -40.301987,
+    "lon": 176.664911,
+    "admin1": "Hawke's Bay",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -40.301987,
+        "lon": 176.664911
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:HB_Waipawa",
+    "site_name": "Waipawa",
+    "currently_mapped": false,
+    "latest_date": "2022-10-23",
+    "lat": -39.951576,
+    "lon": 176.615158,
+    "admin1": "Hawke's Bay",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -39.951576,
+        "lon": 176.615158
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:HB_Waipukurau",
+    "site_name": "Waipukurau",
+    "currently_mapped": false,
+    "latest_date": "2023-06-11",
+    "lat": -39.99181,
+    "lon": 176.578415,
+    "admin1": "Hawke's Bay",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -39.99181,
+        "lon": 176.578415
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:HB_Wairoa",
+    "site_name": "Wairoa",
+    "currently_mapped": false,
+    "latest_date": "2022-12-04",
+    "lat": -39.059113,
+    "lon": 177.411362,
+    "admin1": "Hawke's Bay",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -39.059113,
+        "lon": 177.411362
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:MA_Blenheim",
+    "site_name": "Blenheim",
+    "currently_mapped": false,
+    "latest_date": "2024-07-14",
+    "lat": -41.52644,
+    "lon": 174.067734,
+    "admin1": "Marlborough",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -41.52644,
+        "lon": 174.067734
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:MA_Picton",
+    "site_name": "Picton",
+    "currently_mapped": false,
+    "latest_date": "2023-06-11",
+    "lat": -41.291386,
+    "lon": 174.003677,
+    "admin1": "Marlborough",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -41.291386,
+        "lon": 174.003677
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:MW_Dannevirke",
+    "site_name": "Dannevirke",
+    "currently_mapped": false,
+    "latest_date": "2023-04-02",
+    "lat": -40.223381,
+    "lon": 176.094696,
+    "admin1": "Manawatu-Whanganui",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -40.223381,
+        "lon": 176.094696
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:MW_Eketahuna",
+    "site_name": "Eketahuna",
+    "currently_mapped": false,
+    "latest_date": "2022-10-09",
+    "lat": -40.643101,
+    "lon": 175.6978,
+    "admin1": "Manawatu-Whanganui",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -40.643101,
+        "lon": 175.6978
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:MW_Feilding",
+    "site_name": "Feilding",
+    "currently_mapped": false,
+    "latest_date": "2022-04-10",
+    "lat": -40.251778,
+    "lon": 175.549439,
+    "admin1": "Manawatu-Whanganui",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -40.251778,
+        "lon": 175.549438
+      },
+      {
+        "lat": -40.251778,
+        "lon": 175.549439
+      }
+    ],
+    "historical_coordinate_conflict": true,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:MW_Levin",
+    "site_name": "Levin",
+    "currently_mapped": false,
+    "latest_date": "2024-06-30",
+    "lat": -40.619377,
+    "lon": 175.261154,
+    "admin1": "Manawatu-Whanganui",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -40.619377,
+        "lon": 175.261154
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:MW_Pahiatua",
+    "site_name": "Pahiatua",
+    "currently_mapped": false,
+    "latest_date": "2022-10-09",
+    "lat": -40.443943,
+    "lon": 175.841156,
+    "admin1": "Manawatu-Whanganui",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -40.443943,
+        "lon": 175.841156
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:MW_PalmerstonNorth",
+    "site_name": "Palmerston North",
+    "currently_mapped": false,
+    "latest_date": "2024-08-11",
+    "lat": -40.386211,
+    "lon": 175.580582,
+    "admin1": "Manawatu-Whanganui",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -40.386211,
+        "lon": 175.580582
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:MW_Taumarunui",
+    "site_name": "Taumarunui",
+    "currently_mapped": false,
+    "latest_date": "2023-04-09",
+    "lat": -38.894855,
+    "lon": 175.257543,
+    "admin1": "Manawatu-Whanganui",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -38.894855,
+        "lon": 175.257543
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:MW_Whanganui",
+    "site_name": "Whanganui",
+    "currently_mapped": false,
+    "latest_date": "2024-07-14",
+    "lat": -39.962879,
+    "lon": 175.033951,
+    "admin1": "Manawatu-Whanganui",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -39.962879,
+        "lon": 175.033951
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:MW_Woodville",
+    "site_name": "Woodville",
+    "currently_mapped": false,
+    "latest_date": "2023-04-16",
+    "lat": -40.341125,
+    "lon": 175.85437,
+    "admin1": "Manawatu-Whanganui",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -40.341125,
+        "lon": 175.85437
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:NE_BellIsland",
+    "site_name": "Richmond/Nelson South",
+    "currently_mapped": false,
+    "latest_date": "2024-06-16",
+    "lat": -41.296635,
+    "lon": 173.175674,
+    "admin1": "Nelson",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -41.296635,
+        "lon": 173.175674
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:NE_Nelson",
+    "site_name": "Nelson Central/North",
+    "currently_mapped": false,
+    "latest_date": "2024-08-11",
+    "lat": -41.203312,
+    "lon": 173.328369,
+    "admin1": "Nelson",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -41.203312,
+        "lon": 173.328369
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:NO_Ahipara",
+    "site_name": "Ahipara",
+    "currently_mapped": false,
+    "latest_date": "2022-03-06",
+    "lat": -35.168129,
+    "lon": 173.159744,
+    "admin1": "Northland",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -35.168129,
+        "lon": 173.159744
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:NO_Dargaville",
+    "site_name": "Dargaville",
+    "currently_mapped": false,
+    "latest_date": "2024-06-02",
+    "lat": -35.930489,
+    "lon": 173.894089,
+    "admin1": "Northland",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -35.930489,
+        "lon": 173.894089
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:NO_Hikurangi",
+    "site_name": "Hikurangi",
+    "currently_mapped": false,
+    "latest_date": "2023-05-07",
+    "lat": -35.610504,
+    "lon": 174.277451,
+    "admin1": "Northland",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -35.610504,
+        "lon": 174.277451
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:NO_Kaeo",
+    "site_name": "Kaeo",
+    "currently_mapped": false,
+    "latest_date": "2022-03-06",
+    "lat": -35.100174,
+    "lon": 173.765625,
+    "admin1": "Northland",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -35.100174,
+        "lon": 173.765625
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:NO_Kaikohe",
+    "site_name": "Kaikohe",
+    "currently_mapped": false,
+    "latest_date": "2022-05-15",
+    "lat": -35.425442,
+    "lon": 173.820953,
+    "admin1": "Northland",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -35.425442,
+        "lon": 173.820953
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:NO_Kaitaia",
+    "site_name": "Kaitaia",
+    "currently_mapped": false,
+    "latest_date": "2022-05-15",
+    "lat": -35.112156,
+    "lon": 173.225998,
+    "admin1": "Northland",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -35.112156,
+        "lon": 173.225998
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:NO_Kaiwaka",
+    "site_name": "Kaiwaka",
+    "currently_mapped": false,
+    "latest_date": "2023-04-16",
+    "lat": -36.15976,
+    "lon": 174.438339,
+    "admin1": "Northland",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -36.15976,
+        "lon": 174.438339
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:NO_Kawakawa",
+    "site_name": "Kawakawa",
+    "currently_mapped": false,
+    "latest_date": "2022-05-08",
+    "lat": -35.368572,
+    "lon": 174.077133,
+    "admin1": "Northland",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -35.368572,
+        "lon": 174.077133
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:NO_Kerikeri",
+    "site_name": "Kerikeri",
+    "currently_mapped": false,
+    "latest_date": "2022-05-15",
+    "lat": -35.234707,
+    "lon": 173.959,
+    "admin1": "Northland",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -35.234707,
+        "lon": 173.959
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:NO_Kohukohu",
+    "site_name": "Kohukohu",
+    "currently_mapped": false,
+    "latest_date": "2022-02-20",
+    "lat": -35.397442,
+    "lon": 173.535324,
+    "admin1": "Northland",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -35.397442,
+        "lon": 173.535324
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:NO_Mangawhai",
+    "site_name": "Mangawhai",
+    "currently_mapped": false,
+    "latest_date": "2023-08-20",
+    "lat": -36.101738,
+    "lon": 174.580872,
+    "admin1": "Northland",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -36.101738,
+        "lon": 174.580872
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:NO_Maungaturoto",
+    "site_name": "Maungaturoto",
+    "currently_mapped": false,
+    "latest_date": "2023-08-20",
+    "lat": -36.108734,
+    "lon": 174.370117,
+    "admin1": "Northland",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -36.108734,
+        "lon": 174.370117
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:NO_Opononi",
+    "site_name": "Opononi",
+    "currently_mapped": false,
+    "latest_date": "2022-03-06",
+    "lat": -35.518173,
+    "lon": 173.392838,
+    "admin1": "Northland",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -35.518173,
+        "lon": 173.392838
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:NO_Paihia",
+    "site_name": "Paihia",
+    "currently_mapped": false,
+    "latest_date": "2022-05-08",
+    "lat": -35.25721,
+    "lon": 174.026199,
+    "admin1": "Northland",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -35.25721,
+        "lon": 174.026199
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:NO_Rawene",
+    "site_name": "Rawene",
+    "currently_mapped": false,
+    "latest_date": "2022-03-06",
+    "lat": -35.414963,
+    "lon": 173.501389,
+    "admin1": "Northland",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -35.414963,
+        "lon": 173.501389
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:NO_Ruakaka",
+    "site_name": "Ruakaka",
+    "currently_mapped": false,
+    "latest_date": "2023-05-07",
+    "lat": -35.867054,
+    "lon": 174.46965,
+    "admin1": "Northland",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -35.867054,
+        "lon": 174.46965
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:NO_Russell",
+    "site_name": "Russell",
+    "currently_mapped": false,
+    "latest_date": "2022-03-06",
+    "lat": -35.269054,
+    "lon": 174.136658,
+    "admin1": "Northland",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -35.269054,
+        "lon": 174.136658
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:NO_Taipa",
+    "site_name": "Taipā",
+    "currently_mapped": false,
+    "latest_date": "2022-03-06",
+    "lat": -35.006378,
+    "lon": 173.443146,
+    "admin1": "Northland",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -35.006378,
+        "lon": 173.443146
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:NO_Whangarei",
+    "site_name": "Whangarei",
+    "currently_mapped": false,
+    "latest_date": "2024-08-11",
+    "lat": -35.745171,
+    "lon": 174.329834,
+    "admin1": "Northland",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -35.745171,
+        "lon": 174.329834
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:NO_Whatuwhiwhi",
+    "site_name": "Whatuwhiwhi",
+    "currently_mapped": false,
+    "latest_date": "2022-03-06",
+    "lat": -34.866497,
+    "lon": 173.367615,
+    "admin1": "Northland",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -34.866497,
+        "lon": 173.367615
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:OT_Alexandra",
+    "site_name": "Alexandra",
+    "currently_mapped": false,
+    "latest_date": "2023-08-06",
+    "lat": -45.263279,
+    "lon": 169.398895,
+    "admin1": "Otago",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -45.263279,
+        "lon": 169.398895
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:OT_Balclutha",
+    "site_name": "Balclutha",
+    "currently_mapped": false,
+    "latest_date": "2023-04-02",
+    "lat": -46.260948,
+    "lon": 169.736542,
+    "admin1": "Otago",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -46.260948,
+        "lon": 169.736542
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:OT_Cromwell",
+    "site_name": "Cromwell",
+    "currently_mapped": false,
+    "latest_date": "2023-07-30",
+    "lat": -45.057613,
+    "lon": 169.196198,
+    "admin1": "Otago",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -45.057613,
+        "lon": 169.196198
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:OT_DunedinTahuna",
+    "site_name": "Dunedin (Tahuna)",
+    "currently_mapped": true,
+    "latest_date": "2026-09-20",
+    "lat": -45.905556,
+    "lon": 170.536942,
+    "admin1": "Otago",
+    "sha": "55bdc006d016e418ddd7e782cfcb701a2485aca0",
+    "source_revision_date": "2025-03-20T03:05:11Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/55bdc006d016e418ddd7e782cfcb701a2485aca0/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": true,
+    "historical_coordinate_variants": [
+      {
+        "lat": -45.905556,
+        "lon": 170.536942
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:OT_GreenIsland",
+    "site_name": "Dunedin (Green Island)",
+    "currently_mapped": false,
+    "latest_date": "2024-06-30",
+    "lat": -45.913609,
+    "lon": 170.407227,
+    "admin1": "Otago",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -45.913609,
+        "lon": 170.407227
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:OT_Mosgiel",
+    "site_name": "Dunedin (Mosgiel)",
+    "currently_mapped": false,
+    "latest_date": "2024-06-30",
+    "lat": -45.87167,
+    "lon": 170.33,
+    "admin1": "Otago",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -45.87167,
+        "lon": 170.33
+      },
+      {
+        "lat": -45.87167,
+        "lon": 170.330002
+      }
+    ],
+    "historical_coordinate_conflict": true,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:OT_Oamaru",
+    "site_name": "Oamaru",
+    "currently_mapped": false,
+    "latest_date": "2023-04-09",
+    "lat": -45.056953,
+    "lon": 171.025955,
+    "admin1": "Otago",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -45.056953,
+        "lon": 171.025955
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:OT_Queenstown",
+    "site_name": "Queenstown",
+    "currently_mapped": true,
+    "latest_date": "2026-09-20",
+    "lat": -45.008106,
+    "lon": 168.756332,
+    "admin1": "Otago",
+    "sha": "55bdc006d016e418ddd7e782cfcb701a2485aca0",
+    "source_revision_date": "2025-03-20T03:05:11Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/55bdc006d016e418ddd7e782cfcb701a2485aca0/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": true,
+    "historical_coordinate_variants": [
+      {
+        "lat": -45.008106,
+        "lon": 168.756332
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:OT_Wanaka",
+    "site_name": "Wanaka",
+    "currently_mapped": false,
+    "latest_date": "2023-07-23",
+    "lat": -44.714481,
+    "lon": 169.240799,
+    "admin1": "Otago",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -44.714481,
+        "lon": 169.240799
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:SO_Bluff",
+    "site_name": "Bluff",
+    "currently_mapped": false,
+    "latest_date": "2023-04-16",
+    "lat": -46.598537,
+    "lon": 168.31778,
+    "admin1": "Southland",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -46.598537,
+        "lon": 168.31778
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:SO_Gore",
+    "site_name": "Gore",
+    "currently_mapped": false,
+    "latest_date": "2024-06-30",
+    "lat": -46.116928,
+    "lon": 168.944122,
+    "admin1": "Southland",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -46.116928,
+        "lon": 168.944122
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:SO_Invercargill",
+    "site_name": "Invercargill",
+    "currently_mapped": false,
+    "latest_date": "2024-08-11",
+    "lat": -46.450588,
+    "lon": 168.356293,
+    "admin1": "Southland",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -46.450588,
+        "lon": 168.356293
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:TK_Eltham",
+    "site_name": "Eltham",
+    "currently_mapped": false,
+    "latest_date": "2023-06-11",
+    "lat": -39.439747,
+    "lon": 174.307663,
+    "admin1": "Taranaki",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -39.439747,
+        "lon": 174.307663
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:TK_Hawera",
+    "site_name": "Hawera",
+    "currently_mapped": false,
+    "latest_date": "2024-06-30",
+    "lat": -39.612362,
+    "lon": 174.26886,
+    "admin1": "Taranaki",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -39.612362,
+        "lon": 174.26886
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:TK_Kaponga",
+    "site_name": "Kaponga",
+    "currently_mapped": false,
+    "latest_date": "2022-09-25",
+    "lat": -39.435223,
+    "lon": 174.147034,
+    "admin1": "Taranaki",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -39.435223,
+        "lon": 174.147034
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:TK_Manaia",
+    "site_name": "Manaia",
+    "currently_mapped": false,
+    "latest_date": "2022-09-25",
+    "lat": -39.576469,
+    "lon": 174.120102,
+    "admin1": "Taranaki",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -39.576469,
+        "lon": 174.120102
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:TK_NewPlymouth",
+    "site_name": "New Plymouth",
+    "currently_mapped": false,
+    "latest_date": "2024-08-11",
+    "lat": -39.039318,
+    "lon": 174.121292,
+    "admin1": "Taranaki",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -39.039318,
+        "lon": 174.121292
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:TK_Opunake",
+    "site_name": "Opunake",
+    "currently_mapped": false,
+    "latest_date": "2022-09-25",
+    "lat": -39.444954,
+    "lon": 173.834168,
+    "admin1": "Taranaki",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -39.444954,
+        "lon": 173.834167
+      },
+      {
+        "lat": -39.444954,
+        "lon": 173.834168
+      }
+    ],
+    "historical_coordinate_conflict": true,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:TK_Patea",
+    "site_name": "Patea",
+    "currently_mapped": false,
+    "latest_date": "2022-09-25",
+    "lat": -39.764492,
+    "lon": 174.485016,
+    "admin1": "Taranaki",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -39.764492,
+        "lon": 174.485016
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:TK_Stratford",
+    "site_name": "Stratford",
+    "currently_mapped": false,
+    "latest_date": "2022-06-19",
+    "lat": -39.342659,
+    "lon": 174.305054,
+    "admin1": "Taranaki",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -39.342659,
+        "lon": 174.305054
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:TK_Waverley",
+    "site_name": "Waverley",
+    "currently_mapped": false,
+    "latest_date": "2022-09-25",
+    "lat": -39.770241,
+    "lon": 174.62384,
+    "admin1": "Taranaki",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -39.770241,
+        "lon": 174.62384
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:TS_Motueka",
+    "site_name": "Motueka",
+    "currently_mapped": false,
+    "latest_date": "2024-06-23",
+    "lat": -41.087326,
+    "lon": 173.024689,
+    "admin1": "Tasman",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -41.087326,
+        "lon": 173.024689
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:WC_Greymouth",
+    "site_name": "Greymouth",
+    "currently_mapped": false,
+    "latest_date": "2024-06-30",
+    "lat": -42.452374,
+    "lon": 171.199646,
+    "admin1": "West Coast",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -42.452374,
+        "lon": 171.199646
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:WC_Hokitika",
+    "site_name": "Hokitika",
+    "currently_mapped": false,
+    "latest_date": "2022-10-09",
+    "lat": -42.697151,
+    "lon": 170.986176,
+    "admin1": "West Coast",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -42.697151,
+        "lon": 170.986176
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:WC_Reefton",
+    "site_name": "Reefton",
+    "currently_mapped": false,
+    "latest_date": "2023-04-16",
+    "lat": -42.112591,
+    "lon": 171.849945,
+    "admin1": "West Coast",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -42.112591,
+        "lon": 171.849945
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:WC_Westport",
+    "site_name": "Westport",
+    "currently_mapped": false,
+    "latest_date": "2024-06-30",
+    "lat": -41.766739,
+    "lon": 171.58989,
+    "admin1": "West Coast",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -41.766739,
+        "lon": 171.58989
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:WG_Carterton",
+    "site_name": "Carterton",
+    "currently_mapped": false,
+    "latest_date": "2023-06-11",
+    "lat": -41.041958,
+    "lon": 175.500229,
+    "admin1": "Wellington",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -41.041958,
+        "lon": 175.500229
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:WG_Featherston",
+    "site_name": "Featherston",
+    "currently_mapped": false,
+    "latest_date": "2023-04-16",
+    "lat": -41.136551,
+    "lon": 175.323868,
+    "admin1": "Wellington",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -41.136551,
+        "lon": 175.323868
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:WG_Greytown",
+    "site_name": "Greytown",
+    "currently_mapped": false,
+    "latest_date": "2023-04-16",
+    "lat": -41.102871,
+    "lon": 175.491623,
+    "admin1": "Wellington",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -41.102871,
+        "lon": 175.491623
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:WG_Karori",
+    "site_name": "Wellington (Western)",
+    "currently_mapped": false,
+    "latest_date": "2023-04-16",
+    "lat": -41.309223,
+    "lon": 174.699707,
+    "admin1": "Wellington",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -41.309223,
+        "lon": 174.699707
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:WG_Martinborough",
+    "site_name": "Martinborough",
+    "currently_mapped": false,
+    "latest_date": "2023-04-16",
+    "lat": -41.211155,
+    "lon": 175.440247,
+    "admin1": "Wellington",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -41.211155,
+        "lon": 175.440247
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:WG_Masterton",
+    "site_name": "Masterton",
+    "currently_mapped": false,
+    "latest_date": "2024-07-14",
+    "lat": -40.988373,
+    "lon": 175.682724,
+    "admin1": "Wellington",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -40.988373,
+        "lon": 175.682724
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:WG_MoaPoint",
+    "site_name": "Wellington (Moa Point)",
+    "currently_mapped": true,
+    "latest_date": "2026-09-20",
+    "lat": -41.336052,
+    "lon": 174.811508,
+    "admin1": "Wellington",
+    "sha": "55bdc006d016e418ddd7e782cfcb701a2485aca0",
+    "source_revision_date": "2025-03-20T03:05:11Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/55bdc006d016e418ddd7e782cfcb701a2485aca0/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": true,
+    "historical_coordinate_variants": [
+      {
+        "lat": -41.336052,
+        "lon": 174.811508
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:WG_Otaki",
+    "site_name": "Otaki",
+    "currently_mapped": false,
+    "latest_date": "2024-06-30",
+    "lat": -40.761616,
+    "lon": 175.149735,
+    "admin1": "Wellington",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -40.761616,
+        "lon": 175.149734
+      },
+      {
+        "lat": -40.761616,
+        "lon": 175.149735
+      }
+    ],
+    "historical_coordinate_conflict": true,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:WG_Paraparaumu",
+    "site_name": "Paraparaumu",
+    "currently_mapped": false,
+    "latest_date": "2024-07-14",
+    "lat": -40.896881,
+    "lon": 175.016647,
+    "admin1": "Wellington",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -40.896881,
+        "lon": 175.016647
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:WG_Porirua",
+    "site_name": "Porirua",
+    "currently_mapped": true,
+    "latest_date": "2026-09-20",
+    "lat": -41.11285,
+    "lon": 174.816101,
+    "admin1": "Wellington",
+    "sha": "55bdc006d016e418ddd7e782cfcb701a2485aca0",
+    "source_revision_date": "2025-03-20T03:05:11Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/55bdc006d016e418ddd7e782cfcb701a2485aca0/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": true,
+    "historical_coordinate_variants": [
+      {
+        "lat": -41.11285,
+        "lon": 174.816101
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:WG_Seaview",
+    "site_name": "Hutt Valley",
+    "currently_mapped": true,
+    "latest_date": "2026-09-20",
+    "lat": -41.237408,
+    "lon": 174.905502,
+    "admin1": "Wellington",
+    "sha": "55bdc006d016e418ddd7e782cfcb701a2485aca0",
+    "source_revision_date": "2025-03-20T03:05:11Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/55bdc006d016e418ddd7e782cfcb701a2485aca0/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": true,
+    "historical_coordinate_variants": [
+      {
+        "lat": -41.237408,
+        "lon": 174.905502
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:WK_Cambridge",
+    "site_name": "Cambridge",
+    "currently_mapped": false,
+    "latest_date": "2023-07-09",
+    "lat": -37.897881,
+    "lon": 175.449295,
+    "admin1": "Waikato",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -37.897881,
+        "lon": 175.449295
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:WK_Hamilton",
+    "site_name": "Hamilton",
+    "currently_mapped": false,
+    "latest_date": "2024-06-30",
+    "lat": -37.806057,
+    "lon": 175.305634,
+    "admin1": "Waikato",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -37.806057,
+        "lon": 175.305634
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:WK_Matamata",
+    "site_name": "Matamata",
+    "currently_mapped": false,
+    "latest_date": "2022-02-20",
+    "lat": -37.818886,
+    "lon": 175.80954,
+    "admin1": "Waikato",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -37.818886,
+        "lon": 175.80954
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:WK_Morrinsville",
+    "site_name": "Morrinsville",
+    "currently_mapped": false,
+    "latest_date": "2022-02-20",
+    "lat": -37.645855,
+    "lon": 175.855804,
+    "admin1": "Waikato",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -37.645855,
+        "lon": 175.855804
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:WK_Ngatea",
+    "site_name": "Ngatea",
+    "currently_mapped": false,
+    "latest_date": "2022-05-08",
+    "lat": -37.288311,
+    "lon": 175.491638,
+    "admin1": "Waikato",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -37.288311,
+        "lon": 175.491638
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:WK_Otorohanga",
+    "site_name": "Otorohanga",
+    "currently_mapped": false,
+    "latest_date": "2022-05-01",
+    "lat": -38.183308,
+    "lon": 175.211121,
+    "admin1": "Waikato",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -38.183308,
+        "lon": 175.211121
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:WK_Paeroa",
+    "site_name": "Paeroa",
+    "currently_mapped": false,
+    "latest_date": "2022-05-08",
+    "lat": -37.348923,
+    "lon": 175.662308,
+    "admin1": "Waikato",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -37.348923,
+        "lon": 175.662308
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:WK_Taupo",
+    "site_name": "Taupo",
+    "currently_mapped": false,
+    "latest_date": "2024-08-11",
+    "lat": -38.675884,
+    "lon": 176.078995,
+    "admin1": "Waikato",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -38.675884,
+        "lon": 176.078995
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:WK_TeAwamutu",
+    "site_name": "Te Awamutu",
+    "currently_mapped": false,
+    "latest_date": "2023-07-09",
+    "lat": -37.995838,
+    "lon": 175.294739,
+    "admin1": "Waikato",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -37.995838,
+        "lon": 175.294739
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:WK_TeKuiti",
+    "site_name": "Te Kuiti",
+    "currently_mapped": false,
+    "latest_date": "2022-01-09",
+    "lat": -38.314751,
+    "lon": 175.151428,
+    "admin1": "Waikato",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -38.314751,
+        "lon": 175.151428
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:WK_Thames",
+    "site_name": "Thames",
+    "currently_mapped": false,
+    "latest_date": "2023-06-11",
+    "lat": -37.14632,
+    "lon": 175.546707,
+    "admin1": "Waikato",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -37.14632,
+        "lon": 175.546707
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:WK_Tokoroa",
+    "site_name": "Tokoroa",
+    "currently_mapped": false,
+    "latest_date": "2022-02-20",
+    "lat": -38.210575,
+    "lon": 175.860153,
+    "admin1": "Waikato",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -38.210575,
+        "lon": 175.860153
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:WK_Turangi",
+    "site_name": "Turangi",
+    "currently_mapped": false,
+    "latest_date": "2022-02-27",
+    "lat": -38.972233,
+    "lon": 175.789841,
+    "admin1": "Waikato",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -38.972233,
+        "lon": 175.789841
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:WK_Whangamata",
+    "site_name": "Whangamata",
+    "currently_mapped": false,
+    "latest_date": "2023-09-03",
+    "lat": -37.208035,
+    "lon": 175.857178,
+    "admin1": "Waikato",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -37.208035,
+        "lon": 175.857178
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  },
+  {
+    "site_id": "esr_nz:WK_Whitianga",
+    "site_name": "Whitianga",
+    "currently_mapped": false,
+    "latest_date": "2023-12-17",
+    "lat": -36.82711,
+    "lon": 175.673584,
+    "admin1": "Waikato",
+    "sha": "5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b",
+    "source_revision_date": "2024-10-31T03:30:44Z",
+    "source_url": "https://github.com/ESR-NZ/covid_in_wastewater/blob/5475daa1d76168fffa26a3ae3b6d7d7a2fd2c79b/data/sites.csv",
+    "location_precision": "source_published_site",
+    "coordinate_method": "Latest valid matching row in official ESR sites.csv revision history",
+    "currently_in_source_metadata": false,
+    "historical_coordinate_variants": [
+      {
+        "lat": -36.82711,
+        "lon": 175.673584
+      }
+    ],
+    "historical_coordinate_conflict": false,
+    "raw_matches_published": true,
+    "survey_accuracy_verified": false,
+    "retrieved_date": "2026-10-04"
+  }
+]

@@ -1,0 +1,4231 @@
+{
+  "summary": {
+    "audit_date": "2026-10-04",
+    "scope": "All unique Canadian sites in public/aggregates/sites.json across all pathogens",
+    "sites": 75,
+    "exact_matches_combined": 65,
+    "accepted_aliases": 3,
+    "statuses": {
+      "source_error_review": 3,
+      "official_point": 65,
+      "unresolved": 7
+    },
+    "usable_official_representative_points": 65,
+    "verified_precise_sampling_points": 0,
+    "with_infrastructure_candidates": 63,
+    "unresolved_with_infrastructure_candidates": 9,
+    "source_map_record_counts": {
+      "siteLoc1.json": 43,
+      "siteLoc.json": 62
+    },
+    "eccc_records_fetched": 2431,
+    "notes": [
+      "Official representative-point location and identity-match confidence are distinct from facility/sampling-coordinate precision.",
+      "Source errors retain original numeric values in source_records only.",
+      "No geocoder was used; no province-centroid or invented offsets are counted as resolved."
+    ]
+  },
+  "sites": [
+    {
+      "site_id": "canada_phac:Alberton",
+      "site_name": "Alberton",
+      "country": "CA",
+      "admin1": "Prince Edward Island",
+      "audit_date": "2026-10-04",
+      "status": "source_error_review",
+      "lat": null,
+      "lon": null,
+      "location_kind": null,
+      "coordinate_precision": "not_resolved",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json",
+        "https://www.princeedwardisland.ca/en/building/access-pei-oleary?wbdisable=true"
+      ],
+      "unmatched_reason": "PHAC identifies Access PEI O'Leary, 45 East Drive; provincial government confirms this is an office in O'Leary, not an Alberton wastewater facility.",
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json",
+          "source_location_key": "Alberton",
+          "properties": {
+            "Province": "PEI",
+            "Region": "Alberton",
+            "Location": "Alberton",
+            "Site Name": "Access PEI O'Leary",
+            "Site Address": "45 East Dr, O'Leary, PE C0B 1V0",
+            "Site Latitude": 46.70355884,
+            "Site Longitude": -64.22993228,
+            "Source": "LIMS Data Excel File",
+            "Status": "Verified"
+          },
+          "geometry_coordinates": [
+            -64.22993228,
+            46.70355884
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 28003,
+          "system_name": "Alberton lagoon",
+          "city": "Alberton",
+          "lat": 46.8057,
+          "lon": -64.0661,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D28003&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": false,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy.",
+      "quality_flag": "wrong_community_office"
+    },
+    {
+      "site_id": "canada_phac:Assiniboia",
+      "site_name": "Assiniboia",
+      "country": "CA",
+      "admin1": "Saskatchewan",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 49.63333333,
+      "lon": -105.9833333,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+          "source_location_key": "Assiniboia",
+          "properties": {
+            "Province": "SK",
+            "Region": "Assiniboia",
+            "Location": "Assiniboia",
+            "Site Name": null,
+            "Site Address": null,
+            "Site Latitude": 49.63333333,
+            "Site Longitude": -105.9833333,
+            "Source": "SHA",
+            "Status": "Updated"
+          },
+          "geometry_coordinates": [
+            5191003.06830305,
+            1611769.07120233
+          ]
+        }
+      ],
+      "infrastructure_candidates": [],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": false,
+      "precision_note": "PHAC SHA-sourced representative point without facility name/address; many values are coarse community coordinates. Treat as approximate community location."
+    },
+    {
+      "site_id": "canada_phac:Bathurst",
+      "site_name": "Bathurst",
+      "country": "CA",
+      "admin1": "New Brunswick",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 47.62939502,
+      "lon": -65.66202408,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+          "source_location_key": "Bathurst",
+          "properties": {
+            "Province": "NB",
+            "Region": "Bathurst",
+            "Location": "Bathurst",
+            "Site Name": "-",
+            "Site Address": "165 Riverside Dr, Bathurst, NB E2A 2L6",
+            "Site Latitude": 47.62939502,
+            "Site Longitude": -65.66202408,
+            "Source": "LIMS Data Excel File",
+            "Status": "Verified"
+          },
+          "geometry_coordinates": [
+            8124852.28296824,
+            1678373.62817846
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 25048,
+          "system_name": "City of Bathurst Waste Water Treatment Plant",
+          "city": "Bathurst",
+          "lat": 47.6289,
+          "lon": -65.6614,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D25048&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": false,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:Battery Point",
+      "site_name": "Battery Point",
+      "country": "CA",
+      "admin1": "Nova Scotia",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 46.14966879,
+      "lon": -60.20271024,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json",
+          "source_location_key": "Battery Point",
+          "properties": {
+            "Province": "NS",
+            "Region": "Battery Point",
+            "Location": "Battery Point",
+            "Site Name": "Battery Point Wastewater Treatment Plant",
+            "Site Address": "Ortona Dr, 36 Ortona Dr, Sydney, NS B1P 7J2",
+            "Site Latitude": 46.14966879,
+            "Site Longitude": -60.20271024,
+            "Source": "Google",
+            "Status": "Verified"
+          },
+          "geometry_coordinates": [
+            -60.20271024,
+            46.14966879
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 7508,
+          "system_name": "Battery Point Treatment Plant",
+          "city": "Sydney",
+          "lat": 46.1495,
+          "lon": -60.2026,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D7508&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": true,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:Battleford",
+      "site_name": "Battleford",
+      "country": "CA",
+      "admin1": "Saskatchewan",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 52.73333333,
+      "lon": -108.3,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+          "source_location_key": "Battleford",
+          "properties": {
+            "Province": "SK",
+            "Region": "Battleford",
+            "Location": "Battleford",
+            "Site Name": null,
+            "Site Address": null,
+            "Site Latitude": 52.73333333,
+            "Site Longitude": -108.3,
+            "Source": "SHA",
+            "Status": "Updated"
+          },
+          "geometry_coordinates": [
+            5116279.78756727,
+            1982311.63547342
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 23300,
+          "system_name": "Lagoons",
+          "city": "Battleford",
+          "lat": 52.7213,
+          "lon": -108.314,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Estimated",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D23300&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": false,
+      "precision_note": "PHAC SHA-sourced representative point without facility name/address; many values are coarse community coordinates. Treat as approximate community location."
+    },
+    {
+      "site_id": "canada_phac:Birch Hills",
+      "site_name": "Birch Hills",
+      "country": "CA",
+      "admin1": "Saskatchewan",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 52.98333,
+      "lon": -105.44417,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+          "source_location_key": "Birch Hills",
+          "properties": {
+            "Province": "SK",
+            "Region": "Birch Hills",
+            "Location": "Birch Hills",
+            "Site Name": null,
+            "Site Address": null,
+            "Site Latitude": 52.98333,
+            "Site Longitude": -105.44417,
+            "Source": "SHA",
+            "Status": "Updated"
+          },
+          "geometry_coordinates": [
+            5307248.84264427,
+            1964634.3086369
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 29588,
+          "system_name": "Lagoon",
+          "city": "Birch Hills",
+          "lat": 52.9793,
+          "lon": -105.471,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Estimated",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D29588&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": false,
+      "precision_note": "PHAC SHA-sourced representative point without facility name/address; many values are coarse community coordinates. Treat as approximate community location."
+    },
+    {
+      "site_id": "canada_phac:Brandon",
+      "site_name": "Brandon",
+      "country": "CA",
+      "admin1": "Manitoba",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 49.84188026,
+      "lon": -99.88376254,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json",
+          "source_location_key": "Brandon",
+          "properties": {
+            "Province": "MB",
+            "Region": "Brandon",
+            "Location": "Brandon",
+            "Site Name": "City of Brandon Wastewater Treatment Facility",
+            "Site Address": "4040 Victoria Ave E, Brandon, MB R7A 7L2",
+            "Site Latitude": 49.84188026,
+            "Site Longitude": -99.88376254,
+            "Source": "Google",
+            "Status": "Updated"
+          },
+          "geometry_coordinates": [
+            -99.88376254,
+            49.84188026
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 7047,
+          "system_name": "Water Reclamation Facility",
+          "city": "Brandon",
+          "lat": 49.8365,
+          "lon": -99.8485,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D7047&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": true,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:Bridgewater",
+      "site_name": "Bridgewater",
+      "country": "CA",
+      "admin1": "Nova Scotia",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 44.37273485,
+      "lon": -64.4975629,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json",
+          "source_location_key": "Bridgewater",
+          "properties": {
+            "Province": "NS",
+            "Region": "Bridgewater",
+            "Location": "Bridgewater",
+            "Site Name": "Bridgwater Sewage Treatment",
+            "Site Address": "16 Lahave St, Bridgewater, NS B4V 2T5",
+            "Site Latitude": 44.37273485,
+            "Site Longitude": -64.4975629,
+            "Source": "Google",
+            "Status": "Verified"
+          },
+          "geometry_coordinates": [
+            -64.4975629,
+            44.37273485
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 23758,
+          "system_name": "Bridgewater Wastewater Treatment Plant",
+          "city": "Bridgewater",
+          "lat": 43.5481,
+          "lon": -65.5969,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Estimated",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D23758&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": true,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:Calgary Bonnybrook",
+      "site_name": "Calgary Bonnybrook",
+      "country": "CA",
+      "admin1": "Alberta",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 51.01323,
+      "lon": -114.02507,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+          "source_location_key": "Calgary Bonnybrook",
+          "properties": {
+            "Province": "AB",
+            "Region": "Calgary",
+            "Location": "Calgary Bonnybrook",
+            "Site Name": "null",
+            "Site Address": "null",
+            "Site Latitude": 51.01323,
+            "Site Longitude": -114.02507,
+            "Source": "LIMS Data Excel File",
+            "Status": "Verified",
+            "Code": "CBB"
+          },
+          "geometry_coordinates": [
+            4687382.711414702,
+            1918252.5602008803
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 14276,
+          "system_name": "Bonnybrook Wastewater Treatment Plant",
+          "city": "Calgary",
+          "lat": 51.0097,
+          "lon": -114.0205,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D14276&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": false,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:Calgary Fish Creek",
+      "site_name": "Calgary Fish Creek",
+      "country": "CA",
+      "admin1": "Alberta",
+      "audit_date": "2026-10-04",
+      "status": "unresolved",
+      "lat": null,
+      "lon": null,
+      "location_kind": null,
+      "coordinate_precision": "not_resolved",
+      "identity_match_confidence": null,
+      "match_method": null,
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json"
+      ],
+      "unmatched_reason": "No exact or accepted normalized/independently corroborated alias in either public PHAC site-location file.",
+      "source_records": [],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 14277,
+          "system_name": "Fish Creek Wastewater Treatment Plant",
+          "city": "Calgary",
+          "lat": 50.9114,
+          "lon": -114.0091,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D14277&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ]
+    },
+    {
+      "site_id": "canada_phac:Calgary Pine Creek",
+      "site_name": "Calgary Pine Creek",
+      "country": "CA",
+      "admin1": "Alberta",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 50.86333,
+      "lon": -114.06424,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+          "source_location_key": "Calgary Pine Creek",
+          "properties": {
+            "Province": "AB",
+            "Region": "Calgary",
+            "Location": "Calgary Pine Creek",
+            "Site Name": "null",
+            "Site Address": "null",
+            "Site Latitude": 50.86333,
+            "Site Longitude": -114.06424,
+            "Source": "LIMS Data Excel File",
+            "Status": "Verified",
+            "Code": "CPC"
+          },
+          "geometry_coordinates": [
+            4679156.177421333,
+            1903624.7601697152
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 14278,
+          "system_name": "Pine Creek Wastewater Treatment Plant",
+          "city": "Calgary",
+          "lat": 50.8564,
+          "lon": -113.9809,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D14278&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": false,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:Campbellton",
+      "site_name": "Campbellton",
+      "country": "CA",
+      "admin1": "New Brunswick",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 48.00534597,
+      "lon": -66.65605733,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+          "source_location_key": "Campbellton",
+          "properties": {
+            "Province": "NB",
+            "Region": "Campbellton",
+            "Location": "Campbellton",
+            "Site Name": "Campbellton Waste Water",
+            "Site Address": "89 Ramsay St, Campbellton, NB E3N 1T7",
+            "Site Latitude": 48.00534597,
+            "Site Longitude": -66.65605733,
+            "Source": "Google",
+            "Status": "Verified"
+          },
+          "geometry_coordinates": [
+            8039567.98714156,
+            1687574.64819484
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 23592,
+          "system_name": "WASTEWATER TREATMENT PLANT",
+          "city": "Campbellton",
+          "lat": 48.0076,
+          "lon": -66.6574,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D23592&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": false,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:Canora",
+      "site_name": "Canora",
+      "country": "CA",
+      "admin1": "Saskatchewan",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 51.63333333,
+      "lon": -102.4333333,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json",
+          "source_location_key": "Canora",
+          "properties": {
+            "Province": "SK",
+            "Region": "Canora",
+            "Location": "Canora",
+            "Site Name": null,
+            "Site Address": null,
+            "Site Latitude": 51.63333333,
+            "Site Longitude": -102.4333333,
+            "Source": "SHA",
+            "Status": "Updated"
+          },
+          "geometry_coordinates": [
+            -102.4333333,
+            51.63333333
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 29431,
+          "system_name": "Canora sewage works",
+          "city": "Canora",
+          "lat": 51.6333,
+          "lon": -102.447,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Estimated",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D29431&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": false,
+      "precision_note": "PHAC SHA-sourced representative point without facility name/address; many values are coarse community coordinates. Treat as approximate community location."
+    },
+    {
+      "site_id": "canada_phac:Central Colchester",
+      "site_name": "Central Colchester",
+      "country": "CA",
+      "admin1": "Nova Scotia",
+      "audit_date": "2026-10-04",
+      "status": "unresolved",
+      "lat": null,
+      "lon": null,
+      "location_kind": null,
+      "coordinate_precision": "not_resolved",
+      "identity_match_confidence": null,
+      "match_method": null,
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json"
+      ],
+      "unmatched_reason": "No exact or accepted normalized/independently corroborated alias in either public PHAC site-location file.",
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json",
+          "source_location_key": "Colchester County",
+          "properties": {
+            "Province": "NS",
+            "Region": "Colchester County",
+            "Location": "Colchester County",
+            "Site Name": "Colchester Wastewater Facility�",
+            "Site Address": "3899 Hwy 236, Lower Truro, NS B6L 1J4, Canada",
+            "Site Latitude": 45.36680912,
+            "Site Longitude": -63.343967,
+            "Source": "Google",
+            "Status": "Updated"
+          },
+          "status": "candidate_alias_not_accepted",
+          "reason": "Geographic/facility-name candidate; no verified PHAC rename mapping."
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 10763,
+          "system_name": "Central Colchester Wastewater Treatment Facility",
+          "city": "Truro",
+          "lat": 45.3647,
+          "lon": -63.3369,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Estimated",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D10763&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ]
+    },
+    {
+      "site_id": "canada_phac:City of Charlottetown and Town of Stratford",
+      "site_name": "City of Charlottetown and Town of Stratford",
+      "country": "CA",
+      "admin1": "Prince Edward Island",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 46.24626976,
+      "lon": -63.11204937,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+          "source_location_key": "City of Charlottetown and Town of Stratford",
+          "properties": {
+            "Province": "PEI",
+            "Region": "City of Charlottetown and Town of Stratford",
+            "Location": "City of Charlottetown and Town of Stratford",
+            "Site Name": "Charlottetown Pollution Control Plant",
+            "Site Address": "Charlottetown, PE C1A 9M2",
+            "Site Latitude": 46.24626976,
+            "Site Longitude": -63.11204937,
+            "Source": "Google",
+            "Status": "Updated"
+          },
+          "geometry_coordinates": [
+            8367587.00203016,
+            1619565.64381188
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 11313,
+          "system_name": "Charlottetown Pollution Control Plant",
+          "city": "Charlottetown",
+          "lat": 46.2457,
+          "lon": -63.1119,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D11313&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        },
+        {
+          "facility_id": 22746,
+          "system_name": "East Royalty Lagoon",
+          "city": "Charlottetown",
+          "lat": 46.2729,
+          "lon": -63.0995,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D22746&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": true,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:Dominion-Bridgeport",
+      "site_name": "Dominion-Bridgeport",
+      "country": "CA",
+      "admin1": "Nova Scotia",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 46.21443195,
+      "lon": -59.99930135,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json",
+          "source_location_key": "Dominion-Bridgeport",
+          "properties": {
+            "Province": "NS",
+            "Region": "Dominion-Bridgeport",
+            "Location": "Dominion-Bridgeport",
+            "Site Name": "Dominion-Bridgeport Wastewater Treatment Plant",
+            "Site Address": "20 Cooneys Ln, Glace Bay, NS B1G 1J9",
+            "Site Latitude": 46.21443195,
+            "Site Longitude": -59.99930135,
+            "Source": "Google",
+            "Status": "Updated"
+          },
+          "geometry_coordinates": [
+            -59.99930135,
+            46.21443195
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 24102,
+          "system_name": "Dominion / Bridgeport WWTP",
+          "city": "Dominion",
+          "lat": 46.2173,
+          "lon": -59.9982,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D24102&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": true,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:Edmonton Goldbar",
+      "site_name": "Edmonton Goldbar",
+      "country": "CA",
+      "admin1": "Alberta",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 53.56120813,
+      "lon": -113.4152164,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+          "source_location_key": "Edmonton Goldbar",
+          "properties": {
+            "Province": "AB",
+            "Region": "Edmonton",
+            "Location": "Edmonton Goldbar",
+            "Site Name": "Gold Bar Wastewater Treatment Plant",
+            "Site Address": "10977 50 St NW, Edmonton, AB T6A 2E9",
+            "Site Latitude": 53.56120813,
+            "Site Longitude": -113.4152164,
+            "Source": "Google",
+            "Status": "Verified"
+          },
+          "geometry_coordinates": [
+            4820537.22313926,
+            2168304.46460977
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 1506,
+          "system_name": "Gold Bar Wastewater Treatment Plant",
+          "city": "Edmonton",
+          "lat": 53.5611,
+          "lon": -113.4103,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D1506&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": true,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:Edmundston",
+      "site_name": "Edmundston",
+      "country": "CA",
+      "admin1": "New Brunswick",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 47.368893,
+      "lon": -68.324768,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+          "source_location_key": "Edmundston",
+          "properties": {
+            "Province": "NB",
+            "Region": "Edmundston",
+            "Location": "Edmundston",
+            "Site Name": null,
+            "Site Address": null,
+            "Site Latitude": 47.368893,
+            "Site Longitude": -68.324768,
+            "Source": "Google",
+            "Status": "Updated"
+          },
+          "geometry_coordinates": [
+            7949362.40465435,
+            1574510.32254591
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 23995,
+          "system_name": "Verret lagune",
+          "city": "Edmundston",
+          "lat": 47.35,
+          "lon": -68.3743,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D23995&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        },
+        {
+          "facility_id": 23997,
+          "system_name": "Côté lane lagoon",
+          "city": "Edmundston",
+          "lat": 47.3601,
+          "lon": -68.3198,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D23997&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        },
+        {
+          "facility_id": 23998,
+          "system_name": "St-Jacques 2 lagoon",
+          "city": "Edmundston",
+          "lat": 47.4107,
+          "lon": -68.366,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D23998&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        },
+        {
+          "facility_id": 23999,
+          "system_name": "St-Jacques 1 lagoon",
+          "city": "Edmundston",
+          "lat": 47.4311,
+          "lon": -68.3804,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D23999&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        },
+        {
+          "facility_id": 24000,
+          "system_name": "Saint Basile lagoon",
+          "city": "Edmundston",
+          "lat": 47.3638,
+          "lon": -68.2796,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D24000&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        },
+        {
+          "facility_id": 24001,
+          "system_name": "Boucher SBR mecanical plant",
+          "city": "Edmundston",
+          "lat": 47.3939,
+          "lon": -68.3491,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Estimated",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D24001&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": false,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:Estevan",
+      "site_name": "Estevan",
+      "country": "CA",
+      "admin1": "Saskatchewan",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 49.13333333,
+      "lon": -102.9833333,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+          "source_location_key": "Estevan",
+          "properties": {
+            "Province": "SK",
+            "Region": "Estevan",
+            "Location": "Estevan",
+            "Site Name": null,
+            "Site Address": null,
+            "Site Latitude": 49.13333333,
+            "Site Longitude": -102.9833333,
+            "Source": "SHA",
+            "Status": "Updated"
+          },
+          "geometry_coordinates": [
+            5393286.09670821,
+            1514488.44110699
+          ]
+        }
+      ],
+      "infrastructure_candidates": [],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": false,
+      "precision_note": "PHAC SHA-sourced representative point without facility name/address; many values are coarse community coordinates. Treat as approximate community location."
+    },
+    {
+      "site_id": "canada_phac:Fredericton",
+      "site_name": "Fredericton",
+      "country": "CA",
+      "admin1": "New Brunswick",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 45.95873132,
+      "lon": -66.61845226,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+          "source_location_key": "Fredericton",
+          "properties": {
+            "Province": "NB",
+            "Region": "Fredericton",
+            "Location": "Fredericton",
+            "Site Name": "Barker's Street Treatment Facility",
+            "Site Address": "975 Barker St, Fredericton, NB E3A 3K4",
+            "Site Latitude": 45.95873132,
+            "Site Longitude": -66.61845226,
+            "Source": "LIMS Data Excel File",
+            "Status": "Verified"
+          },
+          "geometry_coordinates": [
+            8130862.44254983,
+            1477078.03488594
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 23842,
+          "system_name": "Barker St. Treatment Facility",
+          "city": "Fredericton",
+          "lat": 45.9586,
+          "lon": -66.6165,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D23842&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        },
+        {
+          "facility_id": 23844,
+          "system_name": "Garden Creek Lagoon",
+          "city": "Fredericton",
+          "lat": 45.9631,
+          "lon": -66.7066,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D23844&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        },
+        {
+          "facility_id": 26958,
+          "system_name": "Hanwell Community",
+          "city": "Fredericton",
+          "lat": 45.936,
+          "lon": -66.7127,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D26958&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": true,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:Haines Junction",
+      "site_name": "Haines Junction",
+      "country": "CA",
+      "admin1": "Yukon",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 60.75922946,
+      "lon": -137.4966361,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json",
+          "source_location_key": "Haines Junction",
+          "properties": {
+            "Province": "YT",
+            "Region": "Haines Junction",
+            "Location": "Haines Junction",
+            "Site Name": "-",
+            "Site Address": "1 Allen Pl, Haines Junction, YT Y0B 1L0",
+            "Site Latitude": 60.75922946,
+            "Site Longitude": -137.4966361,
+            "Source": "LIMS Data Excel File",
+            "Status": "Verified"
+          },
+          "geometry_coordinates": [
+            -137.4966361,
+            60.75922946
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 23910,
+          "system_name": "wastewater lagoon",
+          "city": "Haines Junction",
+          "lat": 60.7644,
+          "lon": -137.5292,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D23910&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": false,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:Halifax Dartmouth",
+      "site_name": "Halifax Dartmouth",
+      "country": "CA",
+      "admin1": "Nova Scotia",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 44.65894242,
+      "lon": -63.55554841,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json",
+          "source_location_key": "Halifax Dartmouth",
+          "properties": {
+            "Province": "NS",
+            "Region": "Halifax",
+            "Location": "Halifax Dartmouth",
+            "Site Name": "Dartmouth Sewage Treatment Plant",
+            "Site Address": "12 Oceanview Dr, Dartmouth, NS",
+            "Site Latitude": 44.65894242,
+            "Site Longitude": -63.55554841,
+            "Source": "Google",
+            "Status": "Updated"
+          },
+          "geometry_coordinates": [
+            -63.55554841,
+            44.65894242
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 11107,
+          "system_name": "Dartmouth Wastewater Treatment Facility",
+          "city": "Dartmouth",
+          "lat": 44.659,
+          "lon": -63.5563,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D11107&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": true,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:Halifax Halifax",
+      "site_name": "Halifax Halifax",
+      "country": "CA",
+      "admin1": "Nova Scotia",
+      "audit_date": "2026-10-04",
+      "status": "source_error_review",
+      "lat": null,
+      "lon": null,
+      "location_kind": null,
+      "coordinate_precision": "not_resolved",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+        "https://www.halifaxwater.ca/notice/fairview-and-halifax-area-wastewater-system-maintenance-1"
+      ],
+      "unmatched_reason": "PHAC Site Name is Herring COVE WWTP; Halifax Water identifies Halifax WWTF separately at 2180 Barrington Street. Sampling identity requires confirmation.",
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+          "source_location_key": "Halifax Halifax",
+          "properties": {
+            "Province": "NS",
+            "Region": "Halifax",
+            "Location": "Halifax Halifax",
+            "Site Name": "Herring COVE WWTP",
+            "Site Address": "-",
+            "Site Latitude": 44.56281322,
+            "Site Longitude": -63.56021586,
+            "Source": "LIMS Data Excel File",
+            "Status": "Verified"
+          },
+          "geometry_coordinates": [
+            8417876.24769632,
+            1432906.86596944
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 20089,
+          "system_name": "Halifax Wastewater Treatment Facility",
+          "city": "Halifax",
+          "lat": 44.6532,
+          "lon": -63.577,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D20089&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": true,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy.",
+      "quality_flag": "facility_name_conflict"
+    },
+    {
+      "site_id": "canada_phac:Halifax Millcove",
+      "site_name": "Halifax Millcove",
+      "country": "CA",
+      "admin1": "Nova Scotia",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 44.71622188,
+      "lon": -63.67281051,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json",
+          "source_location_key": "Halifax Millcove",
+          "properties": {
+            "Province": "NS",
+            "Region": "Halifax",
+            "Location": "Halifax Millcove",
+            "Site Name": "Millcove Water Treatment Facility",
+            "Site Address": "Bedford, NS B4A 4J4",
+            "Site Latitude": 44.71622188,
+            "Site Longitude": -63.67281051,
+            "Source": "Google",
+            "Status": "Updated"
+          },
+          "geometry_coordinates": [
+            -63.67281051,
+            44.71622188
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 20057,
+          "system_name": "Mill Cove Water Pollution Control Centre",
+          "city": "Bedford",
+          "lat": 44.7158,
+          "lon": -63.671,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D20057&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": true,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:Kingston Cataraqui Bay",
+      "site_name": "Kingston Cataraqui Bay",
+      "country": "CA",
+      "admin1": "Ontario",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 44.21468,
+      "lon": -76.55152,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+          "source_location_key": "Kingston Cataraqui Bay",
+          "properties": {
+            "Province": "ON",
+            "Region": "Kingston",
+            "Location": "Kingston Cataraqui Bay",
+            "Site Name": "Kingston Cataraqui Bay",
+            "Site Latitud": 44.21468,
+            "Site Longitude": -76.55152
+          },
+          "geometry_coordinates": [
+            7437982.562985,
+            1041380.001977
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 10411,
+          "system_name": "CATARAQUI BAY WASTEWATER TREATMENT",
+          "city": "Kingston",
+          "lat": 44.2136,
+          "lon": -76.5516,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D10411&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": false,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:La Ronge",
+      "site_name": "La Ronge",
+      "country": "CA",
+      "admin1": "Saskatchewan",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 55.1,
+      "lon": -105.2833333,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+          "source_location_key": "La Ronge",
+          "properties": {
+            "Province": "SK",
+            "Region": "La Ronge",
+            "Location": "La Ronge",
+            "Site Name": null,
+            "Site Address": null,
+            "Site Latitude": 55.1,
+            "Site Longitude": -105.2833333,
+            "Source": "SHA",
+            "Status": "Updated"
+          },
+          "geometry_coordinates": [
+            5366182.63758929,
+            2188978.02913181
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 26890,
+          "system_name": "Sewage Treatment Plant. La Ronge. SK",
+          "city": "La Ronge",
+          "lat": 55.052,
+          "lon": -105.2978,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "estimated",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D26890&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": false,
+      "precision_note": "PHAC SHA-sourced representative point without facility name/address; many values are coarse community coordinates. Treat as approximate community location."
+    },
+    {
+      "site_id": "canada_phac:London Greenway North",
+      "site_name": "London Greenway North",
+      "country": "CA",
+      "admin1": "Ontario",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 42.97549,
+      "lon": -81.2794,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+          "source_location_key": "London Greenway North",
+          "properties": {
+            "Province": "ON",
+            "Region": "London",
+            "Location": "London Greenway North",
+            "Site Name": "London Greenway North",
+            "Site Latitude": 42.97549,
+            "Site Longitude": -81.2794
+          },
+          "geometry_coordinates": [
+            7083520.773887651,
+            825762.2344206492
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 14286,
+          "system_name": "Greenway Pollution Control Centre",
+          "city": "London",
+          "lat": 42.976,
+          "lon": -81.2822,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D14286&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": false,
+      "precision_note": "North and South share identical published latitude/longitude. Preserve both monitoring IDs at the same point; any display offset must be marked as a display offset."
+    },
+    {
+      "site_id": "canada_phac:London Greenway South",
+      "site_name": "London Greenway South",
+      "country": "CA",
+      "admin1": "Ontario",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 42.97549,
+      "lon": -81.2794,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+          "source_location_key": "London Greenway South",
+          "properties": {
+            "Province": "ON",
+            "Region": "London",
+            "Location": "London Greenway South",
+            "Site Name": "London Greenway South",
+            "Site Latitude": 42.97549,
+            "Site Longitude": -81.2794
+          },
+          "geometry_coordinates": [
+            7083520.773887651,
+            824262.2344206492
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 14286,
+          "system_name": "Greenway Pollution Control Centre",
+          "city": "London",
+          "lat": 42.976,
+          "lon": -81.2822,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D14286&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": false,
+      "precision_note": "North and South share identical published latitude/longitude. Preserve both monitoring IDs at the same point; any display offset must be marked as a display offset."
+    },
+    {
+      "site_id": "canada_phac:Lumsden",
+      "site_name": "Lumsden",
+      "country": "CA",
+      "admin1": "Saskatchewan",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 50.64651,
+      "lon": -104.86765,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json",
+          "source_location_key": "Lumsden",
+          "properties": {
+            "Province": "SK",
+            "Region": "Lumsden",
+            "Location": "Lumsden",
+            "Site Name": null,
+            "Site Address": null,
+            "Site Latitude": 50.64651,
+            "Site Longitude": -104.86765,
+            "Source": "SHA",
+            "Status": "Updated"
+          },
+          "geometry_coordinates": [
+            -104.86765,
+            50.64651
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 28899,
+          "system_name": "Lumsden Wastewater System",
+          "city": "Lumsden",
+          "lat": 50.6371,
+          "lon": -104.8597,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Estimated",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D28899&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        },
+        {
+          "facility_id": 62001,
+          "system_name": "Lumsden Wastewater Treatment Plant",
+          "city": "Lumsden",
+          "lat": 50.6527,
+          "lon": -104.8538,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D62001&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": false,
+      "precision_note": "PHAC SHA-sourced representative point without facility name/address; many values are coarse community coordinates. Treat as approximate community location."
+    },
+    {
+      "site_id": "canada_phac:Maple Creek",
+      "site_name": "Maple Creek",
+      "country": "CA",
+      "admin1": "Saskatchewan",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 49.91666666,
+      "lon": -109.4833333,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+          "source_location_key": "Maple Creek",
+          "properties": {
+            "Province": "SK",
+            "Region": "Maple Creek",
+            "Location": "Maple Creek",
+            "Site Name": null,
+            "Site Address": null,
+            "Site Latitude": 49.91666666,
+            "Site Longitude": -109.4833333,
+            "Source": "SHA",
+            "Status": "Updated"
+          },
+          "geometry_coordinates": [
+            4955202.61446513,
+            1704253.82132636
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 23721,
+          "system_name": "Town of Maple Creek",
+          "city": "Maple Creek",
+          "lat": 49.9278,
+          "lon": -109.4748,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D23721&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": false,
+      "precision_note": "PHAC SHA-sourced representative point without facility name/address; many values are coarse community coordinates. Treat as approximate community location."
+    },
+    {
+      "site_id": "canada_phac:Meadow Lake",
+      "site_name": "Meadow Lake",
+      "country": "CA",
+      "admin1": "Saskatchewan",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 54.13333333,
+      "lon": -108.4333333,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+          "source_location_key": "Meadow Lake",
+          "properties": {
+            "Province": "SK",
+            "Region": "Meadow Lake",
+            "Location": "Meadow Lake",
+            "Site Name": null,
+            "Site Address": null,
+            "Site Latitude": 54.13333333,
+            "Site Longitude": -108.4333333,
+            "Source": "SHA",
+            "Status": "Updated"
+          },
+          "geometry_coordinates": [
+            5147217.01112008,
+            2132920.88590361
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 26991,
+          "system_name": "Meadow Lake Wastewater Treatment",
+          "city": "Meadow Lake",
+          "lat": 54.1134,
+          "lon": -108.4641,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D26991&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        },
+        {
+          "facility_id": 56338,
+          "system_name": "Flying Dust Lagoon",
+          "city": "Meadow Lake",
+          "lat": 54.1722,
+          "lon": -108.3677,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D56338&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": false,
+      "precision_note": "PHAC SHA-sourced representative point without facility name/address; many values are coarse community coordinates. Treat as approximate community location."
+    },
+    {
+      "site_id": "canada_phac:Melville",
+      "site_name": "Melville",
+      "country": "CA",
+      "admin1": "Saskatchewan",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 50.95,
+      "lon": -102.8,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "moderate",
+      "match_method": "source spelling correction; unique Saskatchewan place-name match",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json",
+          "source_location_key": "Melvile",
+          "properties": {
+            "Province": "SK",
+            "Region": "Melvile",
+            "Location": "Melvile",
+            "Site Name": null,
+            "Site Address": null,
+            "Site Latitude": 50.95,
+            "Site Longitude": -102.8,
+            "Source": "SHA",
+            "Status": "Updated"
+          },
+          "geometry_coordinates": [
+            -102.8,
+            50.95
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 23797,
+          "system_name": "City of Melville Waste Water Works",
+          "city": "Melville",
+          "lat": 50.9358,
+          "lon": -102.7949,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Estimated",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D23797&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": false,
+      "precision_note": "PHAC SHA-sourced representative point without facility name/address; many values are coarse community coordinates. Treat as approximate community location."
+    },
+    {
+      "site_id": "canada_phac:Miramichi",
+      "site_name": "Miramichi",
+      "country": "CA",
+      "admin1": "New Brunswick",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 47.00126927,
+      "lon": -65.56598217,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+          "source_location_key": "Miramichi",
+          "properties": {
+            "Province": "NB",
+            "Region": "Miramichi",
+            "Location": "Miramichi",
+            "Site Name": "-",
+            "Site Address": "141 Henry St, Miramichi, NB E1V 2N5",
+            "Site Latitude": 47.00126927,
+            "Site Longitude": -65.56598217,
+            "Source": "LIMS Data Excel File",
+            "Status": "Verified"
+          },
+          "geometry_coordinates": [
+            8159753.63878687,
+            1616897.69217653
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 24073,
+          "system_name": "Newcastle Waste Water Treatement Lagoon",
+          "city": "Miramichi",
+          "lat": 46.9908,
+          "lon": -65.5654,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Estimated",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D24073&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        },
+        {
+          "facility_id": 24075,
+          "system_name": "Southside Waste Water Treatment Lagoon",
+          "city": "Miramichi",
+          "lat": 47.043,
+          "lon": -65.4486,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Estimated",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D24075&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        },
+        {
+          "facility_id": 24077,
+          "system_name": "Loggieville Lagoon",
+          "city": "Miramichi",
+          "lat": 46.9905,
+          "lon": -65.5652,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Estimated",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D24077&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": false,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:Moncton",
+      "site_name": "Moncton",
+      "country": "CA",
+      "admin1": "New Brunswick",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 46.07661305,
+      "lon": -64.76780034,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+          "source_location_key": "Moncton",
+          "properties": {
+            "Province": "NB",
+            "Region": "Moncton",
+            "Location": "Moncton",
+            "Site Name": "Greater Moncton Wastewater Commission",
+            "Site Address": "355 Hillsborough Rd, Riverview, NB E1B 1S5",
+            "Site Latitude": 46.07661305,
+            "Site Longitude": -64.76780034,
+            "Source": "Google",
+            "Status": "Verified"
+          },
+          "geometry_coordinates": [
+            8258559.2615727,
+            1547281.18580173
+          ]
+        }
+      ],
+      "infrastructure_candidates": [],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": true,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:Montague",
+      "site_name": "Montague",
+      "country": "CA",
+      "admin1": "Prince Edward Island",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 46.16831282,
+      "lon": -62.6516316,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json",
+          "source_location_key": "Montague",
+          "properties": {
+            "Province": "PEI",
+            "Region": "Montague",
+            "Location": "Montague",
+            "Site Name": "Town of Three Rivers",
+            "Site Address": "172 Fraser St, Montague, PE C0A 1R0",
+            "Site Latitude": 46.16831282,
+            "Site Longitude": -62.6516316,
+            "Source": "LIMS Data Excel File",
+            "Status": "Verified"
+          },
+          "geometry_coordinates": [
+            -62.6516316,
+            46.16831282
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 25337,
+          "system_name": "Montague Wastewater Treatment Plant",
+          "city": "Montague",
+          "lat": 46.1644,
+          "lon": -62.6446,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D25337&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": false,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:Montreal North",
+      "site_name": "Montreal North",
+      "country": "CA",
+      "admin1": "Quebec",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 45.68029695,
+      "lon": -73.52195901,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+          "source_location_key": "Montreal North",
+          "properties": {
+            "Province": "QC",
+            "Region": "Montreal",
+            "Location": "Montreal North",
+            "Site Name": "-",
+            "Site Address": "-",
+            "Site Latitude": 45.68029695,
+            "Site Longitude": -73.52195901,
+            "Source": "Google",
+            "Status": "Updated"
+          },
+          "geometry_coordinates": [
+            7629480.92561836,
+            1264954.53157898
+          ]
+        }
+      ],
+      "infrastructure_candidates": [],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": false,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:Montreal South",
+      "site_name": "Montreal South",
+      "country": "CA",
+      "admin1": "Quebec",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 45.67123753,
+      "lon": -73.52419468,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+          "source_location_key": "Montreal South",
+          "properties": {
+            "Province": "QC",
+            "Region": "Montreal",
+            "Location": "Montreal South",
+            "Site Name": "-",
+            "Site Address": "-",
+            "Site Latitude": 45.67123753,
+            "Site Longitude": -73.52419468,
+            "Source": "Google",
+            "Status": "Updated"
+          },
+          "geometry_coordinates": [
+            7629602.00282456,
+            1263925.23511093
+          ]
+        }
+      ],
+      "infrastructure_candidates": [],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": false,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:Moose Jaw",
+      "site_name": "Moose Jaw",
+      "country": "CA",
+      "admin1": "Saskatchewan",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 50.4,
+      "lon": -105.5333333,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+          "source_location_key": "Moose Jaw",
+          "properties": {
+            "Province": "SK",
+            "Region": "Moose Jaw",
+            "Location": "Moose Jaw",
+            "Site Name": null,
+            "Site Address": null,
+            "Site Latitude": 50.4,
+            "Site Longitude": -105.5333333,
+            "Source": "SHA",
+            "Status": "Updated"
+          },
+          "geometry_coordinates": [
+            5240775.01119933,
+            1687740.17695748
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 22423,
+          "system_name": "City of Moose Jaw WWTP",
+          "city": "Moose Jaw",
+          "lat": 50.3899,
+          "lon": -105.5076,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Estimated",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D22423&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": false,
+      "precision_note": "PHAC SHA-sourced representative point without facility name/address; many values are coarse community coordinates. Treat as approximate community location."
+    },
+    {
+      "site_id": "canada_phac:North Battleford",
+      "site_name": "North Battleford",
+      "country": "CA",
+      "admin1": "Saskatchewan",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 52.76416144,
+      "lon": -108.3228436,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+          "source_location_key": "North Battleford",
+          "properties": {
+            "Province": "SK",
+            "Region": "North Battleford",
+            "Location": "North Battleford",
+            "Site Name": "North Battleford Waste Water Treatment Plant",
+            "Site Address": "North Battleford, SK S0M 0E0",
+            "Site Latitude": 52.76416144,
+            "Site Longitude": -108.3228436,
+            "Source": "Google",
+            "Status": "Updated"
+          },
+          "geometry_coordinates": [
+            5115673.49770974,
+            1985974.94774009
+          ]
+        }
+      ],
+      "infrastructure_candidates": [],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": true,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:Pasqua",
+      "site_name": "Pasqua",
+      "country": "CA",
+      "admin1": "Saskatchewan",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 50.73648,
+      "lon": -103.99088,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json",
+          "source_location_key": "Pasqua",
+          "properties": {
+            "Province": "SK",
+            "Region": "Pasqua",
+            "Location": "Pasqua",
+            "Site Name": null,
+            "Site Address": null,
+            "Site Latitude": 50.73648,
+            "Site Longitude": -103.99088,
+            "Source": "SHA",
+            "Status": "Updated"
+          },
+          "geometry_coordinates": [
+            -103.99088,
+            50.73648
+          ]
+        }
+      ],
+      "infrastructure_candidates": [],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": false,
+      "precision_note": "PHAC SHA-sourced representative point without facility name/address; many values are coarse community coordinates. Treat as approximate community location."
+    },
+    {
+      "site_id": "canada_phac:Peel G.E. Booth",
+      "site_name": "Peel G.E. Booth",
+      "country": "CA",
+      "admin1": "Ontario",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 43.57,
+      "lon": -79.65,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+          "source_location_key": "Peel G.E. Booth",
+          "properties": {
+            "Province": "ON",
+            "Region": "Peel Region",
+            "Location": "Peel G.E. Booth",
+            "Site Name": "Peel G.E. Booth",
+            "Site Latitude": 43.57,
+            "Site Longitude": -79.65
+          },
+          "geometry_coordinates": [
+            7204995.438680338,
+            915150.3577799515
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 23276,
+          "system_name": "G.E. Booth Wastewater Treatment Plant",
+          "city": "Mississauga",
+          "lat": 43.5788,
+          "lon": -79.5435,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D23276&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": false,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:Prince Albert",
+      "site_name": "Prince Albert",
+      "country": "CA",
+      "admin1": "Saskatchewan",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 53.20684694,
+      "lon": -105.6908729,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+          "source_location_key": "Prince Albert",
+          "properties": {
+            "Province": "SK",
+            "Region": "Prince Albert",
+            "Location": "Prince Albert",
+            "Site Name": "Prince Albert Waste Water",
+            "Site Address": "2000 1 St E, Prince Albert, SK S6V 7P3",
+            "Site Latitude": 53.20684694,
+            "Site Longitude": -105.6908729,
+            "Source": "Google",
+            "Status": "Updated"
+          },
+          "geometry_coordinates": [
+            5296570.97932324,
+            1992080.91840188
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 21192,
+          "system_name": "JW Oliver Waste Water Plant",
+          "city": "Prince Albert",
+          "lat": 53.2075,
+          "lon": -105.6891,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D21192&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": false,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:Regina",
+      "site_name": "Regina",
+      "country": "CA",
+      "admin1": "Saskatchewan",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 50.4760421,
+      "lon": -104.7524946,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+          "source_location_key": "Regina",
+          "properties": {
+            "Province": "SK",
+            "Region": "Regina",
+            "Location": "Regina",
+            "Site Name": "EPCOR - Regina Wastewater Service",
+            "Site Address": "100 Fleming Rd, Regina, SK S4M 0A1",
+            "Site Latitude": 50.4760421,
+            "Site Longitude": -104.7524946,
+            "Source": "Google",
+            "Status": "Updated"
+          },
+          "geometry_coordinates": [
+            5296497.69883594,
+            1684537.71167225
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 7436,
+          "system_name": "Wastewater Facility",
+          "city": "Regina",
+          "lat": 50.4767,
+          "lon": -104.7531,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D7436&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": true,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:Sackville",
+      "site_name": "Sackville",
+      "country": "CA",
+      "admin1": "New Brunswick",
+      "audit_date": "2026-10-04",
+      "status": "unresolved",
+      "lat": null,
+      "lon": null,
+      "location_kind": null,
+      "coordinate_precision": "not_resolved",
+      "identity_match_confidence": null,
+      "match_method": null,
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json"
+      ],
+      "unmatched_reason": "No exact or accepted normalized/independently corroborated alias in either public PHAC site-location file.",
+      "source_records": [],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 25243,
+          "system_name": "Crescent Street WWTP",
+          "city": "Sackville",
+          "lat": 45.889,
+          "lon": -64.3485,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D25243&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        },
+        {
+          "facility_id": 25244,
+          "system_name": "Middle Sackville Lagoon",
+          "city": "Sackville",
+          "lat": 45.9174,
+          "lon": -64.3604,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D25244&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ]
+    },
+    {
+      "site_id": "canada_phac:Saint John - Eastern Site",
+      "site_name": "Saint John - Eastern Site",
+      "country": "CA",
+      "admin1": "New Brunswick",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 45.26255614,
+      "lon": -66.01988567,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "moderate",
+      "match_method": "source address 441 Red Head Road independently identifies Eastern Wastewater Treatment Facility in City of Saint John tender",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+        "https://saintjohn.ca/sites/default/files/documents/681001T.bid%20polymer_0.pdf"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+          "source_location_key": "Saint John",
+          "properties": {
+            "Province": "NB",
+            "Region": "Saint John",
+            "Location": "Saint John",
+            "Site Name": "-",
+            "Site Address": "441 Red Head Rd, Saint John, NB E2P 1J3",
+            "Site Latitude": 45.26255614,
+            "Site Longitude": -66.01988567,
+            "Source": "LIMS Data Excel File",
+            "Status": "Verified"
+          },
+          "geometry_coordinates": [
+            8205150.10340914,
+            1423345.02164605
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 22568,
+          "system_name": "Eastern Wastewater Treatment Facility",
+          "city": "Saint John",
+          "lat": 45.2644,
+          "lon": -66.016,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D22568&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": false,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:Saint John - Lancaster Site",
+      "site_name": "Saint John - Lancaster Site",
+      "country": "CA",
+      "admin1": "New Brunswick",
+      "audit_date": "2026-10-04",
+      "status": "unresolved",
+      "lat": null,
+      "lon": null,
+      "location_kind": null,
+      "coordinate_precision": "not_resolved",
+      "identity_match_confidence": null,
+      "match_method": null,
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json"
+      ],
+      "unmatched_reason": "No exact or accepted normalized/independently corroborated alias in either public PHAC site-location file.",
+      "source_records": [],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 7951,
+          "system_name": "Lancaster Lagoon WWTP",
+          "city": "Saint John",
+          "lat": 45.2363,
+          "lon": -66.1131,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D7951&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ]
+    },
+    {
+      "site_id": "canada_phac:Saskatoon",
+      "site_name": "Saskatoon",
+      "country": "CA",
+      "admin1": "Saskatchewan",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 52.18231392,
+      "lon": -106.6059578,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+          "source_location_key": "Saskatoon",
+          "properties": {
+            "Province": "SK",
+            "Region": "Saskatoon",
+            "Location": "Saskatoon",
+            "Site Name": "Wastewater Treatment Plant",
+            "Site Address": "470 Whiteswan Dr, Saskatoon, SK S7K 6Z7",
+            "Site Latitude": 52.18231392,
+            "Site Longitude": -106.6059578,
+            "Source": "Google",
+            "Status": "Updated"
+          },
+          "geometry_coordinates": [
+            5211957.30354387,
+            1895943.79061331
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 1258,
+          "system_name": "Cigar Lake Operation",
+          "city": "Saskatoon",
+          "lat": 58.0613,
+          "lon": -104.5608,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D1258&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        },
+        {
+          "facility_id": 12876,
+          "system_name": "WASTEWATER TREATMENT PLANT",
+          "city": "Saskatoon",
+          "lat": 52.1827,
+          "lon": -106.6033,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D12876&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": true,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:Souris",
+      "site_name": "Souris",
+      "country": "CA",
+      "admin1": "Prince Edward Island",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 46.35510121,
+      "lon": -62.2550395,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json",
+          "source_location_key": "Souris",
+          "properties": {
+            "Province": "PEI",
+            "Region": "Souris",
+            "Location": "Souris",
+            "Site Name": "-",
+            "Site Address": "75 Main St, Souris, PE C0A 2B0",
+            "Site Latitude": 46.35510121,
+            "Site Longitude": -62.2550395,
+            "Source": "LIMS Data Excel File",
+            "Status": "Verified"
+          },
+          "geometry_coordinates": [
+            -62.2550395,
+            46.35510121
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 25728,
+          "system_name": "Souris Wastewater Treatment Facility",
+          "city": "Souris",
+          "lat": 46.3454,
+          "lon": -62.2471,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D25728&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": false,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:Southey",
+      "site_name": "Southey",
+      "country": "CA",
+      "admin1": "Saskatchewan",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 50.93333333,
+      "lon": -104.5,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+          "source_location_key": "Southey",
+          "properties": {
+            "Province": "SK",
+            "Region": "Southey",
+            "Location": "Southey",
+            "Site Name": null,
+            "Site Address": null,
+            "Site Latitude": 50.93333333,
+            "Site Longitude": -104.5,
+            "Source": "SHA",
+            "Status": "Updated"
+          },
+          "geometry_coordinates": [
+            5323940.48811845,
+            1730544.03473026
+          ]
+        }
+      ],
+      "infrastructure_candidates": [],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": false,
+      "precision_note": "PHAC SHA-sourced representative point without facility name/address; many values are coarse community coordinates. Treat as approximate community location."
+    },
+    {
+      "site_id": "canada_phac:St. John's",
+      "site_name": "St. John's",
+      "country": "CA",
+      "admin1": "Newfoundland and Labrador",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 47.55431323,
+      "lon": -52.71014409,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+          "source_location_key": "St. John's",
+          "properties": {
+            "Province": "NL",
+            "Region": "St. John's",
+            "Location": "St. John's",
+            "Site Name": "Riverhead Wastewater Treatment Facility",
+            "Site Address": "209 Southside Rd, St. John's, NL A1E 1A1",
+            "Site Latitude": 47.55431323,
+            "Site Longitude": -52.71014409,
+            "Source": "Google",
+            "Status": "Verified"
+          },
+          "geometry_coordinates": [
+            8980677.53105656,
+            2151771.20014193
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 9603,
+          "system_name": "Riverhead Wastewater Treatment Facility",
+          "city": "St. John's",
+          "lat": 47.5542,
+          "lon": -52.7098,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D9603&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": true,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:St. Stephen",
+      "site_name": "St. Stephen",
+      "country": "CA",
+      "admin1": "New Brunswick",
+      "audit_date": "2026-10-04",
+      "status": "unresolved",
+      "lat": null,
+      "lon": null,
+      "location_kind": null,
+      "coordinate_precision": "not_resolved",
+      "identity_match_confidence": null,
+      "match_method": null,
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json"
+      ],
+      "unmatched_reason": "No exact or accepted normalized/independently corroborated alias in either public PHAC site-location file.",
+      "source_records": [],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 25115,
+          "system_name": "St. Stephen Lagoon",
+          "city": "Dufferin",
+          "lat": 45.1911,
+          "lon": -67.2626,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D25115&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ]
+    },
+    {
+      "site_id": "canada_phac:Sudbury",
+      "site_name": "Sudbury",
+      "country": "CA",
+      "admin1": "Ontario",
+      "audit_date": "2026-10-04",
+      "status": "unresolved",
+      "lat": null,
+      "lon": null,
+      "location_kind": null,
+      "coordinate_precision": "not_resolved",
+      "identity_match_confidence": null,
+      "match_method": null,
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json"
+      ],
+      "unmatched_reason": "No exact or accepted normalized/independently corroborated alias in either public PHAC site-location file.",
+      "source_records": [],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 9220,
+          "system_name": "Sudbury Wastewater Treatment Plant",
+          "city": "Sudbury",
+          "lat": 46.4647,
+          "lon": -81.0352,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D9220&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ]
+    },
+    {
+      "site_id": "canada_phac:Summerside",
+      "site_name": "Summerside",
+      "country": "CA",
+      "admin1": "Prince Edward Island",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 46.39624377,
+      "lon": -63.81118734,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json",
+          "source_location_key": "Summerside",
+          "properties": {
+            "Province": "PEI",
+            "Region": "Summerside",
+            "Location": "Summerside",
+            "Site Name": "Summerside Pollution Control",
+            "Site Address": "15 Seaweed Rd, Summerside, PE C1N 0B2",
+            "Site Latitude": 46.39624377,
+            "Site Longitude": -63.81118734,
+            "Source": "Google",
+            "Status": "Verified"
+          },
+          "geometry_coordinates": [
+            -63.81118734,
+            46.39624377
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 23528,
+          "system_name": "Summerside Waste Water Treatment Facility",
+          "city": "Summerside",
+          "lat": 46.3961,
+          "lon": -63.8113,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D23528&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        },
+        {
+          "facility_id": 23529,
+          "system_name": "Summerside Lagoon System",
+          "city": "Summerside",
+          "lat": 46.4309,
+          "lon": -63.8012,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D23529&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": true,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:Swift Current",
+      "site_name": "Swift Current",
+      "country": "CA",
+      "admin1": "Saskatchewan",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 50.30671,
+      "lon": -107.79045,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+          "source_location_key": "Swift Current",
+          "properties": {
+            "Province": "SK",
+            "Region": "Swift Current",
+            "Location": "Swift Current",
+            "Site Name": null,
+            "Site Address": null,
+            "Site Latitude": 50.30671,
+            "Site Longitude": -107.79045,
+            "Source": "SHA",
+            "Status": "Updated"
+          },
+          "geometry_coordinates": [
+            5082878.42928221,
+            1714535.91237284
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 23522,
+          "system_name": "SCWWTP",
+          "city": "Swift Current",
+          "lat": 50.3068,
+          "lon": -107.7604,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D23522&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": false,
+      "precision_note": "PHAC SHA-sourced representative point without facility name/address; many values are coarse community coordinates. Treat as approximate community location."
+    },
+    {
+      "site_id": "canada_phac:Toronto Ashbridges Bay",
+      "site_name": "Toronto Ashbridges Bay",
+      "country": "CA",
+      "admin1": "Ontario",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 43.65527819,
+      "lon": -79.32203944,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+          "source_location_key": "Toronto Ashbridges Bay",
+          "properties": {
+            "Province": "ON",
+            "Region": "Toronto",
+            "Location": "Toronto Ashbridges Bay",
+            "Site Name": "Ashbridges Bay Wastewater Treatment Plant",
+            "Site Address": "9 Leslie St, Toronto, ON M4M 3M9",
+            "Site Latitude": 43.65527819,
+            "Site Longitude": -79.32203944,
+            "Source": "Google",
+            "Status": "Updated"
+          },
+          "geometry_coordinates": [
+            7229726.96394357,
+            929918.747296069
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 19140,
+          "system_name": "Ashbridges Bay Treatment Plant",
+          "city": "Toronto",
+          "lat": 43.6574,
+          "lon": -79.3167,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D19140&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": true,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:Toronto Highland Creek",
+      "site_name": "Toronto Highland Creek",
+      "country": "CA",
+      "admin1": "Ontario",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 43.76688702,
+      "lon": -79.15070697,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json",
+          "source_location_key": "Toronto Highland Creek",
+          "properties": {
+            "Province": "ON",
+            "Region": "Toronto",
+            "Location": "Toronto Highland Creek",
+            "Site Name": "Highland Creek Treatment Plant",
+            "Site Address": "51 Beechgrove Dr, Scarborough, ON M1E 3Z3",
+            "Site Latitude": 43.76688702,
+            "Site Longitude": -79.15070697,
+            "Source": "Google",
+            "Status": "Updated"
+          },
+          "geometry_coordinates": [
+            -79.15070697,
+            43.76688702
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 23353,
+          "system_name": "Highland Creek Treatment Plant",
+          "city": "Toronto",
+          "lat": 43.7664,
+          "lon": -79.1489,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D23353&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": true,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:Toronto Humber",
+      "site_name": "Toronto Humber",
+      "country": "CA",
+      "admin1": "Ontario",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 43.63159283,
+      "lon": -79.48133388,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+          "source_location_key": "Toronto Humber",
+          "properties": {
+            "Province": "ON",
+            "Region": "Toronto",
+            "Location": "Toronto Humber",
+            "Site Name": "Humber Wastewater Treatment Plant",
+            "Site Address": "130 The Queensway, Etobicoke, ON M8Y 1H9",
+            "Site Latitude": 43.63159283,
+            "Site Longitude": -79.48133388,
+            "Source": "Google",
+            "Status": "Updated"
+          },
+          "geometry_coordinates": [
+            7217339.55336435,
+            924711.650926705
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 17251,
+          "system_name": "Humber Treatment Plant",
+          "city": "Toronto",
+          "lat": 43.6336,
+          "lon": -79.4768,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D17251&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": true,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:Toronto North Toronto",
+      "site_name": "Toronto North Toronto",
+      "country": "CA",
+      "admin1": "Ontario",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 43.69984854,
+      "lon": -79.35699482,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json",
+          "source_location_key": "Toronto North Toronto",
+          "properties": {
+            "Province": "ON",
+            "Region": "Toronto",
+            "Location": "Toronto North Toronto",
+            "Site Name": "North Toronto Wastewater Treatment Plant",
+            "Site Address": "21 Redway Rd, East York, ON M4H 1P6",
+            "Site Latitude": 43.69984854,
+            "Site Longitude": -79.35699482,
+            "Source": "Google",
+            "Status": "Verified"
+          },
+          "geometry_coordinates": [
+            -79.35699482,
+            43.69984854
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 17231,
+          "system_name": "North Toronto Treatment Plant",
+          "city": "Toronto",
+          "lat": 43.6998,
+          "lon": -79.3571,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D17231&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": true,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:Trenton",
+      "site_name": "Trenton",
+      "country": "CA",
+      "admin1": "Nova Scotia",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 45.61085232,
+      "lon": -62.62853399,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json",
+          "source_location_key": "Trenton",
+          "properties": {
+            "Province": "NS",
+            "Region": "Trenton",
+            "Location": "Trenton",
+            "Site Name": "-",
+            "Site Address": "31 Acadia St, Trenton, NS B0K 1X0",
+            "Site Latitude": 45.61085232,
+            "Site Longitude": -62.62853399,
+            "Source": "LIMS Data Excel File",
+            "Status": "Verified"
+          },
+          "geometry_coordinates": [
+            -62.62853399,
+            45.61085232
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 8782,
+          "system_name": "EAST RIVER ENVIRONMENTAL CONTROL CENTRE",
+          "city": "Trenton",
+          "lat": 45.6053,
+          "lon": -62.6424,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D8782&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        },
+        {
+          "facility_id": 24452,
+          "system_name": "pictou landing wastewater plant",
+          "city": "trenton",
+          "lat": 45.6049,
+          "lon": -62.6418,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Estimated",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D24452&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": false,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:Unity",
+      "site_name": "Unity",
+      "country": "CA",
+      "admin1": "Saskatchewan",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 52.45,
+      "lon": -109.1666666,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json",
+          "source_location_key": "Unity",
+          "properties": {
+            "Province": "SK",
+            "Region": "Unity",
+            "Location": "Unity",
+            "Site Name": null,
+            "Site Address": null,
+            "Site Latitude": 52.45,
+            "Site Longitude": -109.1666666,
+            "Source": "SHA",
+            "Status": "Updated"
+          },
+          "geometry_coordinates": [
+            -109.1666666,
+            52.45
+          ]
+        }
+      ],
+      "infrastructure_candidates": [],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": false,
+      "precision_note": "PHAC SHA-sourced representative point without facility name/address; many values are coarse community coordinates. Treat as approximate community location."
+    },
+    {
+      "site_id": "canada_phac:Vancouver Annacis Island",
+      "site_name": "Vancouver Annacis Island",
+      "country": "CA",
+      "admin1": "British Columbia",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 49.16539335,
+      "lon": -122.9505982,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+          "source_location_key": "Vancouver Annacis Island",
+          "properties": {
+            "Province": "BC",
+            "Region": "Vancouver",
+            "Location": "Vancouver Annacis Island",
+            "Site Name": "Annacis Wastewater Treatment Plant",
+            "Site Address": "1299 Derwent Way, Delta, BC V3M 5V9",
+            "Site Latitude": 49.16539335,
+            "Site Longitude": -122.9505982,
+            "Source": "Google",
+            "Status": "Updated"
+          },
+          "geometry_coordinates": [
+            4023622.63100103,
+            1990009.55668679
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 1618,
+          "system_name": "Annacis Island Wastewater Treatment Plant",
+          "city": "Delta",
+          "lat": 49.1643,
+          "lon": -122.9508,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D1618&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": true,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:Vancouver Iona Island",
+      "site_name": "Vancouver Iona Island",
+      "country": "CA",
+      "admin1": "British Columbia",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 49.21739798,
+      "lon": -123.2018253,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+          "source_location_key": "Vancouver Iona Island",
+          "properties": {
+            "Province": "BC",
+            "Region": "Vancouver",
+            "Location": "Vancouver Iona Island",
+            "Site Name": "Iona Island Treatment Plant",
+            "Site Address": "1000 Ferguson Rd, Richmond, BC V7B 1W8",
+            "Site Latitude": 49.21739798,
+            "Site Longitude": -123.2018253,
+            "Source": "Google",
+            "Status": "Updated"
+          },
+          "geometry_coordinates": [
+            4010206.17844775,
+            2003729.66785036
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 1619,
+          "system_name": "Iona Island Wastewater Treatment Plant",
+          "city": "Richmond",
+          "lat": 49.2174,
+          "lon": -123.2038,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D1619&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": true,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:Vancouver Lions Gate",
+      "site_name": "Vancouver Lions Gate",
+      "country": "CA",
+      "admin1": "British Columbia",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 49.31982154,
+      "lon": -123.1353431,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json",
+          "source_location_key": "Vancouver Lions Gate",
+          "properties": {
+            "Province": "BC",
+            "Region": "Vancouver",
+            "Location": "Vancouver Lions Gate",
+            "Site Name": "Lions Gate Wastewater Plant",
+            "Site Address": "101 Bridge Rd, West Vancouver, BC V7P 3R2",
+            "Site Latitude": 49.31982154,
+            "Site Longitude": -123.1353431,
+            "Source": "Google",
+            "Status": "Updated"
+          },
+          "geometry_coordinates": [
+            -123.1353431,
+            49.31982154
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 14989,
+          "system_name": "Lions Gate Wastewater Treatment Plant",
+          "city": "West Vancouver",
+          "lat": 49.318,
+          "lon": -123.1368,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D14989&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": true,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:Vancouver Lulu Island",
+      "site_name": "Vancouver Lulu Island",
+      "country": "CA",
+      "admin1": "British Columbia",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 49.11508279,
+      "lon": -123.1473075,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json",
+          "source_location_key": "Vancouver Lulu Island",
+          "properties": {
+            "Province": "BC",
+            "Region": "Vancouver",
+            "Location": "Vancouver Lulu Island",
+            "Site Name": "Lulu Island Wastewater Treatment Plant",
+            "Site Address": "13500 Gilbert Rd., Richmond, BC V7E 2H8",
+            "Site Latitude": 49.11508279,
+            "Site Longitude": -123.1473075,
+            "Source": "Google",
+            "Status": "Updated"
+          },
+          "geometry_coordinates": [
+            -123.1473075,
+            49.11508279
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 14733,
+          "system_name": "Lulu Island Wastewater Treatment Plant",
+          "city": "Richmond",
+          "lat": 49.115,
+          "lon": -123.1466,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D14733&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": true,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:Vancouver Northwest Langley",
+      "site_name": "Vancouver Northwest Langley",
+      "country": "CA",
+      "admin1": "British Columbia",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 49.19023021,
+      "lon": -122.664767,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json",
+          "source_location_key": "Vancouver Northwest Langley",
+          "properties": {
+            "Province": "BC",
+            "Region": "Vancouver",
+            "Location": "Vancouver Northwest Langley",
+            "Site Name": "Northwest Langley Wastewater Treatment Plant",
+            "Site Address": "10301 201 St, Langley Twp, BC V1M 3G8",
+            "Site Latitude": 49.19023021,
+            "Site Longitude": -122.664767,
+            "Source": "Google",
+            "Status": "Updated"
+          },
+          "geometry_coordinates": [
+            -122.664767,
+            49.19023021
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 14990,
+          "system_name": "Northwest Langley Wastewater Treatment Plant",
+          "city": "Township of Langley",
+          "lat": 49.1913,
+          "lon": -122.6646,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D14990&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": true,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:Victoria",
+      "site_name": "Victoria",
+      "country": "CA",
+      "admin1": "British Columbia",
+      "audit_date": "2026-10-04",
+      "status": "unresolved",
+      "lat": null,
+      "lon": null,
+      "location_kind": null,
+      "coordinate_precision": "not_resolved",
+      "identity_match_confidence": null,
+      "match_method": null,
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json"
+      ],
+      "unmatched_reason": "No exact or accepted normalized/independently corroborated alias in either public PHAC site-location file. Victoria city-name matches include unrelated systems; none establishes the monitoring site identity.",
+      "source_records": [],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 23261,
+          "system_name": "PA REGION - William Head Institution",
+          "city": "Victoria",
+          "lat": 48.3394,
+          "lon": -123.5359,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Estimated",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D23261&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        },
+        {
+          "facility_id": 23624,
+          "system_name": "Maliview Wastewater Treatment Plant",
+          "city": "Victoria",
+          "lat": 48.9075,
+          "lon": -123.5281,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Estimated",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D23624&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        },
+        {
+          "facility_id": 29755,
+          "system_name": "CFB Esquimalt - Rocky Point Sewage System",
+          "city": "Victoria",
+          "lat": 48.3365,
+          "lon": -123.5544,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Estimated",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D29755&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ]
+    },
+    {
+      "site_id": "canada_phac:Watrous",
+      "site_name": "Watrous",
+      "country": "CA",
+      "admin1": "Saskatchewan",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 51.66666666,
+      "lon": -105.4666666,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json",
+          "source_location_key": "Watrous",
+          "properties": {
+            "Province": "SK",
+            "Region": "Watrous",
+            "Location": "Watrous",
+            "Site Name": null,
+            "Site Address": null,
+            "Site Latitude": 51.66666666,
+            "Site Longitude": -105.4666666,
+            "Source": "SHA",
+            "Status": "Updated"
+          },
+          "geometry_coordinates": [
+            -105.4666666,
+            51.66666666
+          ]
+        }
+      ],
+      "infrastructure_candidates": [],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": false,
+      "precision_note": "PHAC SHA-sourced representative point without facility name/address; many values are coarse community coordinates. Treat as approximate community location."
+    },
+    {
+      "site_id": "canada_phac:Weyburn",
+      "site_name": "Weyburn",
+      "country": "CA",
+      "admin1": "Saskatchewan",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 49.66666666,
+      "lon": -103.85,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+          "source_location_key": "Weyburn",
+          "properties": {
+            "Province": "SK",
+            "Region": "Weyburn",
+            "Location": "Weyburn",
+            "Site Name": null,
+            "Site Address": null,
+            "Site Latitude": 49.66666666,
+            "Site Longitude": -103.85,
+            "Source": "SHA",
+            "Status": "Updated"
+          },
+          "geometry_coordinates": [
+            5275063.04740796,
+            1823429.15056944
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 23385,
+          "system_name": "Weyburn Lagoon",
+          "city": "Weyburn",
+          "lat": 49.5416,
+          "lon": -103.7621,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Estimated",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D23385&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": false,
+      "precision_note": "PHAC SHA-sourced representative point without facility name/address; many values are coarse community coordinates. Treat as approximate community location."
+    },
+    {
+      "site_id": "canada_phac:Whitehorse - Marwell",
+      "site_name": "Whitehorse - Marwell",
+      "country": "CA",
+      "admin1": "Yukon",
+      "audit_date": "2026-10-04",
+      "status": "source_error_review",
+      "lat": null,
+      "lon": null,
+      "location_kind": null,
+      "coordinate_precision": "not_resolved",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json"
+      ],
+      "unmatched_reason": "Source longitude +135.0523 is outside Canada; retained as source evidence, no silent sign correction.",
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+          "source_location_key": "Whitehorse - Marwell",
+          "properties": {
+            "Province": "YT",
+            "Region": "Whitehorse",
+            "Location": "Whitehorse - Marwell",
+            "Site Name": "Whitehorse - Marwell",
+            "Site Address": "-",
+            "Site Latitude": 60.7197,
+            "Site Longitude": 135.0523,
+            "Source": "Google",
+            "Status": "Updated"
+          },
+          "geometry_coordinates": [
+            4082470.953343,
+            3458992.338034
+          ]
+        }
+      ],
+      "infrastructure_candidates": [],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": false,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy.",
+      "quality_flag": "invalid_longitude_sign"
+    },
+    {
+      "site_id": "canada_phac:Winnipeg North End",
+      "site_name": "Winnipeg North End",
+      "country": "CA",
+      "admin1": "Manitoba",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 49.95086989,
+      "lon": -97.10555717,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+          "source_location_key": "Winnipeg North End",
+          "properties": {
+            "Province": "MB",
+            "Region": "Winnipeg",
+            "Location": "Winnipeg North End",
+            "Site Name": "Winnipeg Water Pollution Control",
+            "Site Address": "2230 Main St, Winnipeg, MB R2V 4T8",
+            "Site Latitude": 49.95086989,
+            "Site Longitude": -97.10555717,
+            "Source": "Google",
+            "Status": "Verified"
+          },
+          "geometry_coordinates": [
+            5825779.14394084,
+            1549971.74001235
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 14257,
+          "system_name": "North End Water Pollution Control Centre (NEWPCC)",
+          "city": "Winnipeg",
+          "lat": 49.952,
+          "lon": -97.1094,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D14257&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": true,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:Winnipeg South End",
+      "site_name": "Winnipeg South End",
+      "country": "CA",
+      "admin1": "Manitoba",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 49.79545075,
+      "lon": -97.09696833,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+          "source_location_key": "Winnipeg South End",
+          "properties": {
+            "Province": "MB",
+            "Region": "Winnipeg",
+            "Location": "Winnipeg South End",
+            "Site Name": "Winnipeg Pollution Control Ctr",
+            "Site Address": "100 Ed Spencer Dr, Winnipeg, MB R2N 4G3",
+            "Site Latitude": 49.79545075,
+            "Site Longitude": -97.09696833,
+            "Source": "Google",
+            "Status": "Verified"
+          },
+          "geometry_coordinates": [
+            5824976.0660638,
+            1532749.62462549
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 14254,
+          "system_name": "South End Water Pollution Control Centre (SEWPCC)",
+          "city": "Winnipeg",
+          "lat": 49.7951,
+          "lon": -97.0958,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D14254&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": true,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:Winnipeg West End",
+      "site_name": "Winnipeg West End",
+      "country": "CA",
+      "admin1": "Manitoba",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 49.83537868,
+      "lon": -97.33299067,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json",
+          "source_location_key": "Winnipeg West End",
+          "properties": {
+            "Province": "MB",
+            "Region": "Winnipeg",
+            "Location": "Winnipeg West End",
+            "Site Name": "West End Water Pollution Control Ctr",
+            "Site Address": "7740 Wilkes Ave, Headingley, MB R4H 1B8",
+            "Site Latitude": 49.83537868,
+            "Site Longitude": -97.33299067,
+            "Source": "Google",
+            "Status": "Verified"
+          },
+          "geometry_coordinates": [
+            -97.33299067,
+            49.83537868
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 14258,
+          "system_name": "West End Water Pollution Control Centre (WEWPCC)",
+          "city": "Winnipeg",
+          "lat": 49.8346,
+          "lon": -97.3335,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D14258&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": true,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:Yarmouth",
+      "site_name": "Yarmouth",
+      "country": "CA",
+      "admin1": "Nova Scotia",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 43.83745,
+      "lon": -66.11738,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json",
+          "source_location_key": "Yarmouth",
+          "properties": {
+            "Province": "NS",
+            "Region": "Yarmouth",
+            "Location": "Yarmouth",
+            "Site Name": null,
+            "Site Address": null,
+            "Site Latitude": 43.83745,
+            "Site Longitude": -66.11738,
+            "Source": "LIMS Data Excel File",
+            "Status": "Verified"
+          },
+          "geometry_coordinates": [
+            -66.11738,
+            43.83745
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 25635,
+          "system_name": "Town of Yarmouth Wastewater Treatment Plant",
+          "city": "yarmouth",
+          "lat": 43.8235,
+          "lon": -66.1251,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "verified",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D25635&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": false,
+      "precision_note": "Published by PHAC for this monitoring-site key. Numeric decimal precision is not evidence of sampling-point accuracy."
+    },
+    {
+      "site_id": "canada_phac:Yorkton",
+      "site_name": "Yorkton",
+      "country": "CA",
+      "admin1": "Saskatchewan",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 51.21666666,
+      "lon": -102.4666666,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "high",
+      "match_method": "exact_location_key",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json",
+          "source_location_key": "Yorkton",
+          "properties": {
+            "Province": "SK",
+            "Region": "Yorkton",
+            "Location": "Yorkton",
+            "Site Name": null,
+            "Site Address": null,
+            "Site Latitude": 51.21666666,
+            "Site Longitude": -102.4666666,
+            "Source": "SHA",
+            "Status": "Updated"
+          },
+          "geometry_coordinates": [
+            5468696.36168746,
+            1735617.36713477
+          ]
+        }
+      ],
+      "infrastructure_candidates": [
+        {
+          "facility_id": 25533,
+          "system_name": "H.M. Bailey Water Pollution Control Plant",
+          "city": "Yorkton",
+          "lat": 51.2402,
+          "lon": -102.4439,
+          "location_kind": "final_discharge",
+          "point_type": "Final Discharge Point",
+          "verification_status": "Estimated",
+          "identity_match_method": "facility-name or municipality-name candidate; no PHAC sampling-ID crosswalk",
+          "source_url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=Facility_id%3D25533&outFields=*&returnGeometry=true&outSR=4326&f=json",
+          "may_be_used_as_sampling_point": false
+        }
+      ],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": false,
+      "precision_note": "PHAC SHA-sourced representative point without facility name/address; many values are coarse community coordinates. Treat as approximate community location."
+    },
+    {
+      "site_id": "canada_phac:Île-à-la-Crosse",
+      "site_name": "Île-à-la-Crosse",
+      "country": "CA",
+      "admin1": "Saskatchewan",
+      "audit_date": "2026-10-04",
+      "status": "official_point",
+      "lat": 55.508861,
+      "lon": -107.986826,
+      "location_kind": "official_map_representative",
+      "coordinate_precision": "not_independently_established",
+      "identity_match_confidence": "moderate",
+      "match_method": "source replacement-character encoding repair; unique Saskatchewan place-name match",
+      "evidence_urls": [
+        "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json"
+      ],
+      "unmatched_reason": null,
+      "source_records": [
+        {
+          "source_url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json",
+          "source_location_key": "�le-�-la-Crosse",
+          "properties": {
+            "Province": "SK",
+            "Region": "�le-�-la-Crosse",
+            "Location": "�le-�-la-Crosse",
+            "Site Name": null,
+            "Site Address": null,
+            "Site Latitude": 55.508861,
+            "Site Longitude": -107.986826,
+            "Source": "SHA",
+            "Status": "Updated"
+          },
+          "geometry_coordinates": [
+            -107.986826,
+            55.508861
+          ]
+        }
+      ],
+      "infrastructure_candidates": [],
+      "source_coordinate_note": "Use the Site Latitude/Site Longitude properties; siteLoc1 geometry coordinates are projected map positions, not longitude/latitude.",
+      "facility_context_in_source": false,
+      "precision_note": "PHAC SHA-sourced representative point without facility name/address; many values are coarse community coordinates. Treat as approximate community location."
+    }
+  ]
+}

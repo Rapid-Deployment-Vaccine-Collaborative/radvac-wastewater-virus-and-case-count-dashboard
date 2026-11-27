@@ -1,0 +1,787 @@
+{
+   "type":"Topology",
+   "arcs":[
+      
+   ],
+   "objects":{
+      "siteFeatures":{
+         "type":"GeometryCollection",
+         "geometries":[
+
+
+			{
+			"type":"Point",
+               "coordinates":[
+                  7437982.562985,
+                  1041380.001977
+               ],
+               "properties":{
+                  "Province":"ON",
+                  "Region":"Kingston",
+                  "Location":"Kingston Cataraqui Bay",
+                  "Site Name":"Kingston Cataraqui Bay",
+                  "Site Latitud":44.21468,
+                  "Site Longitude":-76.55152
+               }
+            },
+		        {
+          "type": "Point",
+          "coordinates": [
+            7083520.773887651,
+            825762.2344206492
+          ],
+          "properties": {
+            "Province": "ON",
+			"Region":"London",
+            "Location": "London Greenway North",
+			"Site Name":"London Greenway North",
+            "Site Latitude": 42.97549,
+            "Site Longitude": -81.2794
+          }
+        },
+        {
+          "type": "Point",
+          "coordinates": [
+            7083520.773887651,
+            824262.2344206492
+          ],
+          "properties": {
+            "Province": "ON",
+			"Region":"London",
+            "Location": "London Greenway South",
+			"Site Name":"London Greenway South",
+            "Site Latitude": 42.97549,
+            "Site Longitude": -81.2794
+          }
+        },
+            {
+               "type":"Point",
+               "coordinates":[
+                  7204995.438680338,
+                  915150.3577799515
+               ],
+               "properties":{
+                  "Province":"ON",
+                  "Region":"Peel Region",
+                  "Location":"Peel G.E. Booth",
+                  "Site Name":"Peel G.E. Booth",
+                  "Site Latitude":43.57,
+                  "Site Longitude":-79.65
+               }
+            },
+            {
+               "type":"Point",
+               "coordinates":[
+                  4820537.22313926,
+                  2168304.46460977
+               ],
+               "properties":{
+                  "Province":"AB",
+                  "Region":"Edmonton",
+                  "Location":"Edmonton Goldbar",
+                  "Site Name":"Gold Bar Wastewater Treatment Plant",
+                  "Site Address":"10977 50 St NW, Edmonton, AB T6A 2E9",
+                  "Site Latitude":53.56120813,
+                  "Site Longitude":-113.4152164,
+                  "Source":"Google",
+                  "Status":"Verified"
+               }
+            },
+            {
+               "type":"Point",
+               "coordinates":[
+                  4023622.63100103,
+                  1990009.55668679
+               ],
+               "properties":{
+                  "Province":"BC",
+                  "Region":"Vancouver",
+                  "Location":"Vancouver Annacis Island",
+                  "Site Name":"Annacis Wastewater Treatment Plant",
+                  "Site Address":"1299 Derwent Way, Delta, BC V3M 5V9",
+                  "Site Latitude":49.16539335,
+                  "Site Longitude":-122.9505982,
+                  "Source":"Google",
+                  "Status":"Updated"
+               }
+            },
+            {
+               "type":"Point",
+               "coordinates":[
+                  4010206.17844775,
+                  2003729.66785036
+               ],
+               "properties":{
+                  "Province":"BC",
+                  "Region":"Vancouver",
+                  "Location":"Vancouver Iona Island",
+                  "Site Name":"Iona Island Treatment Plant",
+                  "Site Address":"1000 Ferguson Rd, Richmond, BC V7B 1W8",
+                  "Site Latitude":49.21739798,
+                  "Site Longitude":-123.2018253,
+                  "Source":"Google",
+                  "Status":"Updated"
+               }
+            },
+
+
+   
+            {
+               "type":"Point",
+               "coordinates":[
+                  5825779.14394084,
+                  1549971.74001235
+               ],
+               "properties":{
+                  "Province":"MB",
+                  "Region":"Winnipeg",
+                  "Location":"Winnipeg North End",
+                  "Site Name":"Winnipeg Water Pollution Control",
+                  "Site Address":"2230 Main St, Winnipeg, MB R2V 4T8",
+                  "Site Latitude":49.95086989,
+                  "Site Longitude":-97.10555717,
+                  "Source":"Google",
+                  "Status":"Verified"
+               }
+            },
+
+            {
+               "type":"Point",
+               "coordinates":[
+                  5824976.0660638,
+                  1532749.62462549
+               ],
+               "properties":{
+                  "Province":"MB",
+                  "Region":"Winnipeg",
+                  "Location":"Winnipeg South End",
+                  "Site Name":"Winnipeg Pollution Control Ctr",
+                  "Site Address":"100 Ed Spencer Dr, Winnipeg, MB R2N 4G3",
+                  "Site Latitude":49.79545075,
+                  "Site Longitude":-97.09696833,
+                  "Source":"Google",
+                  "Status":"Verified"
+               }
+            },
+            {
+               "type":"Point",
+               "coordinates":[
+                  8124852.28296824,
+                  1678373.62817846
+               ],
+               "properties":{
+                  "Province":"NB",
+                  "Region":"Bathurst",
+                  "Location":"Bathurst",
+                  "Site Name":"-",
+                  "Site Address":"165 Riverside Dr, Bathurst, NB E2A 2L6",
+                  "Site Latitude":47.62939502,
+                  "Site Longitude":-65.66202408,
+                  "Source":"LIMS Data Excel File",
+                  "Status":"Verified"
+               }
+            },
+            {
+               "type":"Point",
+               "coordinates":[
+                  8039567.98714156,
+                  1687574.64819484
+               ],
+               "properties":{
+                  "Province":"NB",
+                  "Region":"Campbellton",
+                  "Location":"Campbellton",
+                  "Site Name":"Campbellton Waste Water",
+                  "Site Address":"89 Ramsay St, Campbellton, NB E3N 1T7",
+                  "Site Latitude":48.00534597,
+                  "Site Longitude":-66.65605733,
+                  "Source":"Google",
+                  "Status":"Verified"
+               }
+            },
+            {
+               "type":"Point",
+               "coordinates":[
+                  8130862.44254983,
+                  1477078.03488594
+               ],
+               "properties":{
+                  "Province":"NB",
+                  "Region":"Fredericton",
+                  "Location":"Fredericton",
+                  "Site Name":"Barker's Street Treatment Facility",
+                  "Site Address":"975 Barker St, Fredericton, NB E3A 3K4",
+                  "Site Latitude":45.95873132,
+                  "Site Longitude":-66.61845226,
+                  "Source":"LIMS Data Excel File",
+                  "Status":"Verified"
+               }
+            },
+            {
+               "type":"Point",
+               "coordinates":[
+                  8159753.63878687,
+                  1616897.69217653
+               ],
+               "properties":{
+                  "Province":"NB",
+                  "Region":"Miramichi",
+                  "Location":"Miramichi",
+                  "Site Name":"-",
+                  "Site Address":"141 Henry St, Miramichi, NB E1V 2N5",
+                  "Site Latitude":47.00126927,
+                  "Site Longitude":-65.56598217,
+                  "Source":"LIMS Data Excel File",
+                  "Status":"Verified"
+               }
+            },
+            {
+               "type":"Point",
+               "coordinates":[
+                  8258559.2615727,
+                  1547281.18580173
+               ],
+               "properties":{
+                  "Province":"NB",
+                  "Region":"Moncton",
+                  "Location":"Moncton",
+                  "Site Name":"Greater Moncton Wastewater Commission",
+                  "Site Address":"355 Hillsborough Rd, Riverview, NB E1B 1S5",
+                  "Site Latitude":46.07661305,
+                  "Site Longitude":-64.76780034,
+                  "Source":"Google",
+                  "Status":"Verified"
+               }
+            },
+            {
+               "type":"Point",
+               "coordinates":[
+                  8205150.10340914,
+                  1423345.02164605
+               ],
+               "properties":{
+                  "Province":"NB",
+                  "Region":"Saint John",
+                  "Location":"Saint John",
+                  "Site Name":"-",
+                  "Site Address":"441 Red Head Rd, Saint John, NB E2P 1J3",
+                  "Site Latitude":45.26255614,
+                  "Site Longitude":-66.01988567,
+                  "Source":"LIMS Data Excel File",
+                  "Status":"Verified"
+               }
+            },
+            {
+               "type":"Point",
+               "coordinates":[
+                  7949362.40465435,
+                  1574510.32254591
+               ],
+               "properties":{
+                  "Province":"NB",
+                  "Region":"Edmundston",
+                  "Location":"Edmundston",
+                  "Site Name":null,
+                  "Site Address":null,
+                  "Site Latitude":47.368893,
+                  "Site Longitude":-68.324768,
+                  "Source":"Google",
+                  "Status":"Updated"
+               }
+            },
+            {
+               "type":"Point",
+               "coordinates":[
+                  8980677.53105656,
+                  2151771.20014193
+               ],
+               "properties":{
+                  "Province":"NL",
+                  "Region":"St. John's",
+                  "Location":"St. John's",
+                  "Site Name":"Riverhead Wastewater Treatment Facility",
+                  "Site Address":"209 Southside Rd, St. John's, NL A1E 1A1",
+                  "Site Latitude":47.55431323,
+                  "Site Longitude":-52.71014409,
+                  "Source":"Google",
+                  "Status":"Verified"
+               }
+            },
+
+            {
+               "type":"Point",
+               "coordinates":[
+                  8417876.24769632,
+                  1432906.86596944
+               ],
+               "properties":{
+                  "Province":"NS",
+                  "Region":"Halifax",
+                  "Location":"Halifax Halifax",
+                  "Site Name":"Herring COVE WWTP",
+                  "Site Address":"-",
+                  "Site Latitude":44.56281322,
+                  "Site Longitude":-63.56021586,
+                  "Source":"LIMS Data Excel File",
+                  "Status":"Verified"
+               }
+            },
+
+            {
+               "type":"Point",
+               "coordinates":[
+                  7229726.96394357,
+                  929918.747296069
+               ],
+               "properties":{
+                  "Province":"ON",
+                  "Region":"Toronto",
+                  "Location":"Toronto Ashbridges Bay",
+                  "Site Name":"Ashbridges Bay Wastewater Treatment Plant",
+                  "Site Address":"9 Leslie St, Toronto, ON M4M 3M9",
+                  "Site Latitude":43.65527819,
+                  "Site Longitude":-79.32203944,
+                  "Source":"Google",
+                  "Status":"Updated"
+               }
+            },
+
+            {
+               "type":"Point",
+               "coordinates":[
+                  7217339.55336435,
+                  924711.650926705
+               ],
+               "properties":{
+                  "Province":"ON",
+                  "Region":"Toronto",
+                  "Location":"Toronto Humber",
+                  "Site Name":"Humber Wastewater Treatment Plant",
+                  "Site Address":"130 The Queensway, Etobicoke, ON M8Y 1H9",
+                  "Site Latitude":43.63159283,
+                  "Site Longitude":-79.48133388,
+                  "Source":"Google",
+                  "Status":"Updated"
+               }
+            },
+            {
+               "type":"Point",
+               "coordinates":[
+                  4082470.953343,
+                  3458992.338034
+               ],
+               "properties":{
+                  "Province":"YT",
+                  "Region":"Whitehorse",
+                  "Location":"Whitehorse - Marwell",
+                  "Site Name":"Whitehorse - Marwell",
+                  "Site Address":"-",
+                  "Site Latitude":60.7197,
+                  "Site Longitude":135.0523,
+                  "Source":"Google",
+                  "Status":"Updated"
+               }
+            },
+            {
+               "type":"Point",
+               "coordinates":[
+                  8367587.00203016,
+                  1619565.64381188
+               ],
+               "properties":{
+                  "Province":"PEI",
+                  "Region":"City of Charlottetown and Town of Stratford",
+                  "Location":"City of Charlottetown and Town of Stratford",
+                  "Site Name":"Charlottetown Pollution Control Plant",
+                  "Site Address":"Charlottetown, PE C1A 9M2",
+                  "Site Latitude":46.24626976,
+                  "Site Longitude":-63.11204937,
+                  "Source":"Google",
+                  "Status":"Updated"
+               }
+            },
+            {
+               "type":"Point",
+               "coordinates":[
+                  7629480.92561836,
+                  1264954.53157898
+               ],
+               "properties":{
+                  "Province":"QC",
+                  "Region":"Montreal",
+                  "Location":"Montreal North",
+                  "Site Name":"-",
+                  "Site Address":"-",
+                  "Site Latitude":45.68029695,
+                  "Site Longitude":-73.52195901,
+                  "Source":"Google",
+                  "Status":"Updated"
+               }
+            },
+            {
+               "type":"Point",
+               "coordinates":[
+                  7629602.00282456,
+                  1263925.23511093
+               ],
+               "properties":{
+                  "Province":"QC",
+                  "Region":"Montreal",
+                  "Location":"Montreal South",
+                  "Site Name":"-",
+                  "Site Address":"-",
+                  "Site Latitude":45.67123753,
+                  "Site Longitude":-73.52419468,
+                  "Source":"Google",
+                  "Status":"Updated"
+               }
+            },
+            {
+               "type":"Point",
+               "coordinates":[
+                  5115673.49770974,
+                  1985974.94774009
+               ],
+               "properties":{
+                  "Province":"SK",
+                  "Region":"North Battleford",
+                  "Location":"North Battleford",
+                  "Site Name":"North Battleford Waste Water Treatment Plant",
+                  "Site Address":"North Battleford, SK S0M 0E0",
+                  "Site Latitude":52.76416144,
+                  "Site Longitude":-108.3228436,
+                  "Source":"Google",
+                  "Status":"Updated"
+               }
+            },
+            {
+               "type":"Point",
+               "coordinates":[
+                  5296570.97932324,
+                  1992080.91840188
+               ],
+               "properties":{
+                  "Province":"SK",
+                  "Region":"Prince Albert",
+                  "Location":"Prince Albert",
+                  "Site Name":"Prince Albert Waste Water",
+                  "Site Address":"2000 1 St E, Prince Albert, SK S6V 7P3",
+                  "Site Latitude":53.20684694,
+                  "Site Longitude":-105.6908729,
+                  "Source":"Google",
+                  "Status":"Updated"
+               }
+            },
+            {
+               "type":"Point",
+               "coordinates":[
+                  5296497.69883594,
+                  1684537.71167225
+               ],
+               "properties":{
+                  "Province":"SK",
+                  "Region":"Regina",
+                  "Location":"Regina",
+                  "Site Name":"EPCOR - Regina Wastewater Service",
+                  "Site Address":"100 Fleming Rd, Regina, SK S4M 0A1",
+                  "Site Latitude":50.4760421,
+                  "Site Longitude":-104.7524946,
+                  "Source":"Google",
+                  "Status":"Updated"
+               }
+            },
+            {
+               "type":"Point",
+               "coordinates":[
+                  5211957.30354387,
+                  1895943.79061331
+               ],
+               "properties":{
+                  "Province":"SK",
+                  "Region":"Saskatoon",
+                  "Location":"Saskatoon",
+                  "Site Name":"Wastewater Treatment Plant",
+                  "Site Address":"470 Whiteswan Dr, Saskatoon, SK S7K 6Z7",
+                  "Site Latitude":52.18231392,
+                  "Site Longitude":-106.6059578,
+                  "Source":"Google",
+                  "Status":"Updated"
+               }
+            },
+            {
+               "type":"Point",
+               "coordinates":[
+                  5240775.01119933,
+                  1687740.17695748
+               ],
+               "properties":{
+                  "Province":"SK",
+                  "Region":"Moose Jaw",
+                  "Location":"Moose Jaw",
+                  "Site Name":null,
+                  "Site Address":null,
+                  "Site Latitude":50.4,
+                  "Site Longitude":-105.5333333,
+                  "Source":"SHA",
+                  "Status":"Updated"
+               }
+            },
+            {
+               "type":"Point",
+               "coordinates":[
+                  5082878.42928221,
+                  1714535.91237284
+               ],
+               "properties":{
+                  "Province":"SK",
+                  "Region":"Swift Current",
+                  "Location":"Swift Current",
+                  "Site Name":null,
+                  "Site Address":null,
+                  "Site Latitude":50.30671,
+                  "Site Longitude":-107.79045,
+                  "Source":"SHA",
+                  "Status":"Updated"
+               }
+            },
+            {
+               "type":"Point",
+               "coordinates":[
+                  5468696.36168746,
+                  1735617.36713477
+               ],
+               "properties":{
+                  "Province":"SK",
+                  "Region":"Yorkton",
+                  "Location":"Yorkton",
+                  "Site Name":null,
+                  "Site Address":null,
+                  "Site Latitude":51.21666666,
+                  "Site Longitude":-102.4666666,
+                  "Source":"SHA",
+                  "Status":"Updated"
+               }
+            },
+             {
+               "type":"Point",
+               "coordinates":[
+                  5116279.78756727,
+                  1982311.63547342
+               ],
+               "properties":{
+                  "Province":"SK",
+                  "Region":"Battleford",
+                  "Location":"Battleford",
+                  "Site Name":null,
+                  "Site Address":null,
+                  "Site Latitude":52.73333333,
+                  "Site Longitude":-108.3,
+                  "Source":"SHA",
+                  "Status":"Updated"
+               }
+            },
+            {
+               "type":"Point",
+               "coordinates":[
+                  5323940.48811845,
+                  1730544.03473026
+               ],
+               "properties":{
+                  "Province":"SK",
+                  "Region":"Southey",
+                  "Location":"Southey",
+                  "Site Name":null,
+                  "Site Address":null,
+                  "Site Latitude":50.93333333,
+                  "Site Longitude":-104.5,
+                  "Source":"SHA",
+                  "Status":"Updated"
+               }
+            },
+            {
+               "type":"Point",
+               "coordinates":[
+                  5275063.04740796,
+                  1823429.15056944
+               ],
+               "properties":{
+                  "Province":"SK",
+                  "Region":"Weyburn",
+                  "Location":"Weyburn",
+                  "Site Name":null,
+                  "Site Address":null,
+                  "Site Latitude":49.66666666,
+                  "Site Longitude":-103.85,
+                  "Source":"SHA",
+                  "Status":"Updated"
+               }
+            },
+             {
+               "type":"Point",
+               "coordinates":[
+                  5307248.84264427,
+                  1964634.3086369
+               ],
+               "properties":{
+                  "Province":"SK",
+                  "Region":"Birch Hills",
+                  "Location":"Birch Hills",
+                  "Site Name":null,
+                  "Site Address":null,
+                  "Site Latitude":52.98333,
+                  "Site Longitude":-105.44417,
+                  "Source":"SHA",
+                  "Status":"Updated"
+               }
+            },
+            {
+               "type":"Point",
+               "coordinates":[
+                  5191003.06830305,
+                  1611769.07120233
+               ],
+               "properties":{
+                  "Province":"SK",
+                  "Region":"Assiniboia",
+                  "Location":"Assiniboia",
+                  "Site Name":null,
+                  "Site Address":null,
+                  "Site Latitude":49.63333333,
+                  "Site Longitude":-105.9833333,
+                  "Source":"SHA",
+                  "Status":"Updated"
+               }
+            },
+            {
+               "type":"Point",
+               "coordinates":[
+                  5366182.63758929,
+                  2188978.02913181
+               ],
+               "properties":{
+                  "Province":"SK",
+                  "Region":"La Ronge",
+                  "Location":"La Ronge",
+                  "Site Name":null,
+                  "Site Address":null,
+                  "Site Latitude":55.1,
+                  "Site Longitude":-105.2833333,
+                  "Source":"SHA",
+                  "Status":"Updated"
+               }
+            },
+             {
+               "type":"Point",
+               "coordinates":[
+                  5147217.01112008,
+                  2132920.88590361
+               ],
+               "properties":{
+                  "Province":"SK",
+                  "Region":"Meadow Lake",
+                  "Location":"Meadow Lake",
+                  "Site Name":null,
+                  "Site Address":null,
+                  "Site Latitude":54.13333333,
+                  "Site Longitude":-108.4333333,
+                  "Source":"SHA",
+                  "Status":"Updated"
+               }
+            },
+              {
+               "type":"Point",
+               "coordinates":[
+                  5393286.09670821,
+                  1514488.44110699
+               ],
+               "properties":{
+                  "Province":"SK",
+                  "Region":"Estevan",
+                  "Location":"Estevan",
+                  "Site Name":null,
+                  "Site Address":null,
+                  "Site Latitude":49.13333333,
+                  "Site Longitude":-102.9833333,
+                  "Source":"SHA",
+                  "Status":"Updated"
+               }
+            },
+            {
+               "type":"Point",
+               "coordinates":[
+                  4955202.61446513,
+                  1704253.82132636
+               ],
+               "properties":{
+                  "Province":"SK",
+                  "Region":"Maple Creek",
+                  "Location":"Maple Creek",
+                  "Site Name":null,
+                  "Site Address":null,
+                  "Site Latitude":49.91666666,
+                  "Site Longitude":-109.4833333,
+                  "Source":"SHA",
+                  "Status":"Updated"
+               }
+            },
+             {
+               "type":"Point",
+               "coordinates":[
+                  4687382.711414702,
+                  1918252.5602008803
+               ],
+               "properties":{
+                  "Province":"AB",
+                  "Region":"Calgary",
+                  "Location":"Calgary Bonnybrook",
+                  "Site Name":"null",
+                  "Site Address":"null",
+                  "Site Latitude":51.01323,
+                  "Site Longitude":-114.02507,
+                  "Source":"LIMS Data Excel File",
+                  "Status":"Verified",
+                  "Code":"CBB"
+               }
+            },
+            {
+               "type":"Point",
+               "coordinates":[
+                  4679156.177421333,
+                  1903624.7601697152
+               ],
+               "properties":{
+                  "Province":"AB",
+                  "Region":"Calgary",
+                  "Location":"Calgary Pine Creek",
+                  "Site Name":"null",
+                  "Site Address":"null",
+                  "Site Latitude":50.86333,
+                  "Site Longitude":-114.06424,
+                  "Source":"LIMS Data Excel File",
+                  "Status":"Verified",
+                  "Code":"CPC"
+               }
+            },
+            {
+               "type":"Point",
+               "coordinates":[
+                  5308241.918077,
+                  9047981.418723
+               ],
+               "properties":{
+                  "Province":"ON",
+                  "Region":"London",
+                  "Location":"London Admin",
+                  "Site Name":"null",
+                  "Site Address":"null",
+                  "Site Latitude":50.86333,
+                  "Site Longitude":-114.06424,
+                  "Source":"LIMS Data Excel File",
+                  "Status":"Verified",
+                  "Code":"CPC"
+               }
+            }
+         ]
+      }
+   }
+}

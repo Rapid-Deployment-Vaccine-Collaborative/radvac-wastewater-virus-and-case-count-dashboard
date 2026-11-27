@@ -1,0 +1,25 @@
+{
+  "retrieved_as_of": "2026-10-04",
+  "sources": [
+    {
+      "file": "phac-siteLoc1.json",
+      "sha256": "2f3ef39394eb240146c3091aa24b08fd6cdb67b87e4299ad11f13d70484f0d76",
+      "url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc1.json"
+    },
+    {
+      "file": "phac-siteLoc.json",
+      "sha256": "071ba2abe29020b8489b03deb8b196d90dbf9d1ed5e98a436ce271dbdc54e53a",
+      "url": "https://health-infobase.canada.ca/src/json/wastewater/siteLoc.json"
+    },
+    {
+      "file": "phac-wastewater-map.js",
+      "sha256": "7410674e045fd5f47aa65d2dff5b7e59b9e895d37da3dfea1c387ec9aebe8989",
+      "url": "https://health-infobase.canada.ca/src/js/wastewater/v3/wastewater.js"
+    },
+    {
+      "file": "eccc-treatment-types.json",
+      "sha256": "dcec1ada86be14ebda259a0a6958c8f50b1748f6ac0d1c21f05dd87d0b2303c4",
+      "url": "https://maps-cartes.ec.gc.ca/arcgis/rest/services/DMS/Treatment_types/MapServer/1/query?where=1%3D1&outFields=*&returnGeometry=true&outSR=4326&f=json"
+    }
+  ]
+}
