@@ -194,15 +194,12 @@ export default function Dashboard({ initialView = "trends" }: { initialView?: "t
           ))}
         </div>
         <div className="controls">
-          {PATHOGENS.map((p) => (
+          {/* Only pathogens with ingested data (plus the selected one while meta loads). */}
+          {PATHOGENS.filter((p) => availablePathogens.has(p) || p === pathogen).map((p) => (
             <button
               key={p}
               className={`chip ${p === pathogen ? "active" : ""}`}
-              disabled={!availablePathogens.has(p)}
               onClick={() => setPathogen(p)}
-              title={
-                availablePathogens.has(p) ? "" : "No data ingested yet"
-              }
             >
               {PATHOGEN_LABELS[p]}
             </button>
