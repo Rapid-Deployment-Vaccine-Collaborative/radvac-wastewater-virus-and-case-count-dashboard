@@ -22,7 +22,7 @@ export default function UnitsPage() {
       </header>
 
       <main className="content prose">
-        <p className="muted">
+        <p>
           The wastewater trend chart has two y-axis modes: <strong>within-site activity</strong>{" "}
           (the default) and <strong>source units</strong>. Each answers a different question, and
           each can mislead in its own way.
