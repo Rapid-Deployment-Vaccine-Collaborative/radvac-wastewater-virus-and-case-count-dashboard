@@ -8,6 +8,24 @@ import type { SeasonalEntry } from "../lib/aggregates";
 import type { TrendYMode } from "./TrendChart";
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+// Days per month in a non-leap year; only used to label the hover readout.
+const MONTH_DAYS = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+
+/** x is months since Jan 1 (0 = Jan 1, 12 = end of Dec 31) → "Mar 14". */
+function fmtMonthDay(x: number | null): string {
+  if (x == null || !Number.isFinite(x)) return "";
+  const m = Math.min(11, Math.max(0, Math.floor(x)));
+  const day = Math.min(MONTH_DAYS[m], Math.floor((x - m) * MONTH_DAYS[m]) + 1);
+  return `${MONTHS[m]} ${day}`;
+}
+
+/**
+ * Each month's name sits on the tick for its first day. The final tick (12) is the end of
+ * Dec 31: it gets a gridline but no label, which would collide with "Dec".
+ */
+function monthTick(s: number): string {
+  return MONTHS[s] ?? "";
+}
 
 /** Older years cool (blue) → newer years warm (red), so seasonality reads at a glance. */
 function colorForYear(idx: number, total: number): string {
@@ -61,7 +79,8 @@ export default function SeasonalChart({
     const perYear = ys.map((y) => {
       const pts = entry.years[y]; // sorted by x
       const sm = smooth(pts.map((p) => p[valueIdx] ?? 0), smoothWeeks);
-      return pts.map(([x], i) => [x, sm[i]] as [number, number | null]);
+      // Stored x is 1-based (1 = Jan 1); shift so the axis runs 0 (Jan 1) → 12 (Dec 31).
+      return pts.map(([x], i) => [Number((x - 1).toFixed(4)), sm[i]] as [number, number | null]);
     });
     const xset = new Set<number>();
     for (const pairs of perYear) for (const [x] of pairs) xset.add(x);
@@ -86,7 +105,7 @@ export default function SeasonalChart({
       width: el.clientWidth || 640,
       height: 360,
       scales: {
-        x: { time: false, range: [1, 13] },
+        x: { time: false, range: [0, 12] },
         y:
           mode === "activity"
             ? { range: [0, 100] }
@@ -100,8 +119,8 @@ export default function SeasonalChart({
           stroke: "#94a3c4",
           grid: { stroke: "#26315044" },
           ticks: { stroke: "#26315044" },
-          splits: () => Array.from({ length: 12 }, (_, i) => i + 1),
-          values: (_u, splits) => splits.map((s) => MONTHS[s - 1] ?? ""),
+          splits: () => Array.from({ length: 13 }, (_, i) => i),
+          values: (_u, splits) => splits.map(monthTick),
         },
         {
           stroke: "#94a3c4",
@@ -114,7 +133,7 @@ export default function SeasonalChart({
         },
       ],
       series: [
-        { label: "Month" },
+        { label: "Date", value: (_u: uPlot, v: number | null) => fmtMonthDay(v) },
         ...years.map((y, i) => ({
           label: y,
           stroke: colorForYear(i, years.length),
