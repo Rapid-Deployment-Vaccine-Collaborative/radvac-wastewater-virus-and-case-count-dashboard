@@ -90,7 +90,7 @@ export default function ClinicalDashboard({ initial = {} }: { initial?: Clinical
   );
   const [admin1, setAdmin1] = useState((initial.state ?? "ALL").toUpperCase());
   const [range, setRange] = useState<ClinicalRange>("3y");
-  const [overlay, setOverlay] = useState(true);
+  const [overlay, setOverlay] = useState(false); // wastewater overlay is opt-in
 
   useEffect(() => {
     loadClinicalIndex()
