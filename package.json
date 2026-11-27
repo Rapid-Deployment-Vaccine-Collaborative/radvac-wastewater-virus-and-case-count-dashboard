@@ -14,7 +14,8 @@
     "ingest": "tsx ingestion/run.ts",
     "ingest:all": "tsx ingestion/run.ts --all",
     "typecheck": "tsc --noEmit && tsc --noEmit -p ingestion/tsconfig.json",
-    "test": "tsx --test tests/*.test.ts"
+    "test": "tsx --test tests/*.test.ts",
+    "ingest:clinical": "tsx ingestion/run-clinical.ts"
   },
   "dependencies": {
     "@duckdb/duckdb-wasm": "^1.29.0",

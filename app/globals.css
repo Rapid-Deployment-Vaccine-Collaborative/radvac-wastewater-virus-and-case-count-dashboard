@@ -41,6 +41,17 @@ a:hover {
   border-bottom: 1px solid var(--border);
   background: var(--panel);
 }
+.app-header .header-logo {
+  align-self: center;
+  display: flex;
+  /* The SVG's viewBox includes room for the halo; negative margins keep the 53px header. */
+  margin: -10px -8px -10px -12px;
+}
+.app-header .header-logo img {
+  height: 40px;
+  width: auto;
+  display: block;
+}
 .app-header h1 {
   font-size: 18px;
   margin: 0;
@@ -231,3 +242,50 @@ table.coverage th {
 .trend-chart .u-legend .u-off .u-marker { background: transparent !important; }
 .trend-chart .u-legend .u-off .u-marker::after { display: none; }
 .trend-chart .u-legend .u-off > * { opacity: 0.5; }
+
+/* Clinical page */
+.select-label,
+.check-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+.select-label { margin-left: auto; }
+.select-label select {
+  background: var(--panel);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: 13px;
+}
+.check-label { margin-left: 6px; cursor: pointer; }
+.table-scroll {
+  max-height: 460px;
+  overflow: auto;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+.table-scroll thead th {
+  position: sticky;
+  top: 0;
+  background: var(--panel);
+}
+table.coverage .num { text-align: right; font-variant-numeric: tabular-nums; }
+table.clinical-latest tr.selected td { background: var(--panel-2); }
+table.clinical-latest td.up { color: #f87171; }
+table.clinical-latest td.down { color: #34d399; }
+.link-button {
+  background: none;
+  border: 0;
+  padding: 0;
+  color: var(--accent);
+  font: inherit;
+  cursor: pointer;
+  text-align: left;
+}
+.link-button:hover { text-decoration: underline; }
+@media (max-width: 700px) {
+  .select-label { margin-left: 0; }
+}

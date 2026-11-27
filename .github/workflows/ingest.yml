@@ -1,4 +1,4 @@
-name: Ingest wastewater data
+name: Ingest wastewater + clinical data
 
 # Heavy ingestion runs here (not on Vercel): no function timeouts, generous free minutes.
 # Produces public/aggregates/*.json (committed → triggers a Vercel redeploy) and, if R2
@@ -40,7 +40,15 @@ jobs:
           R2_PREFIX: ${{ secrets.R2_PREFIX }}
         run: npm run ingest:all
 
+      # Clinical (CDC/HHS) data is independent of wastewater: each pipeline retains its
+      # previous files on failure, and whichever succeeded is still committed below.
+      - name: Run clinical ingestion
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        run: npm run ingest:clinical
+
       - name: Commit refreshed aggregates
+        if: ${{ !cancelled() }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -48,6 +56,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No aggregate changes."
           else
-            git commit -m "data: refresh wastewater aggregates [skip ci]"
+            git commit -m "data: refresh wastewater + clinical aggregates [skip ci]"
             git push
           fi

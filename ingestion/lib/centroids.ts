@@ -81,7 +81,7 @@ export const STATIC_CENTROIDS: Centroid[] = [
 
 // US jurisdictions in CDC data are inconsistent — a mix of 2-letter codes and full
 // names, any case. Map both forms to the canonical 2-letter code.
-const US_STATE_NAME_TO_CODE: Record<string, string> = {
+export const US_STATE_NAME_TO_CODE: Record<string, string> = {
   alabama: "AL", alaska: "AK", arizona: "AZ", arkansas: "AR", california: "CA",
   colorado: "CO", connecticut: "CT", delaware: "DE", "district of columbia": "DC",
   florida: "FL", georgia: "GA", hawaii: "HI", idaho: "ID", illinois: "IL",
@@ -94,6 +94,7 @@ const US_STATE_NAME_TO_CODE: Record<string, string> = {
   "south dakota": "SD", tennessee: "TN", texas: "TX", utah: "UT", vermont: "VT",
   virginia: "VA", washington: "WA", "west virginia": "WV", wisconsin: "WI",
   wyoming: "WY", "puerto rico": "PR", guam: "GU", "virgin islands": "VI",
+  "american samoa": "AS", "northern mariana islands": "MP",
 };
 
 /**

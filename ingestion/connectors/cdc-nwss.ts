@@ -51,6 +51,12 @@ function perSampleSelect(t: Target, retrievedAt: string): string {
 const TARGETS: Target[] = [
   { dataset: "j9g8-acpt", pcrTarget: "sars-cov-2", pathogen: "sars_cov_2" },
   { dataset: "ymmh-divb", pcrTarget: "fluav", pathogen: "influenza_a" },
+  // Measles: wild-type target only (the dataset's sole target; excludes vaccine strain).
+  { dataset: "akvg-8vrb", pcrTarget: "mev_wt", pathogen: "measles" },
+  // Mpox: clade II — widest site coverage (2022→present) and the clade circulating in the US.
+  // The dataset also carries generic hmpxv, clade I (from late 2024) and non-variola
+  // orthopoxvirus targets; mixing them would combine different assays in one series.
+  { dataset: "xpxn-rzgz", pcrTarget: "hmpxv clade ii", pathogen: "mpox" },
 ];
 
 export const cdcNwss: Connector = {

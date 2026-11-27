@@ -1,17 +1,20 @@
 // Source registry. Drives the ingestion matrix AND the live coverage page.
 // Keep this in sync with the connectors in ingestion/connectors/.
 
-import type { Pathogen } from "./schema";
+import { PATHOGEN_LABELS, type Pathogen } from "./schema";
+import { CLINICAL_PATHOGEN_LABELS, type ClinicalPathogen } from "./clinical";
 
 export type AccessKind = "socrata" | "csv" | "github" | "api" | "dashboard";
 export type Tier = "A" | "B" | "C" | "D";
 
 export interface SourceManifest {
   id: string; // matches Measurement.source_id and the connector filename
+  /** Wastewater (default) or clinical (CDC/HHS healthcare surveillance, /clinical page). */
+  kind?: "wastewater" | "clinical";
   name: string;
   country: string; // ISO alpha-2, or "EU"/"GLOBAL"
   region_label: string; // human description of coverage
-  pathogens: Pathogen[]; // what we currently ingest from this source
+  pathogens: (Pathogen | ClinicalPathogen)[]; // what we currently ingest from this source
   earliest: string; // earliest data date we expect (YYYY-MM or YYYY-MM-DD)
   access: AccessKind;
   license: string;
@@ -90,6 +93,77 @@ export const SOURCES: SourceManifest[] = [
   },
 ];
 
+/** Clinical (healthcare-based) surveillance — see ingestion/clinical/connectors.ts. */
+export const CLINICAL_SOURCES: SourceManifest[] = [
+  {
+    id: "cdc_nhsn_hrd",
+    kind: "clinical",
+    name: "CDC NHSN — Weekly Hospital Respiratory Data",
+    country: "US",
+    region_label: "United States — national + states & territories (hospital admissions)",
+    pathogens: ["sars_cov_2", "influenza", "rsv"],
+    earliest: "2020-08",
+    access: "socrata",
+    license: "Public domain (U.S. Government)",
+    homepage: "https://www.cdc.gov/nhsn/psc/hospital-respiratory-reporting.html",
+    tier: "A",
+    implemented: true,
+  },
+  {
+    id: "cdc_nssp_ed",
+    kind: "clinical",
+    name: "CDC NSSP — Emergency Department Visits",
+    country: "US",
+    region_label: "United States — national + states (% of ED visits)",
+    pathogens: ["sars_cov_2", "influenza", "rsv"],
+    earliest: "2022-10",
+    access: "socrata",
+    license: "Public domain (U.S. Government)",
+    homepage: "https://www.cdc.gov/nssp/",
+    tier: "A",
+    implemented: true,
+  },
+  {
+    id: "cdc_nrevss",
+    kind: "clinical",
+    name: "CDC NREVSS — Respiratory Test Positivity",
+    country: "US",
+    region_label: "United States — national (% of lab tests positive)",
+    pathogens: ["sars_cov_2", "influenza", "rsv"],
+    earliest: "2022-10",
+    access: "socrata",
+    license: "Public domain (U.S. Government)",
+    homepage: "https://www.cdc.gov/nrevss/",
+    tier: "A",
+    implemented: true,
+  },
+  {
+    id: "cdc_covid_cases",
+    kind: "clinical",
+    name: "CDC — Weekly COVID-19 Cases and Deaths by State (archived)",
+    country: "US",
+    region_label: "United States — states; collection ended May 2023",
+    pathogens: ["sars_cov_2"],
+    earliest: "2020-01",
+    access: "socrata",
+    license: "Public domain (U.S. Government)",
+    homepage: "https://data.cdc.gov/d/pwn4-m3yp",
+    tier: "B",
+    implemented: true,
+  },
+];
+
+export const ALL_SOURCES: SourceManifest[] = [...SOURCES, ...CLINICAL_SOURCES];
+
 export const SOURCE_BY_ID: Record<string, SourceManifest> = Object.fromEntries(
-  SOURCES.map((s) => [s.id, s]),
+  ALL_SOURCES.map((s) => [s.id, s]),
 );
+
+/** Display label for a pathogen from either vocabulary. */
+export function pathogenLabel(p: Pathogen | ClinicalPathogen): string {
+  return (
+    (PATHOGEN_LABELS as Record<string, string>)[p] ??
+    (CLINICAL_PATHOGEN_LABELS as Record<string, string>)[p] ??
+    p
+  );
+}

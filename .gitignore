@@ -26,3 +26,6 @@ next-env.d.ts
 .vscode/
 tsconfig.tsbuildinfo
 ingestion/tsconfig.tsbuildinfo
+
+# interrupted clinical ingestion
+public/aggregates/.clinical-tmp-*/

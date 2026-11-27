@@ -8,6 +8,9 @@ historical depth as each source allows (back to **2020** for the deepest series)
   history (the only metric that's comparable across labs — absolute concentrations are not).
 - **Pathogen switcher** and **trend charts** (national + drill-down per region), with a
   y-axis toggle between within-site activity (0–100) and each source's own units.
+- **Clinical page** (`/clinical`) with CDC/HHS hospital admissions, ED visits, test
+  positivity and the archived COVID-19 case series for the US and each state, with the
+  matching wastewater trend overlaid and a latest-week table across states.
 - **Coverage page** with provenance, history span, and licensing for every source.
 
 Currently ingesting **473k+ measurements** from CDC NWSS (US, 2020-07→, 2,330 sites,
@@ -52,13 +55,39 @@ Fast iteration on a subset:
 CDC_LIMIT=20000 npm run ingest -- cdc_nwss esr_nz   # cap CDC rows, pick connectors
 ```
 
+## Clinical surveillance (CDC / HHS)
+
+CDC stopped collecting COVID-19 case reports in May 2023, so the clinical page tracks the
+healthcare indicators CDC still publishes weekly (all Socrata on data.cdc.gov, public domain):
+
+| Source | Dataset | Metrics | Geography | History |
+|---|---|---|---|---|
+| NHSN Hospital Respiratory Data | `ua7e-t2fy` | new admissions, admissions per 100k (COVID-19, flu, RSV) | national + states/territories | 2020-08→ (RSV 2023-10→) |
+| NSSP Emergency Departments | `rdmq-nq56` | % of ED visits | national + states | 2022-10→ |
+| NREVSS clinical labs | `seuz-s2cv` | % of tests positive | national | 2022-10→ |
+| COVID-19 cases & deaths (archived) | `pwn4-m3yp` | weekly cases, deaths | national + states | 2020-01→2023-05 |
+
+```bash
+npm run ingest:clinical   # → public/aggregates/clinical/{index,US-*.json}
+```
+
+The clinical pipeline (`ingestion/clinical/`, `ingestion/run-clinical.ts`) is separate
+from wastewater ingestion: rows are one value per jurisdiction per MMWR week, keyed by
+the week-ending Saturday, and publication aborts (keeping the previous files) if any
+dataset fails or a row has a non-Saturday week. The archived case series uses Thursday–
+Wednesday weeks and is assigned to the MMWR week that holds four of its days; NYC is
+folded into NY. The wastewater overlay shifts each Monday-keyed wastewater week to the
+Saturday of the same week. NHSN reporting was voluntary from May to October 2024, so
+admissions undercount in that window. Per-jurisdiction files keep the page download
+small: it loads the index, the national file, and the selected state.
+
 ## Deploy to Vercel
 
 1. Push this repo to GitHub.
 2. Import it on Vercel (framework auto-detected as Next.js; no env vars required for MVP).
    The committed `public/aggregates/*.json` is all the dashboard needs.
-3. Enable the **Ingest** GitHub Action (Actions tab). It refreshes the aggregates weekly
-   and commits them back, which triggers a Vercel redeploy. No Vercel cron needed.
+3. Enable the **Ingest** GitHub Action (Actions tab). It refreshes the wastewater and
+   clinical aggregates weekly and commits them back, which triggers a Vercel redeploy. No Vercel cron needed.
 
 ### Optional: Cloudflare R2 (site-level Parquet)
 

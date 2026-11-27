@@ -38,7 +38,7 @@ const COUNTRY_NAMES: Record<string, string> = {
 };
 
 // Countries plotted on the national trends chart by default; others toggle on via the legend.
-const DEFAULT_TREND_COUNTRIES = new Set(["US", "CA"]);
+const DEFAULT_TREND_COUNTRIES = new Set(["US"]);
 
 export default function Dashboard({ initialView = "trends" }: { initialView?: "trends" | "seasonal" }) {
   const [view, setView] = useState(initialView);

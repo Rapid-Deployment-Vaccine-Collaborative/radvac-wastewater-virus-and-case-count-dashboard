@@ -2,6 +2,7 @@
 // These are produced by the ingestion pipeline (ingestion/lib/writers.ts).
 
 import type { Pathogen } from "@shared/schema";
+import type { ClinicalIndex, ClinicalJurisdictionFile } from "@shared/clinical";
 
 export interface RegionMarker {
   country: string;
@@ -72,3 +73,8 @@ export function trendKey(
 ): string {
   return `${country}__${admin1}__${pathogen}`;
 }
+
+// Clinical (CDC/HHS) surveillance — index plus one file per jurisdiction, under clinical/.
+export const loadClinicalIndex = () => getJson<ClinicalIndex>("clinical/index.json");
+export const loadClinicalJurisdiction = (file: string) =>
+  getJson<ClinicalJurisdictionFile>(`clinical/${file}`);
