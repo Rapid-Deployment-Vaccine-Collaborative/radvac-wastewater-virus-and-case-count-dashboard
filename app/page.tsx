@@ -9,7 +9,7 @@ export default async function Home({ searchParams }: {
     <>
       <header className="app-header">
         <HeaderLogo />
-        <h1>Global Wastewater Viral Surveillance</h1>
+        <h1>Radvac Global Wastewater Virus Surveillance Dashboard</h1>
         <nav>
           <a href="/clinical">Clinical data</a>
           <a href="/coverage">Coverage</a>

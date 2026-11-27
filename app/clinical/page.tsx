@@ -4,7 +4,7 @@ import ClinicalDashboard from "../components/ClinicalDashboard";
 import HeaderLogo from "../components/HeaderLogo";
 
 export const metadata: Metadata = {
-  title: "Clinical Surveillance (CDC data) — Global Wastewater Viral Surveillance",
+  title: "Radvac CDC Clinical Data Surveillance Dashboard",
   description:
     "US hospital admissions, emergency department visits, test positivity and archived COVID-19 cases from CDC, alongside wastewater trends.",
 };
@@ -17,7 +17,7 @@ export default async function ClinicalPage({ searchParams }: {
     <>
       <header className="app-header">
         <HeaderLogo />
-        <h1>Clinical Surveillance — CDC data</h1>
+        <h1>Radvac CDC Clinical Data Surveillance Dashboard</h1>
         <nav>
           <Link href="/">Wastewater</Link>
           <Link href="/coverage">Coverage</Link>

@@ -3,7 +3,7 @@ import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Global Wastewater Viral Surveillance",
+  title: "Radvac Global Wastewater Virus Surveillance Dashboard",
   description:
     "Wastewater (sewage) viral surveillance for SARS-CoV-2, influenza, RSV and more — aggregated from public sources worldwide, with historical depth.",
 };
