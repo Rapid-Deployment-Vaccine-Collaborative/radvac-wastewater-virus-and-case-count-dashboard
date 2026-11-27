@@ -112,7 +112,7 @@ function SourceTable({ sources, cov, unitLabel }: {
   );
 }
 
-export default function CoveragePage() {
+export default function SourcesPage() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [cov, setCov] = useState<Record<string, SourceCoverage>>({});
@@ -137,8 +137,7 @@ export default function CoveragePage() {
     <>
       <header className="app-header">
         <HeaderLogo />
-        <h1>Data Sources & Coverage</h1>
-        <span className="sub">Provenance, history span, and licensing</span>
+        <h1>Data Sources</h1>
         <nav>
           <Link href="/">Wastewater</Link>
           <Link href="/clinical">Clinical data</Link>
@@ -175,11 +174,6 @@ export default function CoveragePage() {
           <SourceTable sources={CLINICAL_SOURCES} cov={clinicalCov} unitLabel="jurisdictions" />
         )}
 
-        <p className="muted" style={{ marginTop: 20, fontSize: 12 }}>
-          Roadmap sources (RIVM NL, RKI DE, Obépine FR, Eawag CH, Queensland AU,
-          plus EU4S and historical archives Biobot / Ontario / UK) are tracked in
-          the project plan and will appear here as their connectors land.
-        </p>
       </div>
     </>
   );

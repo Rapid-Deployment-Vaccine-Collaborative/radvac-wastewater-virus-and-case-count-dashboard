@@ -11,7 +11,7 @@ historical depth as each source allows (back to **2020** for the deepest series)
 - **Clinical page** (`/clinical`) with CDC/HHS hospital admissions, ED visits, test
   positivity and the archived COVID-19 case series for the US and each state, with the
   matching wastewater trend overlaid and a latest-week table across states.
-- **Coverage page** with provenance, history span, and licensing for every source.
+- **Sources page** with provenance, history span, and licensing for every source.
 
 Currently ingesting **473k+ measurements** from CDC NWSS (US, 2020-07→, 2,330 sites,
 SARS-CoV-2 + influenza A), Canada Health Infobase (2020-10→), and ESR New Zealand
@@ -106,8 +106,8 @@ Without them, ingestion is a no-op for R2 and the MVP runs entirely on JSON aggr
 1. Create `ingestion/connectors/<source>.ts` exporting a `Connector` whose `selects()`
    returns SQL producing the canonical columns (wrap your inner SELECT in `canonicalize()`).
 2. Register it in `ingestion/connectors/index.ts`.
-3. Add a manifest entry to `shared/sources.ts` (drives the coverage page).
-4. `npm run ingest -- <source>` and check the coverage page.
+3. Add a manifest entry to `shared/sources.ts` (drives the sources page).
+4. `npm run ingest -- <source>` and check the sources page.
 
 Map source units/labels into the controlled vocabularies in `shared/schema.ts`. Absolute
 concentrations are kept faithfully in `value_raw`/`unit_raw`; cross-source comparison uses
@@ -124,7 +124,7 @@ Use Node 20–22 locally (`nvm use`, an `.nvmrc` is provided) to build for produ
 
 All current sources are public domain or openly licensed (CDC: U.S. public domain;
 Canada: Open Government Licence; ESR NZ: open). Every value links back to its source on
-the [coverage page](/coverage). Attribution is preserved per source license.
+the [sources page](/sources). Attribution is preserved per source license.
 
 See the full source inventory and roadmap in the project plan.
 

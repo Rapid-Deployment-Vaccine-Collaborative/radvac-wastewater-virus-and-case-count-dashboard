@@ -20,7 +20,7 @@ export default async function ClinicalPage({ searchParams }: {
         <h1>Radvac CDC Clinical Data Surveillance Dashboard</h1>
         <nav>
           <Link href="/">Wastewater</Link>
-          <Link href="/coverage">Coverage</Link>
+          <Link href="/sources">Sources</Link>
         </nav>
       </header>
       <ClinicalDashboard initial={initial} />

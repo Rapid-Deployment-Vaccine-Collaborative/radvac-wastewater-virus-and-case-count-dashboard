@@ -78,7 +78,7 @@ export default function Provenance({
         </>
       ) : null}
       {" · "}
-      <a href="/coverage">{updatedAt ? "data sources & coverage →" : "full provenance →"}</a>
+      <a href="/sources">{updatedAt ? "data sources →" : "full provenance →"}</a>
     </p>
   );
 }

@@ -1,6 +1,10 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
+  // The coverage page was renamed to /sources; keep old links working.
+  async redirects() {
+    return [{ source: "/coverage", destination: "/sources", permanent: true }];
+  },
   webpack: (config) => {
     config.resolve.fallback = { ...config.resolve.fallback, fs: false, path: false };
     // The repo lives under Dropbox/CloudStorage, whose virtual filesystem breaks

@@ -12,7 +12,7 @@ export default async function Home({ searchParams }: {
         <h1>Radvac Global Wastewater Virus Surveillance Dashboard</h1>
         <nav>
           <a href="/clinical">Clinical data</a>
-          <a href="/coverage">Coverage</a>
+          <a href="/sources">Sources</a>
         </nav>
       </header>
       <Dashboard initialView={view === "seasonal" ? "seasonal" : "trends"} />
