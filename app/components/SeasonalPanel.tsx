@@ -8,6 +8,7 @@ import {
   type SourceCoverage,
 } from "../lib/aggregates";
 import SeasonalChart from "./SeasonalChart";
+import type { TrendYMode } from "./TrendChart";
 import Provenance from "./Provenance";
 
 const COUNTRY_NAMES: Record<string, string> = {
@@ -18,10 +19,14 @@ const COUNTRY_NAMES: Record<string, string> = {
   AU: "Australia",
 };
 
-export default function SeasonalPanel({ pathogen, country, onCountryChange, coverage, updatedAt }: {
+export default function SeasonalPanel({
+  pathogen, country, onCountryChange, mode, onModeChange, coverage, updatedAt,
+}: {
   pathogen: Pathogen;
   country: string;
   onCountryChange: (country: string) => void;
+  mode: TrendYMode; // shared with the Trends view's y-axis toggle
+  onModeChange: (mode: TrendYMode) => void;
   coverage: Record<string, SourceCoverage>;
   updatedAt?: string;
 }) {
@@ -55,6 +60,14 @@ export default function SeasonalPanel({ pathogen, country, onCountryChange, cove
             </button>
           ))}
         </div>
+        <div className="controls" role="group" aria-label="Seasonal y-axis">
+          {(["activity", "units"] as const).map((option) => (
+            <button key={option} className={`chip ${mode === option ? "active" : ""}`}
+              aria-pressed={mode === option} onClick={() => onModeChange(option)}>
+              {option === "activity" ? "Within-site activity" : "Source units"}
+            </button>
+          ))}
+        </div>
         <div className="controls">
           <label
             className="chip"
@@ -76,12 +89,14 @@ export default function SeasonalPanel({ pathogen, country, onCountryChange, cove
               style={{ accentColor: "var(--accent)" }}
             />
           </label>
-          <button
-            className={`chip ${logScale ? "active" : ""}`}
-            onClick={() => setLogScale((v) => !v)}
-          >
-            {logScale ? "log scale" : "linear scale"}
-          </button>
+          {mode === "units" && (
+            <button
+              className={`chip ${logScale ? "active" : ""}`}
+              onClick={() => setLogScale((v) => !v)}
+            >
+              {logScale ? "log scale" : "linear scale"}
+            </button>
+          )}
         </div>
 
         <h2 className="section-title">
@@ -94,13 +109,25 @@ export default function SeasonalPanel({ pathogen, country, onCountryChange, cove
               entry={entry}
               logScale={logScale}
               smoothWeeks={smoothWeeks}
+              mode={mode}
             />
             <p className="muted" style={{ marginTop: 10, fontSize: 12 }}>
-              Y-axis: weekly median across reporting sites ({entry.unit}). Each site
-              contributes once per week, which removes the day-of-week sampling artifact
-              that makes a raw per-day median oscillate. Unlike the dashboard map/trends
-              (within-site percentile), this preserves the source&apos;s real concentration
-              units, comparable within a country over time. Early years have fewer sites.
+              {mode === "activity" ? (
+                <>
+                  Y-axis: each site&apos;s percentile within its own history (0–100), averaged
+                  across reporting sites each week. Early years have fewer sites.
+                </>
+              ) : (
+                <>
+                  Y-axis: weekly median across reporting sites ({entry.unit}). Each site
+                  contributes once per week, which removes the day-of-week sampling artifact
+                  that makes a raw per-day median oscillate. Comparable within a country over
+                  time. Early years have fewer sites.
+                </>
+              )}{" "}
+              <a href={mode === "activity" ? "/units#within-site-activity" : "/units#source-units"}>
+                Read more about units here
+              </a>
             </p>
             <Provenance
               updatedAt={updatedAt}

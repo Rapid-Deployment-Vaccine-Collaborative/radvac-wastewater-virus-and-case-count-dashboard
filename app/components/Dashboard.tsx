@@ -214,7 +214,8 @@ export default function Dashboard({ initialView = "trends" }: { initialView?: "t
         )}
         {view === "seasonal" ? (
           <SeasonalPanel pathogen={pathogen} country={seasonalCountry}
-            onCountryChange={setSeasonalCountry} coverage={coverage}
+            onCountryChange={setSeasonalCountry} mode={yMode} onModeChange={setYMode}
+            coverage={coverage}
             updatedAt={meta?.generated_at} />
         ) : (<>
         <h2 className="section-title">

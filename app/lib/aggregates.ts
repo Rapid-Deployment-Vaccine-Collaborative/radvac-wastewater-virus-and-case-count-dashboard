@@ -49,7 +49,8 @@ export interface SeasonalEntry {
   unit: string;
   sources: string[]; // contributing source_ids (provenance)
   provenance_urls: string[]; // exact dataset URLs
-  years: Record<string, [number, number, number][]>; // [fractionalMonth(1-13), value, n_sites]
+  // [fractionalMonth(1-13), median value (source units), n_sites, mean within-site activity 0-100]
+  years: Record<string, [number, number, number, number][]>;
 }
 export type Seasonal = Record<string, Record<string, SeasonalEntry>>;
 

@@ -5,6 +5,7 @@ import type uPlot from "uplot";
 import "uplot/dist/uPlot.min.css";
 import { fmtCount } from "../lib/format";
 import type { SeasonalEntry } from "../lib/aggregates";
+import type { TrendYMode } from "./TrendChart";
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
@@ -12,6 +13,12 @@ const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "
 function colorForYear(idx: number, total: number): string {
   const hue = total <= 1 ? 210 : 210 - (210 * idx) / (total - 1);
   return `hsl(${Math.round(hue)}, 75%, 58%)`;
+}
+
+/** Activity is a 0–100 score (whole numbers); source units use compact counts (12.5M). */
+function fmtVal(v: number | null, mode: TrendYMode): string {
+  if (v == null || !Number.isFinite(v)) return "";
+  return mode === "activity" ? v.toFixed(0) : fmtCount(v);
 }
 
 /** Centered moving average over a window of `w` weekly points (w<=1 → no-op). */
@@ -33,11 +40,17 @@ export default function SeasonalChart({
   entry,
   logScale,
   smoothWeeks,
+  mode = "units",
 }: {
   entry: SeasonalEntry;
   logScale: boolean;
   smoothWeeks: number;
+  /** "activity" = mean within-site percentile (0–100); "units" = median in source units. */
+  mode?: TrendYMode;
 }) {
+  // Log scale only makes sense for concentrations, not a 0–100 rank.
+  const useLog = logScale && mode === "units";
+  const valueIdx = mode === "activity" ? 3 : 1;
   const ref = useRef<HTMLDivElement>(null);
 
   // Each year has its own weekly points at fractional-month x positions. Smooth each year's
@@ -47,7 +60,7 @@ export default function SeasonalChart({
     const ys = Object.keys(entry.years).sort();
     const perYear = ys.map((y) => {
       const pts = entry.years[y]; // sorted by x
-      const sm = smooth(pts.map((p) => p[1]), smoothWeeks);
+      const sm = smooth(pts.map((p) => p[valueIdx] ?? 0), smoothWeeks);
       return pts.map(([x], i) => [x, sm[i]] as [number, number | null]);
     });
     const xset = new Set<number>();
@@ -60,7 +73,7 @@ export default function SeasonalChart({
       return arr;
     });
     return { data: [xs, ...cols] as uPlot.AlignedData, years: ys };
-  }, [entry, smoothWeeks]);
+  }, [entry, smoothWeeks, valueIdx]);
 
   useEffect(() => {
     if (!ref.current) return;
@@ -74,9 +87,12 @@ export default function SeasonalChart({
       height: 360,
       scales: {
         x: { time: false, range: [1, 13] },
-        y: logScale
-          ? { distr: 3 }
-          : { range: (_u, _min, max) => [0, max > 0 ? max * 1.05 : 1] },
+        y:
+          mode === "activity"
+            ? { range: [0, 100] }
+            : useLog
+              ? { distr: 3 }
+              : { range: (_u, _min, max) => [0, max > 0 ? max * 1.05 : 1] },
       },
       legend: { show: true },
       axes: [
@@ -91,8 +107,10 @@ export default function SeasonalChart({
           stroke: "#94a3c4",
           grid: { stroke: "#26315044" },
           ticks: { stroke: "#26315044" },
-          values: (_u, splits) => splits.map((s) => fmtCount(s)),
+          values: (_u, splits) => splits.map((s) => fmtVal(s, mode)),
           size: 60,
+          label: mode === "activity" ? "Within-site activity (0–100)" : undefined,
+          labelSize: mode === "activity" ? 18 : undefined,
         },
       ],
       series: [
@@ -103,7 +121,7 @@ export default function SeasonalChart({
           width: 1.5,
           spanGaps: true,
           points: { show: false },
-          value: (_u: uPlot, v: number | null) => fmtCount(v),
+          value: (_u: uPlot, v: number | null) => fmtVal(v, mode),
         })),
       ],
     };
@@ -123,7 +141,7 @@ export default function SeasonalChart({
       ro?.disconnect();
       plot?.destroy();
     };
-  }, [data, years, logScale]);
+  }, [data, years, useLog, mode]);
 
   return <div ref={ref} style={{ width: "100%" }} />;
 }

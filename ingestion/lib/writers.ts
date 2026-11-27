@@ -210,6 +210,7 @@ export async function writeAggregates(
     y: number;
     x: number;
     val: number;
+    act: number;
     unit: string;
     n_sites: number;
   }>(
@@ -219,8 +220,9 @@ export async function writeAggregates(
       SELECT country, pathogen, site_id,
              date_trunc('week', sample_date) AS wk,   -- Monday of the ISO week
              median(value_raw)  AS site_val,
+             avg(site_pct)      AS site_act,  -- within-site percentile, as in trends
              any_value(unit_raw) AS unit
-      FROM m
+      FROM mp
       GROUP BY country, pathogen, site_id, date_trunc('week', sample_date)
     )
     SELECT country, pathogen,
@@ -229,6 +231,7 @@ export async function writeAggregates(
                  + (day(wk + INTERVAL 3 DAY) - 1.0)
                    / day(last_day(wk + INTERVAL 3 DAY)), 4) AS x,
            median(site_val)          AS val,
+           round(avg(site_act), 1)   AS act,
            any_value(unit)           AS unit,
            count(DISTINCT site_id)   AS n_sites
     FROM site_week
@@ -240,7 +243,8 @@ export async function writeAggregates(
     unit: string;
     sources: string[];
     provenance_urls: string[];
-    years: Record<string, [number, number, number][]>; // [fractionalMonth, value, n_sites]
+    // [fractionalMonth, median value (source units), n_sites, mean within-site activity 0-100]
+    years: Record<string, [number, number, number, number][]>;
   };
   const seasonal: Record<string, Record<string, SeasonalEntry>> = {};
   for (const r of seasonalRows) {
@@ -251,7 +255,7 @@ export async function writeAggregates(
       provenance_urls: [],
       years: {},
     });
-    (entry.years[String(r.y)] ??= []).push([r.x, r.val, r.n_sites]);
+    (entry.years[String(r.y)] ??= []).push([r.x, r.val, r.n_sites, r.act]);
   }
   // Attach provenance (contributing sources + dataset URLs) per country+pathogen.
   const provRows = await query<{
