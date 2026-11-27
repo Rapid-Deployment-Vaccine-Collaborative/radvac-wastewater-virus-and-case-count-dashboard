@@ -235,20 +235,23 @@ export default function Dashboard({ initialView = "trends" }: { initialView?: "t
           ))}
         </div>
         <div className="trend-meta">
-          {selection ? (
-            <button className="chip" onClick={() => setSelection(null)}>
-              ← back to national
-            </button>
-          ) : (
-            "Click a region on the map to drill in."
-          )}{" "}
+          {selection && (
+            <>
+              <button className="chip" onClick={() => setSelection(null)}>
+                ← back to national
+              </button>{" "}
+            </>
+          )}
           {yMode === "activity"
             ? "Values are each site's percentile within its own history (0–100), averaged."
             : `Values are the weekly median across sites in each source's own units (${seriesUnits.join("; ")}).${
                 seriesUnits.length > 1
                   ? " Units differ by country, so they get separate axes; compare shapes, not heights, across countries."
                   : ""
-              }`}
+              }`}{" "}
+          <a href={yMode === "activity" ? "/units#within-site-activity" : "/units#source-units"}>
+            Read more about units here
+          </a>
         </div>
 
         {yMode === "units" && unitsError ? (
