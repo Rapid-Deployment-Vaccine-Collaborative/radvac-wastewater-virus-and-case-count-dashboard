@@ -67,6 +67,10 @@ a:hover {
   gap: 16px;
   font-size: 14px;
 }
+.app-header nav a {
+  color: #fff;
+  font-weight: 700;
+}
 
 .layout {
   display: grid;
