@@ -20,11 +20,11 @@ export interface SourceManifest {
   license: string;
   homepage: string;
   tier: Tier;
-  /** False until a connector exists; the coverage page shows these as "planned". */
+  /** False until a connector exists; the Sources page lists only implemented sources. */
   implemented: boolean;
   /**
    * Set (with implemented: false) when a source was evaluated and cannot be ingested.
-   * The coverage page shows "not ingested" and this reason instead of "planned".
+   * Kept as a record of why; not shown on the Sources page.
    */
   not_ingested?: string;
 }

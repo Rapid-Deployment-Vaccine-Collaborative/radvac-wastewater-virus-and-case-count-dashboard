@@ -11,6 +11,10 @@ import {
 import HeaderLogo from "../components/HeaderLogo";
 import { loadClinicalIndex, loadCoverage, type SourceCoverage } from "../lib/aggregates";
 
+// Only sources with a working connector are listed.
+const LIVE_SOURCES = SOURCES.filter((s) => s.implemented);
+const LIVE_CLINICAL_SOURCES = CLINICAL_SOURCES.filter((s) => s.implemented);
+
 /** host + last path segment, e.g. "data.cdc.gov/j9g8-acpt". */
 function datasetLabel(u: string): string {
   try {
@@ -55,15 +59,6 @@ function SourceTable({ sources, cov, unitLabel }: {
                 </a>
                 <div className="muted" style={{ fontSize: 12 }}>
                   Tier {s.tier} · {s.access}
-                  {!s.implemented && (
-                    <>
-                      {" "}
-                      ·{" "}
-                      <span className="badge planned">
-                        {s.not_ingested ? "not ingested" : "planned"}
-                      </span>
-                    </>
-                  )}
                 </div>
               </td>
               <td>{s.region_label}</td>
@@ -93,10 +88,8 @@ function SourceTable({ sources, cov, unitLabel }: {
                       </div>
                     ) : null}
                   </>
-                ) : s.not_ingested ? (
-                  <span className="muted">{s.not_ingested}</span>
                 ) : (
-                  <span className="muted">expected from {s.earliest}</span>
+                  <span className="muted">—</span>
                 )}
               </td>
               <td>
@@ -153,18 +146,14 @@ export default function SourcesPage() {
         <p className="muted">
           Every value links back to its public source. Absolute concentrations
           are not comparable across labs, so the dashboard&apos;s default metric
-          is each site&apos;s percentile within its own history. Sources marked{" "}
-          <span className="badge planned">planned</span> are mapped but not yet
-          ingested; sources marked{" "}
-          <span className="badge planned">not ingested</span> were evaluated and
-          do not publish a measurement that fits this model.
+          is each site&apos;s percentile within its own history.
         </p>
 
         <h2 className="section-title" style={{ marginTop: 20 }}>Wastewater</h2>
         {loading && <p role="status">Loading source coverage…</p>}
         {error && <p role="alert">Could not load source coverage: {error}</p>}
         {!loading && !error && (
-          <SourceTable sources={SOURCES} cov={cov} unitLabel="sites" />
+          <SourceTable sources={LIVE_SOURCES} cov={cov} unitLabel="sites" />
         )}
 
         <h2 className="section-title" style={{ marginTop: 28 }}>
@@ -178,7 +167,7 @@ export default function SourcesPage() {
         {clinicalError ? (
           <p role="alert">Could not load clinical coverage: {clinicalError}</p>
         ) : (
-          <SourceTable sources={CLINICAL_SOURCES} cov={clinicalCov} unitLabel="jurisdictions" />
+          <SourceTable sources={LIVE_CLINICAL_SOURCES} cov={clinicalCov} unitLabel="jurisdictions" />
         )}
 
       </div>
