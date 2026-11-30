@@ -31,6 +31,8 @@ import {
 import { fmtCount } from "../lib/format";
 import ClinicalMap, { type MapMode } from "./ClinicalMap";
 import ResizablePanels from "./ResizablePanels";
+import ShareButton from "./ShareButton";
+import { clinicalQuery } from "../lib/share";
 import TrendChart, { type TrendSeries } from "./TrendChart";
 import Provenance from "./Provenance";
 
@@ -53,6 +55,8 @@ export interface ClinicalInitial {
   metric?: string;
   state?: string;
   map?: string;
+  range?: string;
+  overlay?: string;
 }
 
 const isPathogen = (p?: string): p is ClinicalPathogen =>
@@ -92,9 +96,11 @@ export default function ClinicalDashboard({ initial = {} }: { initial?: Clinical
     isMetric(initial.metric) ? initial.metric : "hosp_admissions_per100k",
   );
   const [admin1, setAdmin1] = useState((initial.state ?? "ALL").toUpperCase());
-  const [range, setRange] = useState<ClinicalRange>("3y");
+  const [range, setRange] = useState<ClinicalRange>(
+    RANGES.some((r) => r.id === initial.range) ? (initial.range as ClinicalRange) : "3y",
+  );
   const [mapMode, setMapMode] = useState<MapMode>(initial.map === "county" ? "county" : "state");
-  const [overlay, setOverlay] = useState(false); // wastewater overlay is opt-in
+  const [overlay, setOverlay] = useState(initial.overlay === "1"); // wastewater overlay is opt-in
 
   useEffect(() => {
     loadClinicalIndex()
@@ -127,12 +133,11 @@ export default function ClinicalDashboard({ initial = {} }: { initial?: Clinical
     }
   }, [national, jurisdiction]);
 
-  // Keep the URL shareable.
+  // Keep the URL in sync with the view so it can be shared or bookmarked.
+  const query = clinicalQuery({ pathogen, metric, state: admin1, map: mapMode, range, overlay });
   useEffect(() => {
-    const qs = new URLSearchParams({ pathogen, metric, state: admin1 });
-    if (mapMode === "county") qs.set("map", "county");
-    window.history.replaceState(null, "", `?${qs}`);
-  }, [pathogen, metric, admin1, mapMode]);
+    window.history.replaceState(null, "", `?${query}`);
+  }, [query]);
 
   const file = jurisdiction ? files[jurisdiction.file] : undefined;
   const nationalFile = national ? files[national.file] : undefined;
@@ -221,6 +226,7 @@ export default function ClinicalDashboard({ initial = {} }: { initial?: Clinical
             ))}
           </select>
         </label>
+        <ShareButton query={query} />
       </div>
 
       <div className="controls" role="group" aria-label="Metric">

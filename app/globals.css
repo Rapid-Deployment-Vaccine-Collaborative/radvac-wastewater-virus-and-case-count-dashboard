@@ -361,3 +361,48 @@ table.clinical-latest td.down { color: #34d399; }
 .map-panel .maplibregl-popup-anchor-left .maplibregl-popup-tip { border-right-color: var(--panel); }
 .map-panel .maplibregl-popup-anchor-right .maplibregl-popup-tip { border-left-color: var(--panel); }
 .map-panel .maplibregl-popup-close-button { color: var(--muted); }
+
+/* Share this view */
+.share {
+  position: relative;
+  margin-left: auto;
+  display: inline-flex;
+}
+.share-popover {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  z-index: 20;
+  display: flex;
+  align-items: flex-end;
+  gap: 6px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+}
+.share-popover label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12px;
+}
+.share-popover input {
+  width: min(360px, 70vw);
+  font: inherit;
+  font-size: 12px;
+  padding: 5px 7px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--text);
+}
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}

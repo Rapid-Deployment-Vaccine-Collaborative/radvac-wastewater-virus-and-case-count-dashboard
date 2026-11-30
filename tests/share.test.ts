@@ -1,0 +1,50 @@
+import assert from "node:assert/strict";
+import { test } from "node:test";
+import {
+  WASTEWATER_DEFAULTS,
+  clinicalQuery,
+  parseWastewaterQuery,
+  wastewaterQuery,
+} from "../app/lib/share";
+
+const parse = (qs: string) => parseWastewaterQuery(Object.fromEntries(new URLSearchParams(qs)));
+
+test("wastewater view round-trips through the URL", () => {
+  const view = {
+    view: "seasonal" as const,
+    pathogen: "influenza_a" as const,
+    yMode: "units" as const,
+    selection: { country: "NZ", admin1: "Hawke's Bay" },
+    seasonalCountry: "CA",
+    logScale: true,
+    smoothWeeks: 5,
+  };
+  assert.deepEqual(parse(wastewaterQuery(view)), view);
+  assert.match(wastewaterQuery(view), /region=NZ:Hawke%27s\+Bay/);
+});
+
+test("default wastewater view is a short link", () => {
+  assert.equal(wastewaterQuery(WASTEWATER_DEFAULTS), "pathogen=sars_cov_2");
+  assert.deepEqual(parse(""), WASTEWATER_DEFAULTS);
+});
+
+test("invalid wastewater params fall back to defaults", () => {
+  assert.deepEqual(
+    parse("view=bogus&pathogen=ebola&y=log&region=:CA&country=usa&smooth=4&log=yes"),
+    WASTEWATER_DEFAULTS,
+  );
+  // admin1 may itself contain a colon; only the first one separates country.
+  assert.deepEqual(parse("region=us:A:B").selection, { country: "US", admin1: "A:B" });
+});
+
+test("clinical query omits defaults and includes range and overlay", () => {
+  const base = { pathogen: "influenza", metric: "ed_visits_pct", state: "CA" };
+  assert.equal(
+    clinicalQuery({ ...base, map: "state", range: "3y", overlay: false }),
+    "pathogen=influenza&metric=ed_visits_pct&state=CA",
+  );
+  assert.equal(
+    clinicalQuery({ ...base, map: "county", range: "all", overlay: true }),
+    "pathogen=influenza&metric=ed_visits_pct&state=CA&map=county&range=all&overlay=1",
+  );
+});

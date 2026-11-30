@@ -20,21 +20,24 @@ const COUNTRY_NAMES: Record<string, string> = {
 };
 
 export default function SeasonalPanel({
-  pathogen, country, onCountryChange, mode, onModeChange, coverage, updatedAt,
+  pathogen, country, onCountryChange, mode, onModeChange,
+  logScale, onLogScaleChange, smoothWeeks, onSmoothWeeksChange, coverage, updatedAt,
 }: {
   pathogen: Pathogen;
   country: string;
   onCountryChange: (country: string) => void;
   mode: TrendYMode; // shared with the Trends view's y-axis toggle
   onModeChange: (mode: TrendYMode) => void;
+  logScale: boolean;
+  onLogScaleChange: (log: boolean) => void;
+  smoothWeeks: number;
+  onSmoothWeeksChange: (weeks: number) => void;
   coverage: Record<string, SourceCoverage>;
   updatedAt?: string;
 }) {
   const [seasonal, setSeasonal] = useState<Seasonal>({});
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
-  const [logScale, setLogScale] = useState(false);
-  const [smoothWeeks, setSmoothWeeks] = useState(1);
 
   useEffect(() => {
     loadSeasonal().then(setSeasonal).catch((e) => setError(String(e))).finally(() => setLoading(false));
@@ -85,14 +88,14 @@ export default function SeasonalPanel({
               max={15}
               step={2}
               value={smoothWeeks}
-              onChange={(e) => setSmoothWeeks(Number(e.target.value))}
+              onChange={(e) => onSmoothWeeksChange(Number(e.target.value))}
               style={{ accentColor: "var(--accent)" }}
             />
           </label>
           {mode === "units" && (
             <button
               className={`chip ${logScale ? "active" : ""}`}
-              onClick={() => setLogScale((v) => !v)}
+              onClick={() => onLogScaleChange(!logScale)}
             >
               {logScale ? "log scale" : "linear scale"}
             </button>

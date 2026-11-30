@@ -21,6 +21,8 @@ import TrendChart, { type TrendSeries, type TrendYMode } from "./TrendChart";
 import Provenance from "./Provenance";
 import ResizablePanels from "./ResizablePanels";
 import SeasonalPanel from "./SeasonalPanel";
+import ShareButton from "./ShareButton";
+import { WASTEWATER_DEFAULTS, wastewaterQuery, type WastewaterView } from "../lib/share";
 
 const COUNTRY_COLORS: Record<string, string> = {
   US: "#5b8cff",
@@ -40,20 +42,22 @@ const COUNTRY_NAMES: Record<string, string> = {
 // Countries plotted on the national trends chart by default; others toggle on via the legend.
 const DEFAULT_TREND_COUNTRIES = new Set(["US"]);
 
-export default function Dashboard({ initialView = "trends" }: { initialView?: "trends" | "seasonal" }) {
-  const [view, setView] = useState(initialView);
-  const [seasonalCountry, setSeasonalCountry] = useState("US");
+export default function Dashboard({ initial = WASTEWATER_DEFAULTS }: { initial?: WastewaterView }) {
+  const [view, setView] = useState(initial.view);
+  const [seasonalCountry, setSeasonalCountry] = useState(initial.seasonalCountry);
+  const [logScale, setLogScale] = useState(initial.logScale);
+  const [smoothWeeks, setSmoothWeeks] = useState(initial.smoothWeeks);
   const [meta, setMeta] = useState<Meta | null>(null);
   const [regions, setRegions] = useState<RegionMarker[]>([]);
   const [trends, setTrends] = useState<Trends>({});
   const [coverage, setCoverage] = useState<Record<string, SourceCoverage>>({});
   const [error, setError] = useState<string | null>(null);
 
-  const [pathogen, setPathogen] = useState<Pathogen>("sars_cov_2");
-  const [yMode, setYMode] = useState<TrendYMode>("activity");
+  const [pathogen, setPathogen] = useState<Pathogen>(initial.pathogen);
+  const [yMode, setYMode] = useState<TrendYMode>(initial.yMode);
   const [trendsUnits, setTrendsUnits] = useState<TrendsUnits | null>(null);
   const [unitsError, setUnitsError] = useState<string | null>(null);
-  const [selection, setSelection] = useState<RegionSelection | null>(null);
+  const [selection, setSelection] = useState<RegionSelection | null>(initial.selection);
 
   useEffect(() => {
     Promise.all([loadMeta(), loadRegions(), loadTrends(), loadCoverage()])
@@ -85,6 +89,7 @@ export default function Dashboard({ initialView = "trends" }: { initialView?: "t
   // Clear a stale selection when switching to a pathogen the region lacks.
   useEffect(() => {
     if (
+      meta &&
       selection &&
       !markers.some(
         (m) => m.country === selection.country && m.admin1 === selection.admin1,
@@ -92,7 +97,15 @@ export default function Dashboard({ initialView = "trends" }: { initialView?: "t
     ) {
       setSelection(null);
     }
-  }, [markers, selection]);
+  }, [meta, markers, selection]);
+
+  // Keep the URL in sync with the view so it can be shared or bookmarked.
+  const query = wastewaterQuery({
+    view, pathogen, yMode, selection, seasonalCountry, logScale, smoothWeeks,
+  });
+  useEffect(() => {
+    window.history.replaceState(null, "", `?${query}`);
+  }, [query]);
 
   const series: TrendSeries[] = useMemo(() => {
     const source = yMode === "units" ? trendsUnits?.series : trends;
@@ -192,6 +205,7 @@ export default function Dashboard({ initialView = "trends" }: { initialView?: "t
               {option === "trends" ? "Trends" : "Seasonal"}
             </button>
           ))}
+          <ShareButton query={query} />
         </div>
         <div className="controls">
           {/* Only pathogens with ingested data (plus the selected one while meta loads). */}
@@ -215,6 +229,8 @@ export default function Dashboard({ initialView = "trends" }: { initialView?: "t
         {view === "seasonal" ? (
           <SeasonalPanel pathogen={pathogen} country={seasonalCountry}
             onCountryChange={setSeasonalCountry} mode={yMode} onModeChange={setYMode}
+            logScale={logScale} onLogScaleChange={setLogScale}
+            smoothWeeks={smoothWeeks} onSmoothWeeksChange={setSmoothWeeks}
             coverage={coverage}
             updatedAt={meta?.generated_at} />
         ) : (<>

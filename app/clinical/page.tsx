@@ -10,7 +10,9 @@ export const metadata: Metadata = {
 };
 
 export default async function ClinicalPage({ searchParams }: {
-  searchParams: Promise<{ pathogen?: string; metric?: string; state?: string; map?: string }>;
+  searchParams: Promise<{
+    pathogen?: string; metric?: string; state?: string; map?: string; range?: string; overlay?: string;
+  }>;
 }) {
   const initial = await searchParams;
   return (

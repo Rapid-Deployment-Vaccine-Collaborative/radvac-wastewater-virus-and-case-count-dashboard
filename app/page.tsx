@@ -1,10 +1,11 @@
 import Dashboard from "./components/Dashboard";
 import HeaderLogo from "./components/HeaderLogo";
+import { parseWastewaterQuery, type SearchParams } from "./lib/share";
 
 export default async function Home({ searchParams }: {
-  searchParams: Promise<{ view?: string }>;
+  searchParams: Promise<SearchParams>;
 }) {
-  const { view } = await searchParams;
+  const initial = parseWastewaterQuery(await searchParams);
   return (
     <>
       <header className="app-header">
@@ -15,7 +16,7 @@ export default async function Home({ searchParams }: {
           <a href="/sources">Sources</a>
         </nav>
       </header>
-      <Dashboard initialView={view === "seasonal" ? "seasonal" : "trends"} />
+      <Dashboard initial={initial} />
     </>
   );
 }
