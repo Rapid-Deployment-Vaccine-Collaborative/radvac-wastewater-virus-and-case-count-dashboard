@@ -29,6 +29,8 @@ import {
   type ClinicalRange,
 } from "../lib/clinical";
 import { fmtCount } from "../lib/format";
+import ClinicalMap, { type MapMode } from "./ClinicalMap";
+import ResizablePanels from "./ResizablePanels";
 import TrendChart, { type TrendSeries } from "./TrendChart";
 import Provenance from "./Provenance";
 
@@ -50,6 +52,7 @@ export interface ClinicalInitial {
   pathogen?: string;
   metric?: string;
   state?: string;
+  map?: string;
 }
 
 const isPathogen = (p?: string): p is ClinicalPathogen =>
@@ -90,6 +93,7 @@ export default function ClinicalDashboard({ initial = {} }: { initial?: Clinical
   );
   const [admin1, setAdmin1] = useState((initial.state ?? "ALL").toUpperCase());
   const [range, setRange] = useState<ClinicalRange>("3y");
+  const [mapMode, setMapMode] = useState<MapMode>(initial.map === "county" ? "county" : "state");
   const [overlay, setOverlay] = useState(false); // wastewater overlay is opt-in
 
   useEffect(() => {
@@ -126,8 +130,9 @@ export default function ClinicalDashboard({ initial = {} }: { initial?: Clinical
   // Keep the URL shareable.
   useEffect(() => {
     const qs = new URLSearchParams({ pathogen, metric, state: admin1 });
+    if (mapMode === "county") qs.set("map", "county");
     window.history.replaceState(null, "", `?${qs}`);
-  }, [pathogen, metric, admin1]);
+  }, [pathogen, metric, admin1, mapMode]);
 
   const file = jurisdiction ? files[jurisdiction.file] : undefined;
   const nationalFile = national ? files[national.file] : undefined;
@@ -194,7 +199,13 @@ export default function ClinicalDashboard({ initial = {} }: { initial?: Clinical
   ];
 
   return (
-    <div className="content">
+    <ResizablePanels left={
+      <div className="panel map-panel">
+        <ClinicalMap pathogen={pathogen} metric={metric} selected={admin1} onSelect={setAdmin1}
+          mode={mapMode} onModeChange={setMapMode} />
+      </div>
+    } right={
+    <div className="panel">
       <div className="controls" role="group" aria-label="Pathogen">
         {CLINICAL_PATHOGENS.map((p) => (
           <button key={p} className={`chip ${p === pathogen ? "active" : ""}`}
@@ -276,7 +287,7 @@ export default function ClinicalDashboard({ initial = {} }: { initial?: Clinical
         <section style={{ marginTop: 24 }}>
           <h2 className="section-title">Latest week by state — {info.label}</h2>
           <p className="trend-meta">
-            Select a row to chart that state. {COMPARABLE.has(metric)
+            Select a row or a state on the map to chart it. {COMPARABLE.has(metric)
               ? "Sorted highest first."
               : "Counts scale with population; use admissions per 100k to compare states."}
           </p>
@@ -314,5 +325,6 @@ export default function ClinicalDashboard({ initial = {} }: { initial?: Clinical
         </section>
       )}
     </div>
+    } />
   );
 }

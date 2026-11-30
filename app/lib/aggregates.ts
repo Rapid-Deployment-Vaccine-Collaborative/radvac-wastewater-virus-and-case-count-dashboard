@@ -2,7 +2,13 @@
 // These are produced by the ingestion pipeline (ingestion/lib/writers.ts).
 
 import type { Pathogen } from "@shared/schema";
-import type { ClinicalIndex, ClinicalJurisdictionFile } from "@shared/clinical";
+import type { Topology } from "topojson-specification";
+import type {
+  ClinicalCountyMap,
+  ClinicalIndex,
+  ClinicalJurisdictionFile,
+  ClinicalStateMap,
+} from "@shared/clinical";
 
 export interface RegionMarker {
   country: string;
@@ -79,3 +85,11 @@ export function trendKey(
 export const loadClinicalIndex = () => getJson<ClinicalIndex>("clinical/index.json");
 export const loadClinicalJurisdiction = (file: string) =>
   getJson<ClinicalJurisdictionFile>(`clinical/${file}`);
+export const loadClinicalStateMap = () => getJson<ClinicalStateMap>("clinical/map.json");
+export const loadClinicalCountyMap = () => getJson<ClinicalCountyMap>("clinical/counties.json");
+/** us-atlas boundaries; they rarely change, so normal HTTP caching applies. */
+export async function loadUsGeometry(which: "states" | "counties"): Promise<Topology> {
+  const res = await fetch(`/aggregates/clinical/us-${which}.topo.json`);
+  if (!res.ok) throw new Error(`failed to load ${which} boundaries: ${res.status}`);
+  return res.json() as Promise<Topology>;
+}

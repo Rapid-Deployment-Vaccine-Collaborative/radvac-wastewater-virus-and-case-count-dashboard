@@ -187,3 +187,56 @@ export const CLINICAL_CONNECTORS: ClinicalConnector[] = [
 export const CLINICAL_CONNECTOR_BY_ID: Record<string, ClinicalConnector> = Object.fromEntries(
   CLINICAL_CONNECTORS.map((c) => [c.id, c]),
 );
+
+// ── County (HSA) ED data for the map ─────────────────────────────────────────────────
+// Same NSSP dataset, sub-state rows. CDC computes these per health service area (HSA) and
+// repeats the HSA's value on each of its counties. Materialized into its own `cc` table
+// (one row per county × pathogen × week) because the grain differs from `c`.
+
+export const COUNTY_COLUMNS = [
+  "hsa_id", "hsa_name", "fips", "pathogen", "week_end", "pct", "level",
+] as const;
+
+export function canonicalizeCounty(innerSelect: string): string {
+  return `SELECT
+    CAST(hsa_id AS VARCHAR)   AS hsa_id,
+    CAST(hsa_name AS VARCHAR) AS hsa_name,
+    CAST(fips AS VARCHAR)     AS fips,
+    CAST(pathogen AS VARCHAR) AS pathogen,
+    CAST(week_end AS DATE)    AS week_end,
+    CAST(pct AS DOUBLE)       AS pct,
+    CAST(level AS VARCHAR)    AS level
+  FROM (${innerSelect}) _c
+  WHERE week_end IS NOT NULL AND fips IS NOT NULL AND hsa_id IS NOT NULL`;
+}
+
+/** Days of county history fetched; the writer keeps the latest 52 weeks of it. */
+const COUNTY_DAYS = 380;
+
+export const nsspCounty = {
+  id: "cdc_nssp_ed_county",
+  /** `since` (YYYY-MM-DD) defaults to COUNTY_DAYS before today. */
+  select(since = new Date(Date.now() - COUNTY_DAYS * 86_400_000).toISOString().slice(0, 10)): string {
+    const url = socrataCsv(NSSP, {
+      $select: [
+        "hsa_nci_id", "hsa", "fips", "week_end",
+        "percent_visits_covid", "percent_visits_influenza", "percent_visits_rsv",
+        "ed_covid_level", "ed_flu_level", "ed_rsv_level",
+      ].join(","),
+      $where: `trend_source = 'HSA' AND week_end >= '${since}'`,
+    });
+    return canonicalizeCounty(`
+      SELECT hsa_nci_id AS hsa_id, hsa AS hsa_name,
+             lpad(trim(fips), 5, '0') AS fips,
+             x.p AS pathogen, ${dateOf("week_end")} AS week_end,
+             TRY_CAST(x.v AS DOUBLE) AS pct, x.l AS level
+      FROM (
+        SELECT *, unnest([
+          {p: 'sars_cov_2', v: percent_visits_covid,     l: ed_covid_level},
+          {p: 'influenza',  v: percent_visits_influenza, l: ed_flu_level},
+          {p: 'rsv',        v: percent_visits_rsv,       l: ed_rsv_level}
+        ]) AS x
+        FROM read_csv_auto('${url}', all_varchar = true)
+      )`);
+  },
+};

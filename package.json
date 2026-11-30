@@ -24,7 +24,9 @@
     "next": "^15.1.6",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "uplot": "^1.6.31"
+    "topojson-client": "^3.1.0",
+    "uplot": "^1.6.31",
+    "us-atlas": "^3.0.1"
   },
   "devDependencies": {
     "@aws-sdk/client-s3": "^3.726.0",
@@ -32,6 +34,8 @@
     "@types/node": "^22.10.7",
     "@types/react": "^19.0.7",
     "@types/react-dom": "^19.0.3",
+    "@types/topojson-client": "^3.1.5",
+    "@types/topojson-specification": "^1.0.5",
     "eslint": "^8.57.1",
     "eslint-config-next": "^15.5.19",
     "tsx": "^4.19.2",

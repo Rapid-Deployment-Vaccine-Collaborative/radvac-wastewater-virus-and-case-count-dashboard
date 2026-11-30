@@ -12,7 +12,7 @@ export interface RegionSelection {
 }
 
 // Public OpenStreetMap raster tiles; browser requests retain normal HTTP caching.
-const STYLE = {
+export const BASEMAP_STYLE = {
   version: 8 as const,
   sources: {
     osm: {
@@ -71,7 +71,7 @@ export default function MapView({
       if (cancelled || !containerRef.current) return;
       const map = new maplibregl.Map({
         container: containerRef.current,
-        style: STYLE,
+        style: BASEMAP_STYLE,
         // Fit the contiguous US to the actual panel size, including narrow screens.
         bounds: [[-125, 24], [-66, 50]],
         fitBoundsOptions: { padding: 40 },

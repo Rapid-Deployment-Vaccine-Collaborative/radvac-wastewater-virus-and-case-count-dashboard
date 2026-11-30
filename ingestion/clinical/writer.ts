@@ -1,6 +1,7 @@
 // Writes the clinical aggregates from the unified `c` table (see ./connectors.ts):
 //   public/aggregates/clinical/index.json        jurisdictions, series ranges, latest week
 //   public/aggregates/clinical/<CC>-<ADMIN1>.json one file per jurisdiction (ALL = national)
+//   public/aggregates/clinical/map.json, counties.json  map data (see ./maps.ts)
 // Per-jurisdiction files keep the page's download small: it loads national + one state.
 
 import { mkdir, rename, rm, writeFile } from "node:fs/promises";
@@ -17,6 +18,7 @@ import {
 } from "../../shared/clinical";
 import { query } from "../lib/duck";
 import { US_STATE_NAME_TO_CODE } from "../lib/centroids";
+import { buildCountyMap, buildStateMap, copyGeometry } from "./maps";
 
 const AGG_DIR = path.join(process.cwd(), "public", "aggregates");
 
@@ -181,6 +183,10 @@ export async function writeClinicalAggregates(
     coverage,
   };
 
+  // Map files are built (and validated) before anything is written.
+  const stateMap = await buildStateMap(conn);
+  const countyMap = await buildCountyMap(conn);
+
   // Build in a temp dir and swap it in, so a crash mid-write never leaves a partial set.
   const finalDir = path.join(outputDir, "clinical");
   const tmpDir = path.join(outputDir, `.clinical-tmp-${process.pid}`);
@@ -189,10 +195,20 @@ export async function writeClinicalAggregates(
   for (const [file, f] of sortedFiles)
     await writeFile(path.join(tmpDir, `${file}.json`), JSON.stringify(f), "utf8");
   await writeFile(path.join(tmpDir, "index.json"), JSON.stringify(index), "utf8");
+  if (stateMap) await writeFile(path.join(tmpDir, "map.json"), JSON.stringify(stateMap), "utf8");
+  if (countyMap)
+    await writeFile(path.join(tmpDir, "counties.json"), JSON.stringify(countyMap), "utf8");
+  if (stateMap || countyMap) await copyGeometry(tmpDir);
   await rm(finalDir, { recursive: true, force: true });
   await rename(tmpDir, finalDir);
 
   console.log(
     `clinical: ${rows.length} weekly values, ${files.size} jurisdictions, ${seriesMeta.length} series`,
   );
+  if (stateMap)
+    console.log(`  map: ${stateMap.states.length} states, ${Object.keys(stateMap.series).length} series`);
+  if (countyMap)
+    console.log(
+      `  counties: ${Object.keys(countyMap.counties).length} counties in ${countyMap.hsas.length} HSAs; no county data: ${countyMap.no_county_data.join(", ") || "none"}`,
+    );
 }

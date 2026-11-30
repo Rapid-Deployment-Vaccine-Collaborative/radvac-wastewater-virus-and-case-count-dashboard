@@ -34,3 +34,24 @@ export function pctChange(value: number, prev: number | null): number | null {
   if (prev == null || prev === 0) return null;
   return ((value - prev) / prev) * 100;
 }
+
+// ── Map coloring ──────────────────────────────────────────────────────────────────────
+
+/** Five classes, low → high; same ramp as the wastewater map. */
+export const MAP_COLORS = ["#2c7bb6", "#abd9e9", "#ffffbf", "#fdae61", "#d7191c"] as const;
+export const MAP_NO_DATA = "#3b4560";
+export const MAP_LIMITED = "#6b7590";
+
+/** Class index 0–4: how many of the 4 thresholds the value exceeds. */
+export function classOf(value: number, breaks: number[]): number {
+  return breaks.filter((b) => value > b).length;
+}
+
+/** Legend labels for the five classes, e.g. ["≤ 0.2", "0.2–0.5", …, "> 1.8"]. */
+export function classLabels(breaks: number[], fmt: (v: number) => string = String): string[] {
+  return [
+    `≤ ${fmt(breaks[0])}`,
+    ...breaks.slice(1).map((b, i) => `${fmt(breaks[i])}–${fmt(b)}`),
+    `> ${fmt(breaks[breaks.length - 1])}`,
+  ];
+}

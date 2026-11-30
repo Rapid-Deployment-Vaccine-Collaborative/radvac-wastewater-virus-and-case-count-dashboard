@@ -81,6 +81,30 @@ Saturday of the same week. NHSN reporting was voluntary from May to October 2024
 admissions undercount in that window. Per-jurisdiction files keep the page download
 small: it loads the index, the national file, and the selected state.
 
+### Clinical map
+
+The left panel of `/clinical` is a state choropleth (`clinical/map.json`): the selected
+pathogen's admissions per 100k or % of ED visits, last 52 weeks with a week slider, in five
+classes whose thresholds (20/40/60/80th percentiles over the year) stay fixed across weeks.
+Raw counts aren't comparable across states, so for those metrics the map shows admissions
+per 100k. Boundaries are the `us-atlas` TopoJSON files, copied into `clinical/` at ingest.
+
+**County-level (sparse data)** switches to CDC's NSSP ED activity level (Very Low → Very
+High) per county (`clinical/counties.json`, NSSP `rdmq-nq56` sub-state rows). Caveats,
+measured in November 2026:
+
+- CDC computes these per health service area (949 HSAs), and every county in an HSA shows
+  the same value.
+- About 29% of HSA-weeks are blank, and around a dozen states (including CA, FL, PA, OH)
+  publish no county data at all. The legend lists them from the data.
+- HSA series are about twice as noisy week to week as state series. State-level NSSP, by
+  contrast, tracks NHSN admissions closely (median r ≈ 0.94 COVID, 0.91 flu, 0.70 RSV).
+
+The county rows are fetched with `cdc_nssp_ed` (about 500k rows, about a minute). If they
+fail validation (non-Saturday weeks, unknown levels, bad FIPS, or counties in one HSA
+disagreeing in more than 1% of HSA-weeks), the whole clinical run aborts and keeps the
+previous files.
+
 ## Deploy to Vercel
 
 1. Push this repo to GitHub.

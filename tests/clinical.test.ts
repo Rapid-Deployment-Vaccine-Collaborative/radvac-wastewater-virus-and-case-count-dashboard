@@ -6,9 +6,26 @@ import path from "node:path";
 import { DuckDBInstance } from "@duckdb/node-api";
 import { materializeParts } from "../ingestion/lib/materialize";
 import { writeClinicalAggregates } from "../ingestion/clinical/writer";
-import { canonicalizeClinical, socrataCsv } from "../ingestion/clinical/connectors";
-import type { ClinicalIndex, ClinicalJurisdictionFile } from "../shared/clinical";
-import { clip, mondayWeeksToSaturday, pctChange, rangeStart } from "../app/lib/clinical";
+import {
+  canonicalizeClinical,
+  canonicalizeCounty,
+  socrataCsv,
+} from "../ingestion/clinical/connectors";
+import { classBreaks, weeksEnding } from "../ingestion/clinical/maps";
+import type {
+  ClinicalCountyMap,
+  ClinicalIndex,
+  ClinicalJurisdictionFile,
+  ClinicalStateMap,
+} from "../shared/clinical";
+import {
+  classLabels,
+  classOf,
+  clip,
+  mondayWeeksToSaturday,
+  pctChange,
+  rangeStart,
+} from "../app/lib/clinical";
 
 const part = (rows: string) =>
   canonicalizeClinical(`SELECT 'cdc_nhsn_hrd' AS source_id, 'US' AS country, admin1,
@@ -42,7 +59,10 @@ test("clinical writer emits per-jurisdiction files, index and latest week", asyn
       await writeClinicalAggregates(conn, output);
     });
     const dir = path.join(output, "clinical");
-    assert.deepEqual((await readdir(dir)).sort(), ["US-ALL.json", "US-CA.json", "US-NY.json", "index.json"]);
+    assert.deepEqual((await readdir(dir)).sort(), [
+      "US-ALL.json", "US-CA.json", "US-NY.json", "index.json", "map.json",
+      "us-counties.topo.json", "us-states.topo.json",
+    ]);
     const read = async <T>(f: string): Promise<T> => JSON.parse(await readFile(path.join(dir, f), "utf8"));
 
     const ca = await read<ClinicalJurisdictionFile>("US-CA.json");
@@ -105,4 +125,88 @@ test("range clipping and week-over-week change", () => {
   assert.equal(pctChange(3, 2), 50);
   assert.equal(pctChange(3, 0), null);
   assert.equal(pctChange(3, null), null);
+});
+
+test("state map: per-series 52-week window, missing state is null", async () => {
+  const output = await mkdtemp(path.join(tmpdir(), "clinical-test-"));
+  try {
+    await withConn(async (conn) => {
+      await materializeParts(conn, [fixture], "c");
+      await writeClinicalAggregates(conn, output);
+    });
+    const map: ClinicalStateMap = JSON.parse(
+      await readFile(path.join(output, "clinical", "map.json"), "utf8"),
+    );
+    assert.deepEqual(map.states, ["CA", "NY"]); // national excluded
+    const s = map.series.sars_cov_2__hosp_admissions_per100k;
+    assert.equal(s.weeks.length, 52);
+    assert.equal(s.weeks.at(-1), "2026-10-31");
+    assert.deepEqual(s.values.at(-1), [2.25, 3]);
+    assert.deepEqual(s.values.at(-2), [1.5, null]); // NY has no prior week
+    assert.equal(s.breaks.length, 4);
+  } finally {
+    await rm(output, { recursive: true, force: true });
+  }
+});
+
+// Two counties share HSA 7 (CT); HSA 9 (RI) only ever reports "Data Unavailable".
+const countyPart = (rows: string) =>
+  canonicalizeCounty(`SELECT hsa_id, hsa_name, lpad(fips, 5, '0') AS fips, pathogen,
+    week_end::DATE AS week_end, pct::DOUBLE AS pct, level
+    FROM (VALUES ${rows}) t(hsa_id, hsa_name, fips, pathogen, week_end, pct, level)`);
+const counties = countyPart(`
+  ('7', 'Hartford, CT', '9003', 'influenza', '2026-10-31', 1.5, 'High'),
+  ('7', 'Hartford, CT', '9013', 'influenza', '2026-10-31', 1.5, 'High'),
+  ('7', 'Hartford, CT', '9003', 'influenza', '2026-10-24', 0.4, 'Limited Data'),
+  ('7', 'Hartford, CT', '9013', 'influenza', '2026-10-24', 0.4, 'Limited Data'),
+  ('9', 'Providence, RI', '44007', 'influenza', '2026-10-31', NULL, 'Data Unavailable')`);
+
+test("county map: FIPS padded, one value per HSA, levels encoded, empty states listed", async () => {
+  const output = await mkdtemp(path.join(tmpdir(), "clinical-test-"));
+  try {
+    await withConn(async (conn) => {
+      await materializeParts(conn, [fixture], "c");
+      await materializeParts(conn, [counties], "cc");
+      await writeClinicalAggregates(conn, output);
+    });
+    const cm: ClinicalCountyMap = JSON.parse(
+      await readFile(path.join(output, "clinical", "counties.json"), "utf8"),
+    );
+    assert.deepEqual(cm.hsas, [{ id: "7", name: "Hartford, CT" }, { id: "9", name: "Providence, RI" }]);
+    assert.deepEqual(cm.counties, { "09003": 0, "09013": 0, "44007": 1 });
+    assert.equal(cm.weeks.at(-1), "2026-10-31");
+    assert.equal(cm.data.influenza.level.at(-1), "4-"); // High, unavailable
+    assert.equal(cm.data.influenza.level.at(-2), "L-"); // limited, nothing reported
+    assert.deepEqual(cm.data.influenza.pct.at(-1), [1.5, null]);
+    assert.equal(cm.data.rsv.level.at(-1), "--");
+    assert.deepEqual(cm.no_county_data, ["RI"]);
+  } finally {
+    await rm(output, { recursive: true, force: true });
+  }
+});
+
+test("county map rejects an unknown CDC level", async () => {
+  const output = await mkdtemp(path.join(tmpdir(), "clinical-test-"));
+  try {
+    await withConn(async (conn) => {
+      await materializeParts(conn, [fixture], "c");
+      await materializeParts(
+        conn,
+        [countyPart(`('7', 'Hartford, CT', '9003', 'influenza', '2026-10-31', 1.5, 'Extreme')`)],
+        "cc",
+      );
+      await assert.rejects(writeClinicalAggregates(conn, output), /bad_level=1/);
+    });
+  } finally {
+    await rm(output, { recursive: true, force: true });
+  }
+});
+
+test("map class breaks and labels", () => {
+  assert.deepEqual(classBreaks([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]), [3, 5, 7, 9]);
+  assert.equal(classOf(3, [3, 5, 7, 9]), 0);
+  assert.equal(classOf(3.1, [3, 5, 7, 9]), 1);
+  assert.equal(classOf(100, [3, 5, 7, 9]), 4);
+  assert.deepEqual(classLabels([3, 5, 7, 9]), ["≤ 3", "3–5", "5–7", "7–9", "> 9"]);
+  assert.deepEqual(weeksEnding("2026-10-31", 3), ["2026-10-17", "2026-10-24", "2026-10-31"]);
 });

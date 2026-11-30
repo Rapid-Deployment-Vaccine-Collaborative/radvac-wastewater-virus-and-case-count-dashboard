@@ -121,3 +121,56 @@ export interface ClinicalIndex {
   latest: Record<string, ClinicalLatest[]>;
   coverage: ClinicalSourceCoverage[];
 }
+
+// ── Maps ──────────────────────────────────────────────────────────────────────────────
+
+/** Metrics the state map can color by (comparable across states, published per state). */
+export const STATE_MAP_METRICS = ["hosp_admissions_per100k", "ed_visits_pct"] as const;
+export type StateMapMetric = (typeof STATE_MAP_METRICS)[number];
+
+/** clinical/map.json — one value per state per week for the state choropleth. */
+export interface ClinicalStateMap {
+  states: string[]; // 2-letter codes; column order of `values`
+  series: Record<
+    string, // clinicalKey(pathogen, metric)
+    {
+      weeks: string[]; // last 52 week-ending Saturdays of this series, oldest first
+      breaks: number[]; // 4 ascending thresholds → 5 color classes, fixed across weeks
+      values: (number | null)[][]; // [weekIdx][stateIdx]
+    }
+  >;
+}
+
+/** CDC's NSSP ED activity levels per health service area, lowest first. */
+export const ED_LEVELS = ["Very Low", "Low", "Moderate", "High", "Very High"] as const;
+/** One character per HSA per week: "1"–"5" = ED_LEVELS, "L" = limited data, "-" = none. */
+export const ED_LEVEL_LIMITED = "L";
+export const ED_LEVEL_NONE = "-";
+
+/** clinical/counties.json — NSSP ED data by health service area (HSA), keyed by county. */
+export interface ClinicalCountyMap {
+  weeks: string[];
+  hsas: { id: string; name: string }[];
+  counties: Record<string, number>; // 5-digit county FIPS → index into `hsas`
+  /** States with no HSA reporting any level in the latest week. */
+  no_county_data: string[];
+  data: Record<
+    string, // ClinicalPathogen
+    {
+      level: string[]; // [weekIdx] → one char per HSA (see ED_LEVEL_*)
+      pct: (number | null)[][]; // [weekIdx][hsaIdx] % of ED visits
+    }
+  >;
+}
+
+/** 2-digit state FIPS → USPS code (us-atlas geometry ids are FIPS). */
+export const STATE_CODE_BY_FIPS: Record<string, string> = {
+  "01": "AL", "02": "AK", "04": "AZ", "05": "AR", "06": "CA", "08": "CO", "09": "CT",
+  "10": "DE", "11": "DC", "12": "FL", "13": "GA", "15": "HI", "16": "ID", "17": "IL",
+  "18": "IN", "19": "IA", "20": "KS", "21": "KY", "22": "LA", "23": "ME", "24": "MD",
+  "25": "MA", "26": "MI", "27": "MN", "28": "MS", "29": "MO", "30": "MT", "31": "NE",
+  "32": "NV", "33": "NH", "34": "NJ", "35": "NM", "36": "NY", "37": "NC", "38": "ND",
+  "39": "OH", "40": "OK", "41": "OR", "42": "PA", "44": "RI", "45": "SC", "46": "SD",
+  "47": "TN", "48": "TX", "49": "UT", "50": "VT", "51": "VA", "53": "WA", "54": "WV",
+  "55": "WI", "56": "WY", "60": "AS", "66": "GU", "69": "MP", "72": "PR", "78": "VI",
+};

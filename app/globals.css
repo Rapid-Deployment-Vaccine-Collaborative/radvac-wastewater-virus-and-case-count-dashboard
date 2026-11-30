@@ -311,3 +311,56 @@ table.clinical-latest td.down { color: #34d399; }
 @media (max-width: 700px) {
   .select-label { margin-left: 0; }
 }
+
+/* Clinical map */
+.map-controls {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  right: 56px;
+  z-index: 5;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+  pointer-events: none;
+}
+.map-controls > * { pointer-events: auto; }
+.week-slider {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(20, 27, 46, 0.9);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 5px 10px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.week-slider input { width: 160px; accent-color: var(--accent); }
+.clinical-legend { max-width: 250px; }
+.clinical-legend .swatch-row { display: flex; align-items: center; gap: 6px; margin-top: 3px; }
+.clinical-legend .swatch {
+  display: inline-block;
+  width: 14px;
+  height: 10px;
+  border-radius: 2px;
+  border: 1px solid rgba(0, 0, 0, 0.4);
+}
+.clinical-legend .legend-note { margin-top: 6px; color: var(--muted); line-height: 1.35; }
+.maplibregl-popup-content { font-size: 12px; line-height: 1.45; }
+/* MapLibre's stylesheet loads after this one on map pages; raise specificity. */
+.map-panel .maplibregl-popup-content {
+  background: var(--panel);
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+.map-panel .maplibregl-popup-anchor-bottom .maplibregl-popup-tip,
+.map-panel .maplibregl-popup-anchor-bottom-left .maplibregl-popup-tip,
+.map-panel .maplibregl-popup-anchor-bottom-right .maplibregl-popup-tip { border-top-color: var(--panel); }
+.map-panel .maplibregl-popup-anchor-top .maplibregl-popup-tip,
+.map-panel .maplibregl-popup-anchor-top-left .maplibregl-popup-tip,
+.map-panel .maplibregl-popup-anchor-top-right .maplibregl-popup-tip { border-bottom-color: var(--panel); }
+.map-panel .maplibregl-popup-anchor-left .maplibregl-popup-tip { border-right-color: var(--panel); }
+.map-panel .maplibregl-popup-anchor-right .maplibregl-popup-tip { border-left-color: var(--panel); }
+.map-panel .maplibregl-popup-close-button { color: var(--muted); }

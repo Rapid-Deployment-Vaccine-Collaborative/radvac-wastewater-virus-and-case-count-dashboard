@@ -114,7 +114,7 @@ export const CLINICAL_SOURCES: SourceManifest[] = [
     kind: "clinical",
     name: "CDC NSSP — Emergency Department Visits",
     country: "US",
-    region_label: "United States — national + states (% of ED visits)",
+    region_label: "United States — national + states (% of ED visits); county map by health service area, several states unpublished",
     pathogens: ["sars_cov_2", "influenza", "rsv"],
     earliest: "2022-10",
     access: "socrata",

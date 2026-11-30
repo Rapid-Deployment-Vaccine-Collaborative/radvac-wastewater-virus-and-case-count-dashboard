@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 };
 
 export default async function ClinicalPage({ searchParams }: {
-  searchParams: Promise<{ pathogen?: string; metric?: string; state?: string }>;
+  searchParams: Promise<{ pathogen?: string; metric?: string; state?: string; map?: string }>;
 }) {
   const initial = await searchParams;
   return (
@@ -19,7 +19,7 @@ export default async function ClinicalPage({ searchParams }: {
         <HeaderLogo />
         <h1>Radvac CDC Clinical Data Surveillance Dashboard</h1>
         <nav>
-          <Link href="/">Wastewater</Link>
+          <Link href="/">Wastewater data</Link>
           <Link href="/sources">Sources</Link>
         </nav>
       </header>
