@@ -11,6 +11,8 @@ test("small concentrations stay visible in chart labels", () => {
   assert.equal(fmtCount(12_500_000), "12.5M");
   assert.equal(fmtCount(2_500), "2.5k");
   assert.equal(fmtCount(175_000_000), "175M");
+  assert.equal(fmtCount(2_500_000_000), "2.5B");
+  assert.equal(fmtCount(237_800_000_000_000), "238T");
   assert.equal(fmtCount(null), "");
   assert.equal(fmtCount(Infinity), "");
 });

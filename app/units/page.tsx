@@ -15,7 +15,7 @@ export default function UnitsPage() {
         <HeaderLogo />
         <h1>About the Units</h1>
         <nav>
-          <Link href="/">Wastewater</Link>
+          <Link href="/">Wastewater data</Link>
           <Link href="/clinical">Clinical data</Link>
           <Link href="/sources">Sources</Link>
         </nav>
@@ -90,8 +90,8 @@ export default function UnitsPage() {
               each site is scored against itself.
             </li>
             <li>
-              <strong>Countries can&apos;t be compared.</strong> Canada, the US and New Zealand
-              report different measures on different scales, so each line gets its own axis. Two
+              <strong>Countries can&apos;t be compared.</strong> Canada, the US, New Zealand
+              and the Netherlands report different measures on different scales, so each line gets its own axis. Two
               lines at the same height can mean completely different things, so compare shapes, not
               heights, across countries.
             </li>

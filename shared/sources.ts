@@ -4,7 +4,7 @@
 import { PATHOGEN_LABELS, type Pathogen } from "./schema";
 import { CLINICAL_PATHOGEN_LABELS, type ClinicalPathogen } from "./clinical";
 
-export type AccessKind = "socrata" | "csv" | "github" | "api" | "dashboard";
+export type AccessKind = "socrata" | "ckan" | "csv" | "github" | "api" | "dashboard";
 export type Tier = "A" | "B" | "C" | "D";
 
 export interface SourceManifest {
@@ -22,6 +22,11 @@ export interface SourceManifest {
   tier: Tier;
   /** False until a connector exists; the coverage page shows these as "planned". */
   implemented: boolean;
+  /**
+   * Set (with implemented: false) when a source was evaluated and cannot be ingested.
+   * The coverage page shows "not ingested" and this reason instead of "planned".
+   */
+  not_ingested?: string;
 }
 
 export const SOURCES: SourceManifest[] = [
@@ -68,28 +73,31 @@ export const SOURCES: SourceManifest[] = [
     id: "rivm_nl",
     name: "RIVM — Dutch National Sewage Surveillance",
     country: "NL",
-    region_label: "Netherlands — ~300 treatment plants (~99% pop.)",
+    region_label:
+      "Netherlands — 317 treatment plants in all 12 provinces (about 40% sampled weekly since July 2025)",
     pathogens: ["sars_cov_2"],
     earliest: "2020-03",
-    access: "api",
-    license: "CC-BY 4.0 / CC0",
+    access: "csv",
+    license: "CC BY 4.0 (RIVM); plant locations CC0 (Rijkswaterstaat / PDOK)",
     homepage: "https://www.rivm.nl/en/wastewater-research",
     tier: "A",
-    implemented: false,
+    implemented: true,
   },
   {
     id: "qld_au",
     name: "Queensland Health — Wastewater Surveillance",
     country: "AU",
-    region_label: "Australia — Queensland",
+    region_label: "Australia — Queensland, 2020-07 → 2022-09 (program closed)",
     pathogens: ["sars_cov_2"],
-    earliest: "2020-01",
-    access: "socrata",
-    license: "CC-BY 4.0",
+    earliest: "2020-07",
+    access: "ckan",
+    license: "CC BY 4.0",
     homepage:
       "https://www.data.qld.gov.au/dataset/queensland-wastewater-surveillance-for-sars-cov-2",
     tier: "A",
     implemented: false,
+    not_ingested:
+      "Publishes only detect / non-detect per sample, with no concentration to rank within a site's history. The program closed on 30 September 2022.",
   },
 ];
 

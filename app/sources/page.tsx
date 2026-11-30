@@ -58,7 +58,10 @@ function SourceTable({ sources, cov, unitLabel }: {
                   {!s.implemented && (
                     <>
                       {" "}
-                      · <span className="badge planned">planned</span>
+                      ·{" "}
+                      <span className="badge planned">
+                        {s.not_ingested ? "not ingested" : "planned"}
+                      </span>
                     </>
                   )}
                 </div>
@@ -90,6 +93,8 @@ function SourceTable({ sources, cov, unitLabel }: {
                       </div>
                     ) : null}
                   </>
+                ) : s.not_ingested ? (
+                  <span className="muted">{s.not_ingested}</span>
                 ) : (
                   <span className="muted">expected from {s.earliest}</span>
                 )}
@@ -139,7 +144,7 @@ export default function SourcesPage() {
         <HeaderLogo />
         <h1>Data Sources</h1>
         <nav>
-          <Link href="/">Wastewater</Link>
+          <Link href="/">Wastewater data</Link>
           <Link href="/clinical">Clinical data</Link>
         </nav>
       </header>
@@ -150,7 +155,9 @@ export default function SourcesPage() {
           are not comparable across labs, so the dashboard&apos;s default metric
           is each site&apos;s percentile within its own history. Sources marked{" "}
           <span className="badge planned">planned</span> are mapped but not yet
-          ingested.
+          ingested; sources marked{" "}
+          <span className="badge planned">not ingested</span> were evaluated and
+          do not publish a measurement that fits this model.
         </p>
 
         <h2 className="section-title" style={{ marginTop: 20 }}>Wastewater</h2>
