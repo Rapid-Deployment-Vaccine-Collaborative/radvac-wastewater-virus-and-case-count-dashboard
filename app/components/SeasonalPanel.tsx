@@ -16,6 +16,7 @@ const COUNTRY_NAMES: Record<string, string> = {
   CA: "Canada",
   NZ: "New Zealand",
   NL: "Netherlands",
+  FR: "France",
   AU: "Australia",
 };
 

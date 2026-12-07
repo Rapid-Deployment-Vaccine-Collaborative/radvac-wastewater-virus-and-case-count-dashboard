@@ -84,6 +84,20 @@ export const SOURCES: SourceManifest[] = [
     implemented: true,
   },
   {
+    id: "sumeau_fr",
+    name: "Santé publique France — SUM'Eau Wastewater Surveillance",
+    country: "FR",
+    region_label:
+      "France — 54 treatment plants in all 13 metropolitan regions, weekly (values smoothed by SpF)",
+    pathogens: ["sars_cov_2"],
+    earliest: "2022-08",
+    access: "api",
+    license: "Licence Ouverte 2.0 (Etalab)",
+    homepage: "https://odisse.santepubliquefrance.fr/explore/dataset/sum-eau-indicateurs/information/",
+    tier: "A",
+    implemented: true,
+  },
+  {
     id: "qld_au",
     name: "Queensland Health — Wastewater Surveillance",
     country: "AU",
