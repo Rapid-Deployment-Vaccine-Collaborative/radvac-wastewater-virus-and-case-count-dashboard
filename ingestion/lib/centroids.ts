@@ -77,6 +77,24 @@ export const STATIC_CENTROIDS: Centroid[] = [
   { country: "CA", admin1: "Northwest Territories", lat: 64.8, lon: -124.8 },
   { country: "CA", admin1: "Nunavut", lat: 70.3, lon: -83.1 },
   { country: "CA", admin1: "Yukon", lat: 64.3, lon: -135.0 },
+  // Germany (RKI AMELAG gives no site coordinates; federal-state names as admin1).
+  // Brandenburg is placed at the mean of its sampled plants, so it does not sit on Berlin.
+  { country: "DE", admin1: "Baden-Württemberg", lat: 48.66, lon: 9.35 },
+  { country: "DE", admin1: "Bayern", lat: 48.95, lon: 11.4 },
+  { country: "DE", admin1: "Berlin", lat: 52.52, lon: 13.4 },
+  { country: "DE", admin1: "Brandenburg", lat: 52.2, lon: 13.6 },
+  { country: "DE", admin1: "Bremen", lat: 53.08, lon: 8.8 },
+  { country: "DE", admin1: "Hamburg", lat: 53.55, lon: 10.0 },
+  { country: "DE", admin1: "Hessen", lat: 50.65, lon: 9.16 },
+  { country: "DE", admin1: "Mecklenburg-Vorpommern", lat: 53.6, lon: 12.4 },
+  { country: "DE", admin1: "Niedersachsen", lat: 52.65, lon: 9.6 },
+  { country: "DE", admin1: "Nordrhein-Westfalen", lat: 51.48, lon: 7.55 },
+  { country: "DE", admin1: "Rheinland-Pfalz", lat: 49.95, lon: 7.3 },
+  { country: "DE", admin1: "Saarland", lat: 49.38, lon: 6.95 },
+  { country: "DE", admin1: "Sachsen", lat: 51.05, lon: 13.35 },
+  { country: "DE", admin1: "Sachsen-Anhalt", lat: 51.95, lon: 11.7 },
+  { country: "DE", admin1: "Schleswig-Holstein", lat: 54.2, lon: 9.7 },
+  { country: "DE", admin1: "Thüringen", lat: 50.9, lon: 11.0 },
 ];
 
 // US jurisdictions in CDC data are inconsistent — a mix of 2-letter codes and full

@@ -16,7 +16,12 @@ historical depth as each source allows (back to **2020** for the deepest series)
 Currently ingesting **473k+ measurements** from CDC NWSS (US, 2020-07→, 2,330 sites,
 SARS-CoV-2 + influenza A), Canada Health Infobase (2020-10→), ESR New Zealand
 (2021-06→), RIVM Netherlands (2020-03→, 317 treatment plants), and Santé publique France SUM'Eau
-(2022-08→, 54 treatment plants, weekly). More connectors (RKI DE, Eawag CH, plus EU4S and historical archives) are tracked in the project plan.
+(2022-08→, 54 treatment plants, weekly), and RKI AMELAG Germany (2021-11→, ~170 treatment plants,
+SARS-CoV-2, influenza A/B and RSV), Sciensano Belgium (2020-06→, ~45 treatment plants, SARS-CoV-2,
+influenza A/B and RSV), the Swiss BAG/Eawag program (2022-02→, 10 plants plus Liechtenstein's, same four
+viruses) with the Basel-Stadt cantonal series, and SSI Denmark (2022-01→, 5 regional SARS-CoV-2
+averages plus national influenza A; SSI publishes no per-plant data). More connectors (EU4S and
+historical archives) are tracked in the project plan.
 Queensland Health's dataset was evaluated and is not ingested: it publishes only
 detect / non-detect results and the program closed in September 2022.
 
@@ -149,7 +154,7 @@ Use Node 20–22 locally (`nvm use`, an `.nvmrc` is provided) to build for produ
 ## Data sources & licensing
 
 All current sources are public domain or openly licensed (CDC: U.S. public domain;
-Canada: Open Government Licence; ESR NZ: open; RIVM NL: CC BY 4.0; SUM'Eau FR: Licence Ouverte 2.0). Every value links back to its source on
+Canada: Open Government Licence; ESR NZ: open; RIVM NL: CC BY 4.0; SUM'Eau FR: Licence Ouverte 2.0; RKI AMELAG DE: CC BY 4.0; Sciensano BE: CC BY-NC-SA 4.0, non-commercial; BAG CH: open use with attribution; Basel-Stadt: CC BY 4.0; SSI DK: open with attribution). Every value links back to its source on
 the [sources page](/sources). Attribution is preserved per source license.
 
 See the full source inventory and roadmap in the project plan.

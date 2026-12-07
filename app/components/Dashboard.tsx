@@ -30,6 +30,11 @@ const COUNTRY_COLORS: Record<string, string> = {
   NZ: "#34d399",
   NL: "#fbbf24",
   FR: "#f472b6",
+  DE: "#22d3ee",
+  BE: "#fb923c",
+  CH: "#a3e635",
+  LI: "#d6d3d1",
+  DK: "#e11d48",
   AU: "#c084fc",
 };
 const COUNTRY_NAMES: Record<string, string> = {
@@ -38,6 +43,11 @@ const COUNTRY_NAMES: Record<string, string> = {
   NZ: "New Zealand",
   NL: "Netherlands",
   FR: "France",
+  DE: "Germany",
+  BE: "Belgium",
+  CH: "Switzerland",
+  LI: "Liechtenstein",
+  DK: "Denmark",
   AU: "Australia",
 };
 
