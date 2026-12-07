@@ -13,7 +13,7 @@ historical depth as each source allows (back to **2020** for the deepest series)
   matching wastewater trend overlaid and a latest-week table across states.
 - **Sources page** with provenance, history span, and licensing for every source.
 
-Currently ingesting **473k+ measurements** from CDC NWSS (US, 2020-07→, 2,330 sites,
+Currently ingesting **1.2M+ measurements** from CDC NWSS (US, 2020-07→, 2,330 sites,
 SARS-CoV-2 + influenza A), Canada Health Infobase (2020-10→), ESR New Zealand
 (2021-06→), RIVM Netherlands (2020-03→, 317 treatment plants), and Santé publique France SUM'Eau
 (2022-08→, 54 treatment plants, weekly), and RKI AMELAG Germany (2021-11→, ~170 treatment plants,
