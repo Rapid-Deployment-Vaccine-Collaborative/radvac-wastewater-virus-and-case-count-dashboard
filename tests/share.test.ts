@@ -17,7 +17,6 @@ test("wastewater view round-trips through the URL", () => {
     selection: { country: "NZ", admin1: "Hawke's Bay" },
     seasonalCountry: "CA",
     logScale: true,
-    smoothWeeks: 5,
   };
   assert.deepEqual(parse(wastewaterQuery(view)), view);
   assert.match(wastewaterQuery(view), /region=NZ:Hawke%27s\+Bay/);

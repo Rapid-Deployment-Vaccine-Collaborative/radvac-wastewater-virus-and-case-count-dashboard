@@ -27,7 +27,7 @@ const COUNTRY_NAMES: Record<string, string> = {
 
 export default function SeasonalPanel({
   pathogen, country, onCountryChange, mode, onModeChange,
-  logScale, onLogScaleChange, smoothWeeks, onSmoothWeeksChange, coverage, updatedAt,
+  logScale, onLogScaleChange, coverage, updatedAt,
 }: {
   pathogen: Pathogen;
   country: string;
@@ -36,8 +36,6 @@ export default function SeasonalPanel({
   onModeChange: (mode: TrendYMode) => void;
   logScale: boolean;
   onLogScaleChange: (log: boolean) => void;
-  smoothWeeks: number;
-  onSmoothWeeksChange: (weeks: number) => void;
   coverage: Record<string, SourceCoverage>;
   updatedAt?: string;
 }) {
@@ -77,36 +75,16 @@ export default function SeasonalPanel({
             </button>
           ))}
         </div>
-        <div className="controls">
-          <label
-            className="chip"
-            style={{
-              display: "flex",
-              alignItems: "center",
-              gap: 8,
-              cursor: "default",
-            }}
-          >
-            smoothing: {smoothWeeks <= 1 ? "none" : `${smoothWeeks} wk`}
-            <input
-              type="range"
-              min={1}
-              max={15}
-              step={2}
-              value={smoothWeeks}
-              onChange={(e) => onSmoothWeeksChange(Number(e.target.value))}
-              style={{ accentColor: "var(--accent)" }}
-            />
-          </label>
-          {mode === "units" && (
+        {mode === "units" && (
+          <div className="controls">
             <button
               className={`chip ${logScale ? "active" : ""}`}
               onClick={() => onLogScaleChange(!logScale)}
             >
               {logScale ? "log scale" : "linear scale"}
             </button>
-          )}
-        </div>
+          </div>
+        )}
 
         <h2 className="section-title">
           {COUNTRY_NAMES[country] ?? country} — {PATHOGEN_LABELS[pathogen]} by month
@@ -117,7 +95,6 @@ export default function SeasonalPanel({
             <SeasonalChart
               entry={entry}
               logScale={logScale}
-              smoothWeeks={smoothWeeks}
               mode={mode}
             />
             <p className="muted" style={{ marginTop: 10, fontSize: 12 }}>

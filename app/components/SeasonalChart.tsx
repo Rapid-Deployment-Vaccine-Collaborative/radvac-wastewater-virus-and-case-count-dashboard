@@ -39,30 +39,13 @@ function fmtVal(v: number | null, mode: TrendYMode): string {
   return mode === "activity" ? v.toFixed(0) : fmtCount(v);
 }
 
-/** Centered moving average over a window of `w` weekly points (w<=1 → no-op). */
-function smooth(vals: number[], w: number): (number | null)[] {
-  if (w <= 1) return vals;
-  const half = Math.floor(w / 2);
-  return vals.map((_, i) => {
-    let sum = 0;
-    let n = 0;
-    for (let j = Math.max(0, i - half); j <= Math.min(vals.length - 1, i + half); j++) {
-      sum += vals[j];
-      n++;
-    }
-    return n ? sum / n : null;
-  });
-}
-
 export default function SeasonalChart({
   entry,
   logScale,
-  smoothWeeks,
   mode = "units",
 }: {
   entry: SeasonalEntry;
   logScale: boolean;
-  smoothWeeks: number;
   /** "activity" = mean within-site percentile (0–100); "units" = median in source units. */
   mode?: TrendYMode;
 }) {
@@ -71,16 +54,15 @@ export default function SeasonalChart({
   const valueIdx = mode === "activity" ? 3 : 1;
   const ref = useRef<HTMLDivElement>(null);
 
-  // Each year has its own weekly points at fractional-month x positions. Smooth each year's
-  // series independently, then build a shared x axis from the union of all positions (same
-  // month/day → same x, so years align) and fill each year's column.
+  // Each year has its own weekly points at fractional-month x positions. Build a shared x
+  // axis from the union of all positions (same month/day → same x, so years align) and fill
+  // each year's column.
   const { data, years } = useMemo(() => {
     const ys = Object.keys(entry.years).sort();
     const perYear = ys.map((y) => {
       const pts = entry.years[y]; // sorted by x
-      const sm = smooth(pts.map((p) => p[valueIdx] ?? 0), smoothWeeks);
       // Stored x is 1-based (1 = Jan 1); shift so the axis runs 0 (Jan 1) → 12 (Dec 31).
-      return pts.map(([x], i) => [Number((x - 1).toFixed(4)), sm[i]] as [number, number | null]);
+      return pts.map((p) => [Number((p[0] - 1).toFixed(4)), p[valueIdx] ?? null] as [number, number | null]);
     });
     const xset = new Set<number>();
     for (const pairs of perYear) for (const [x] of pairs) xset.add(x);
@@ -92,7 +74,7 @@ export default function SeasonalChart({
       return arr;
     });
     return { data: [xs, ...cols] as uPlot.AlignedData, years: ys };
-  }, [entry, smoothWeeks, valueIdx]);
+  }, [entry, valueIdx]);
 
   useEffect(() => {
     if (!ref.current) return;

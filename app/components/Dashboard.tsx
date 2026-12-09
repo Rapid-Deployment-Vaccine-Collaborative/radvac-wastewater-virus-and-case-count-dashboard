@@ -58,7 +58,6 @@ export default function Dashboard({ initial = WASTEWATER_DEFAULTS }: { initial?:
   const [view, setView] = useState(initial.view);
   const [seasonalCountry, setSeasonalCountry] = useState(initial.seasonalCountry);
   const [logScale, setLogScale] = useState(initial.logScale);
-  const [smoothWeeks, setSmoothWeeks] = useState(initial.smoothWeeks);
   const [meta, setMeta] = useState<Meta | null>(null);
   const [regions, setRegions] = useState<RegionMarker[]>([]);
   const [trends, setTrends] = useState<Trends>({});
@@ -113,7 +112,7 @@ export default function Dashboard({ initial = WASTEWATER_DEFAULTS }: { initial?:
 
   // Keep the URL in sync with the view so it can be shared or bookmarked.
   const query = wastewaterQuery({
-    view, pathogen, yMode, selection, seasonalCountry, logScale, smoothWeeks,
+    view, pathogen, yMode, selection, seasonalCountry, logScale,
   });
   useEffect(() => {
     window.history.replaceState(null, "", `?${query}`);
@@ -242,7 +241,6 @@ export default function Dashboard({ initial = WASTEWATER_DEFAULTS }: { initial?:
           <SeasonalPanel pathogen={pathogen} country={seasonalCountry}
             onCountryChange={setSeasonalCountry} mode={yMode} onModeChange={setYMode}
             logScale={logScale} onLogScaleChange={setLogScale}
-            smoothWeeks={smoothWeeks} onSmoothWeeksChange={setSmoothWeeks}
             coverage={coverage}
             updatedAt={meta?.generated_at} />
         ) : (<>

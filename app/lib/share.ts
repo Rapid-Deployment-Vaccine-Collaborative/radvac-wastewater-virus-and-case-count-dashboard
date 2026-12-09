@@ -18,7 +18,6 @@ export interface WastewaterView {
   selection: { country: string; admin1: string } | null;
   seasonalCountry: string;
   logScale: boolean;
-  smoothWeeks: number;
 }
 
 export const WASTEWATER_DEFAULTS: WastewaterView = {
@@ -28,7 +27,6 @@ export const WASTEWATER_DEFAULTS: WastewaterView = {
   selection: null,
   seasonalCountry: "US",
   logScale: false,
-  smoothWeeks: 1,
 };
 
 export function wastewaterQuery(v: WastewaterView): string {
@@ -40,7 +38,6 @@ export function wastewaterQuery(v: WastewaterView): string {
   if (v.selection) qs.set("region", `${v.selection.country}:${v.selection.admin1}`);
   if (v.seasonalCountry !== d.seasonalCountry) qs.set("country", v.seasonalCountry);
   if (v.logScale) qs.set("log", "1");
-  if (v.smoothWeeks !== d.smoothWeeks) qs.set("smooth", String(v.smoothWeeks));
   // Colons are valid in a query string; keep region=US:CA readable.
   return qs.toString().replace(/%3A/gi, ":");
 }
@@ -51,7 +48,6 @@ export function parseWastewaterQuery(params: SearchParams): WastewaterView {
   const region = one(params.region);
   const sep = region?.indexOf(":") ?? -1;
   const country = one(params.country)?.toUpperCase();
-  const smooth = Number(one(params.smooth));
   return {
     view: one(params.view) === "seasonal" ? "seasonal" : d.view,
     pathogen: (PATHOGENS as readonly string[]).includes(pathogen ?? "")
@@ -64,11 +60,6 @@ export function parseWastewaterQuery(params: SearchParams): WastewaterView {
         : null,
     seasonalCountry: country && /^[A-Z]{2}$/.test(country) ? country : d.seasonalCountry,
     logScale: one(params.log) === "1",
-    // The smoothing slider takes odd values 1–15.
-    smoothWeeks:
-      Number.isInteger(smooth) && smooth >= 1 && smooth <= 15 && smooth % 2 === 1
-        ? smooth
-        : d.smoothWeeks,
   };
 }
 
