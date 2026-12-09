@@ -38,9 +38,12 @@ function align(series: TrendSeries[]): uPlot.AlignedData {
 export default function TrendChart({
   series,
   mode = "activity",
+  xLabel = "Week",
 }: {
   series: TrendSeries[];
   mode?: TrendYMode;
+  /** Legend label for the date, e.g. "Week starting" — says which day of the week it is. */
+  xLabel?: string;
 }) {
   const ref = useRef<HTMLDivElement>(null);
   const plotRef = useRef<uPlot | null>(null);
@@ -129,7 +132,7 @@ export default function TrendChart({
       },
       series: [
         {
-          label: "Week",
+          label: xLabel,
           value: (_u: uPlot, v: number | null) =>
             v == null ? "--" : new Date(v * 1000).toISOString().slice(0, 10),
         },

@@ -283,7 +283,7 @@ export default function Dashboard({ initial = WASTEWATER_DEFAULTS }: { initial?:
         ) : yMode === "units" && !trendsUnits ? (
           <p className="muted" role="status">Loading source-unit trends…</p>
         ) : series.length ? (
-          <TrendChart series={series} mode={yMode} />
+          <TrendChart series={series} mode={yMode} xLabel="Week starting (Mon)" />
         ) : (
           <p className="muted">No trend data for this selection yet.</p>
         )}

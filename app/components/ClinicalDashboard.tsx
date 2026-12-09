@@ -279,7 +279,7 @@ export default function ClinicalDashboard({ initial = {} }: { initial?: Clinical
           {metric === "test_positivity_pct" ? " (national only)" : ""}.
         </p>
       ) : (
-        <TrendChart series={series} mode="units" />
+        <TrendChart series={series} mode="units" xLabel="Week ending (Sat)" />
       )}
 
       {caveats(metric, pathogen).map((c) => (
