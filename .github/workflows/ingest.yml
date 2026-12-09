@@ -57,5 +57,13 @@ jobs:
             echo "No aggregate changes."
           else
             git commit -m "data: refresh wastewater + clinical aggregates [skip ci]"
-            git push
+            # Code may have been pushed to main during the (long) ingest: replay the data
+            # commit on top of it. -X theirs keeps this run's aggregates on any conflict.
+            for attempt in 1 2 3; do
+              git pull --rebase -X theirs origin main && git push && exit 0
+              echo "Push attempt $attempt failed; retrying."
+              git rebase --abort 2>/dev/null || true
+              sleep 10
+            done
+            exit 1
           fi
