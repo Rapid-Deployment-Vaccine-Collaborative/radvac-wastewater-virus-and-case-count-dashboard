@@ -5,6 +5,7 @@ import type { Map as MlMap, GeoJSONSource, Popup } from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
 import { isStale } from "../lib/freshness";
 import type { RegionMarker } from "../lib/aggregates";
+import { initialBounds } from "../lib/initial-bounds";
 
 export interface RegionSelection {
   country: string;
@@ -72,8 +73,8 @@ export default function MapView({
       const map = new maplibregl.Map({
         container: containerRef.current,
         style: BASEMAP_STYLE,
-        // Fit the contiguous US to the actual panel size, including narrow screens.
-        bounds: [[-125, 24], [-66, 50]],
+        // Fit the viewer's area (contiguous US, or Europe) to the actual panel size.
+        bounds: initialBounds(),
         fitBoundsOptions: { padding: 40 },
         attributionControl: { compact: true },
       });
