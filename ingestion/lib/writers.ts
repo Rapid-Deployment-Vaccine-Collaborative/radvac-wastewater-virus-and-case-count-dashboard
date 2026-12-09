@@ -63,17 +63,24 @@ export async function writeAggregates(
     FULL OUTER JOIN static_c s ON d.country = s.country AND d.admin1 = s.admin1
   `);
 
-  // Region markers — latest 28-day window mean of site_pct per (country, admin1, pathogen).
+  // Region markers per (country, admin1, pathogen). `value` (the marker colour) is the
+  // region's latest week (Monday-start, as in trends): the mean over sites reporting that
+  // week of each site's mean site_pct — i.e. the trend chart's last point. A 28-day mean
+  // lagged sharp rises badly for weekly-sampled sources (one spike = 1 of ~5 samples), so
+  // it is kept only as `value_28d` for context. `n_sites` (marker size) counts sites in the
+  // 28-day window so markers don't shrink in a week when some sites haven't reported yet.
   const regions = await query(
     conn,
     `
     WITH latest AS (
-      SELECT country, admin1, pathogen, max(sample_date) AS maxd FROM mp
-      WHERE admin1 IS NOT NULL GROUP BY 1,2,3
+      SELECT country, admin1, pathogen, max(sample_date) AS maxd,
+             date_trunc('week', max(sample_date)) AS wk
+      FROM mp WHERE admin1 IS NOT NULL GROUP BY 1,2,3
     ),
     site_window AS (
       SELECT mp.country, mp.admin1, mp.pathogen, mp.site_id, mp.source_id,
              avg(mp.site_pct) AS site_value,
+             avg(mp.site_pct) FILTER (WHERE mp.sample_date >= l.wk) AS site_week_value,
              max(mp.sample_date) AS latest_date
       FROM mp JOIN latest l
         ON mp.country=l.country AND mp.admin1=l.admin1 AND mp.pathogen=l.pathogen
@@ -81,12 +88,17 @@ export async function writeAggregates(
       GROUP BY 1,2,3,4,5
     ),
     win AS (
-      SELECT country, admin1, pathogen,
-             round(avg(site_value), 1) AS value,
-             count(DISTINCT site_id) AS n_sites,
-             strftime(max(latest_date), '%Y-%m-%d') AS latest_date,
-             list(DISTINCT source_id) AS sources
-      FROM site_window GROUP BY 1,2,3
+      SELECT s.country, s.admin1, s.pathogen,
+             round(avg(s.site_week_value), 1) AS value,
+             round(avg(s.site_value), 1) AS value_28d,
+             strftime(any_value(l.wk), '%Y-%m-%d') AS week,
+             count(DISTINCT s.site_id) FILTER (WHERE s.site_week_value IS NOT NULL) AS n_sites_week,
+             count(DISTINCT s.site_id) AS n_sites,
+             strftime(max(s.latest_date), '%Y-%m-%d') AS latest_date,
+             list(DISTINCT s.source_id) AS sources
+      FROM site_window s JOIN latest l
+        ON s.country=l.country AND s.admin1=l.admin1 AND s.pathogen=l.pathogen
+      GROUP BY 1,2,3
     )
     SELECT w.*, c.lat, c.lon
     FROM win w LEFT JOIN centroids c

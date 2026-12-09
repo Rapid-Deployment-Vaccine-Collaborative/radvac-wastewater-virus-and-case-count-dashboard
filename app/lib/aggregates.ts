@@ -14,8 +14,11 @@ export interface RegionMarker {
   country: string;
   admin1: string;
   pathogen: Pathogen;
-  value: number; // mean within-site percentile (0-100), last 28 days
-  n_sites: number;
+  value: number; // mean within-site percentile (0-100) in the region's latest week
+  value_28d: number; // same, averaged over the last 28 days (context)
+  week: string; // Monday starting that latest week
+  n_sites_week: number; // sites that reported in that week
+  n_sites: number; // sites reporting in the last 28 days (marker size)
   latest_date: string;
   lat: number;
   lon: number;

@@ -40,6 +40,9 @@ function toGeoJSON(markers: RegionMarker[]): GeoJSON.FeatureCollection {
         country: m.country,
         admin1: m.admin1,
         value: m.value,
+        value_28d: m.value_28d,
+        week: m.week,
+        n_sites_week: m.n_sites_week,
         n_sites: m.n_sites,
         latest_date: m.latest_date,
         stale: isStale(m.latest_date),
@@ -47,6 +50,17 @@ function toGeoJSON(markers: RegionMarker[]): GeoJSON.FeatureCollection {
       },
     })),
   };
+}
+
+/** Popup text: latest-week activity (the marker colour) with the 28-day mean for context. */
+export function markerSummary(p: Record<string, unknown>): string {
+  const sites = Number(p.n_sites_week);
+  return [
+    String(p.label),
+    `Week of ${p.week}: activity ${p.value} (${sites} site${sites === 1 ? "" : "s"} reporting)`,
+    `28-day avg ${p.value_28d}`,
+    `Latest sample ${p.latest_date}${p.stale ? " (stale, over 90 days old)" : ""}`,
+  ].join(" · ");
 }
 
 export default function MapView({
@@ -133,7 +147,7 @@ export default function MapView({
           const properties = f.properties;
           popupRef.current = new maplibregl.Popup()
             .setLngLat(e.lngLat)
-            .setText(`${properties?.label} · Latest sample: ${properties?.latest_date}${properties?.stale ? " · Stale (over 90 days old)" : ""}`)
+            .setText(markerSummary(properties ?? {}))
             .addTo(map);
           onSelectRef.current({
             country: String(f.properties?.country),
