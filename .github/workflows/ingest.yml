@@ -6,7 +6,7 @@ name: Ingest wastewater + clinical data
 
 on:
   schedule:
-    - cron: "0 12 * * 1" # Mondays 12:00 UTC (most sources update weekly)
+    - cron: "17 9 * * *" # daily 09:17 UTC (sources publish on different weekdays)
   workflow_dispatch: {}
 
 permissions:

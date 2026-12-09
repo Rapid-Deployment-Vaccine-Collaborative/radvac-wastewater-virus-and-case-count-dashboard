@@ -30,7 +30,7 @@ detect / non-detect results and the program closed in September 2022.
 Heavy ingestion runs **off Vercel** so the app fits Vercel's free Hobby tier:
 
 ```
-GitHub Actions (weekly cron)  ──run connectors──▶  normalize (DuckDB)
+GitHub Actions (daily cron)  ──run connectors──▶  normalize (DuckDB)
         │                                                │
         │  commit public/aggregates/*.json               ├─▶ data/lake/**.parquet
         ▼  (triggers Vercel redeploy)                     ▼   (site-level, optional → Cloudflare R2)
@@ -118,7 +118,7 @@ previous files.
 2. Import it on Vercel (framework auto-detected as Next.js; no env vars required for MVP).
    The committed `public/aggregates/*.json` is all the dashboard needs.
 3. Enable the **Ingest** GitHub Action (Actions tab). It refreshes the wastewater and
-   clinical aggregates weekly and commits them back, which triggers a Vercel redeploy. No Vercel cron needed.
+   clinical aggregates daily and commits them back, which triggers a Vercel redeploy. No Vercel cron needed.
 
 ### Optional: Cloudflare R2 (site-level Parquet)
 
