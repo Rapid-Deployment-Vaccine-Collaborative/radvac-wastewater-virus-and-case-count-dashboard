@@ -58,7 +58,7 @@ export function parseWastewaterQuery(params: SearchParams): WastewaterView {
       region && sep > 0 && sep < region.length - 1
         ? { country: region.slice(0, sep).toUpperCase(), admin1: region.slice(sep + 1) }
         : null,
-    seasonalCountry: country && /^[A-Z]{2}$/.test(country) ? country : d.seasonalCountry,
+    seasonalCountry: country && /^[A-Z]{2}(-[A-Z0-9]{1,3})?$/.test(country) ? country : d.seasonalCountry,
     logScale: one(params.log) === "1",
   };
 }

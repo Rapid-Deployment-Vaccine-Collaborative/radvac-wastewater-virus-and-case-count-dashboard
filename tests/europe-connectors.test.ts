@@ -10,6 +10,7 @@ import { sciensanoSelect } from "../ingestion/connectors/sciensano-be";
 import { bagSelect, baselSelect } from "../ingestion/connectors/bag-ch";
 import { DK_NATIONAL, DK_REGIONS, parseSsiArchive, ssiSelect } from "../ingestion/connectors/ssi-dk";
 import { SE_PLANTS, findCsvLink, sluSelect } from "../ingestion/connectors/slu-se";
+import { CO_PLANTS, cdpheSelect, denverDate, parseFeatures, rowsToCsv } from "../ingestion/connectors/cdphe-co";
 import { unzip } from "../ingestion/lib/unzip";
 import { query } from "../ingestion/lib/duck";
 
@@ -198,4 +199,35 @@ test("SLU: copies/person/day, drops invalid/NA and other targets, keeps negative
     "https://www.pathogens.se/media/dashboard_data/data_2026-12-08_Dpu7nJW.csv",
   );
   assert.throws(() => findCsvLink("<p>no link</p>"));
+});
+
+// ---- Colorado (CDPHE ArcGIS) ------------------------------------------------------------
+test("CDPHE: Lab Phase 3 only, Denver calendar day, own US-CO series", async () => {
+  // 2026-12-03 00:00 in Denver (MST) = 07:00 UTC; summer dates are 06:00 UTC (MDT).
+  const dec3 = Date.UTC(2026, 11, 3, 7);
+  const jul1 = Date.UTC(2026, 6, 1, 6);
+  assert.equal(denverDate(dec3), "2026-12-03");
+  assert.equal(denverDate(jul1), "2026-07-01");
+  const at = (a: Record<string, unknown>) => ({ attributes: a });
+  const rows = parseFeatures([
+    at({ utility: "Boulder", pcr_target: "FLUBV", measure_date: dec3, viral_conc_raw_LP3: 54300, lab_phase: "Lab Phase 3" }),
+    at({ utility: "Boulder", pcr_target: "RSV", measure_date: jul1, viral_conc_raw_LP3: 600, lab_phase: "Lab Phase 3" }), // non-detect → 0
+    at({ utility: "Boulder", pcr_target: "RSV", measure_date: jul1, viral_conc_raw_LP2: 9, lab_phase: "Lab Phase 2" }), // old method
+    at({ utility: "Boulder", pcr_target: "WNV", measure_date: dec3, viral_conc_raw_LP3: 5, lab_phase: "Lab Phase 3" }), // not tracked
+    at({ utility: "Boulder", pcr_target: "FLUAV", measure_date: dec3, viral_conc_raw_LP3: null, lab_phase: "Lab Phase 3" }), // no value
+    at({ utility: "New, Town", pcr_target: "sars-cov-2", measure_date: dec3, viral_conc_raw_LP3: 7000, lab_phase: "Lab Phase 3" }),
+  ]);
+  assert.equal(rows.length, 3);
+  const f = await fixture({ co: rowsToCsv(rows) });
+  const out = await run(cdpheSelect("2026-12-09 00:00:00", f.co));
+  assert.deepEqual(
+    out.map((r) => [r.site_id, r.country, r.admin1, r.pathogen, r.d, r.value_raw]),
+    [
+      ["cdphe_co:boulder", "US-CO", "Boulder", "influenza_b", "2026-12-03", 54300],
+      ["cdphe_co:boulder", "US-CO", "Boulder", "rsv", "2026-07-01", 0],
+      ["cdphe_co:new_town", "US-CO", "Colorado", "sars_cov_2", "2026-12-03", 7000],
+    ],
+  );
+  assert.equal(out[0].lat, CO_PLANTS.Boulder.lat);
+  assert.equal(out[2].lat, null);
 });

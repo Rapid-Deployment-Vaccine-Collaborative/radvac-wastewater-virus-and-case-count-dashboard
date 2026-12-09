@@ -34,6 +34,9 @@ test("invalid wastewater params fall back to defaults", () => {
   );
   // admin1 may itself contain a colon; only the first one separates country.
   assert.deepEqual(parse("region=us:A:B").selection, { country: "US", admin1: "A:B" });
+  // Sub-national series shown as their own "country" (ISO 3166-2) round-trip too.
+  assert.equal(parse("country=US-CO").seasonalCountry, "US-CO");
+  assert.deepEqual(parse("region=US-CO:Boulder").selection, { country: "US-CO", admin1: "Boulder" });
 });
 
 test("clinical query omits defaults and includes range and overlay", () => {

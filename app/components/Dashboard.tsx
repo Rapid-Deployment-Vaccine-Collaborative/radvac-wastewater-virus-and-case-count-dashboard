@@ -36,6 +36,7 @@ const COUNTRY_COLORS: Record<string, string> = {
   LI: "#d6d3d1",
   DK: "#e11d48",
   SE: "#facc15",
+  "US-CO": "#14b8a6",
   AU: "#c084fc",
 };
 const COUNTRY_NAMES: Record<string, string> = {
@@ -50,6 +51,7 @@ const COUNTRY_NAMES: Record<string, string> = {
   LI: "Liechtenstein",
   DK: "Denmark",
   SE: "Sweden",
+  "US-CO": "Colorado (CDPHE)",
   AU: "Australia",
 };
 
@@ -197,7 +199,7 @@ export default function Dashboard({ initial = WASTEWATER_DEFAULTS }: { initial?:
           setSeasonalCountry(sel.country);
         }} />
         <div className="legend">
-          <div>Within-site activity level</div>
+          <div>Within-site activity level, latest week</div>
           <div className="bar" />
           <div className="ends">
             <span>low</span>
@@ -235,7 +237,9 @@ export default function Dashboard({ initial = WASTEWATER_DEFAULTS }: { initial?:
 
         {selectedMarker && (
           <p className="trend-meta">
-            {selectedMarker.admin1}: latest sample {selectedMarker.latest_date}
+            {selectedMarker.admin1}: week of {selectedMarker.week}, activity {selectedMarker.value}{" "}
+            ({selectedMarker.n_sites_week} of {selectedMarker.n_sites} sites reporting) · 28-day avg{" "}
+            {selectedMarker.value_28d} · latest sample {selectedMarker.latest_date}
             {isStale(selectedMarker.latest_date) ? " · Stale — over 90 days old" : ""}
           </p>
         )}

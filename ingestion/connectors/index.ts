@@ -9,8 +9,9 @@ import { sciensanoBe } from "./sciensano-be";
 import { bagCh } from "./bag-ch";
 import { ssiDk } from "./ssi-dk";
 import { sluSe } from "./slu-se";
+import { cdpheCo } from "./cdphe-co";
 
-export const CONNECTORS: Connector[] = [cdcNwss, canada, esrNz, rivmNl, sumeauFr, amelagDe, sciensanoBe, bagCh, ssiDk, sluSe];
+export const CONNECTORS: Connector[] = [cdcNwss, canada, esrNz, rivmNl, sumeauFr, amelagDe, sciensanoBe, bagCh, ssiDk, sluSe, cdpheCo];
 
 export const CONNECTOR_BY_ID: Record<string, Connector> = Object.fromEntries(
   CONNECTORS.map((c) => [c.id, c]),

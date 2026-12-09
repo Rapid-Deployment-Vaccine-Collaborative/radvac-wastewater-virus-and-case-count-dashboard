@@ -12,7 +12,7 @@ export interface SourceManifest {
   /** Wastewater (default) or clinical (CDC/HHS healthcare surveillance, /clinical page). */
   kind?: "wastewater" | "clinical";
   name: string;
-  country: string; // ISO alpha-2, or "EU"/"GLOBAL"
+  country: string; // ISO alpha-2, ISO 3166-2 for a sub-national series shown on its own (e.g. "US-CO"), or "EU"/"GLOBAL"
   region_label: string; // human description of coverage
   pathogens: (Pathogen | ClinicalPathogen)[]; // what we currently ingest from this source
   earliest: string; // earliest data date we expect (YYYY-MM or YYYY-MM-DD)
@@ -164,6 +164,20 @@ export const SOURCES: SourceManifest[] = [
     access: "csv",
     license: "CC BY 4.0",
     homepage: "https://www.pathogens.se/dashboards/slu-wastewater/",
+    tier: "A",
+    implemented: true,
+  },
+  {
+    id: "cdphe_co",
+    name: "Colorado Department of Public Health and Environment (CDPHE) — Wastewater Surveillance",
+    country: "US-CO",
+    region_label:
+      "Colorado — ~22 sentinel utilities, updated twice weekly; shown as its own line (CDC NWSS already counts these plants in the US line)",
+    pathogens: ["sars_cov_2", "influenza_a", "influenza_b", "rsv"],
+    earliest: "2024-09",
+    access: "api",
+    license: "No restrictions on use or dissemination (CDPHE Open Data)",
+    homepage: "https://cdphe.colorado.gov/dcphr/wastewater",
     tier: "A",
     implemented: true,
   },
