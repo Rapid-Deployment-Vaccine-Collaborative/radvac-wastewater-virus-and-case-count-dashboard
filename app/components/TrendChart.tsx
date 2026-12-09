@@ -105,6 +105,12 @@ export default function TrendChart({
       width: el.clientWidth || 600,
       height: 320,
       scales,
+      // Dates are calendar days stored as UTC midnight: show them in UTC, otherwise viewers
+      // west of Greenwich see the previous evening (e.g. week of Nov 30 as "Nov 29 7:00pm").
+      tzDate: (ts) => {
+        const d = new Date(ts * 1000);
+        return new Date(d.getTime() + d.getTimezoneOffset() * 60_000);
+      },
       legend: {
         show: true,
         // Filled marker = checked box; CSS draws the check mark and empties it when off.
@@ -122,7 +128,11 @@ export default function TrendChart({
         ],
       },
       series: [
-        { label: "Week" },
+        {
+          label: "Week",
+          value: (_u: uPlot, v: number | null) =>
+            v == null ? "--" : new Date(v * 1000).toISOString().slice(0, 10),
+        },
         ...series.map((s) => ({
           label: s.label,
           stroke: s.color,
