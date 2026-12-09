@@ -20,7 +20,8 @@ SARS-CoV-2 + influenza A), Canada Health Infobase (2020-10→), ESR New Zealand
 SARS-CoV-2, influenza A/B and RSV), Sciensano Belgium (2020-06→, ~45 treatment plants, SARS-CoV-2,
 influenza A/B and RSV), the Swiss BAG/Eawag program (2022-02→, 10 plants plus Liechtenstein's, same four
 viruses) with the Basel-Stadt cantonal series, and SSI Denmark (2022-01→, 5 regional SARS-CoV-2
-averages plus national influenza A; SSI publishes no per-plant data). More connectors (EU4S and
+averages plus national influenza A; SSI publishes no per-plant data), and SLU Sweden (2023-09→,
+~19 treatment plants, SARS-CoV-2, influenza A/B and RSV, via the Swedish Pathogens Portal). More connectors (EU4S and
 historical archives) are tracked in the project plan.
 Queensland Health's dataset was evaluated and is not ingested: it publishes only
 detect / non-detect results and the program closed in September 2022.
@@ -154,7 +155,7 @@ Use Node 20–22 locally (`nvm use`, an `.nvmrc` is provided) to build for produ
 ## Data sources & licensing
 
 All current sources are public domain or openly licensed (CDC: U.S. public domain;
-Canada: Open Government Licence; ESR NZ: open; RIVM NL: CC BY 4.0; SUM'Eau FR: Licence Ouverte 2.0; RKI AMELAG DE: CC BY 4.0; Sciensano BE: CC BY-NC-SA 4.0, non-commercial; BAG CH: open use with attribution; Basel-Stadt: CC BY 4.0; SSI DK: open with attribution). Every value links back to its source on
+Canada: Open Government Licence; ESR NZ: open; RIVM NL: CC BY 4.0; SUM'Eau FR: Licence Ouverte 2.0; RKI AMELAG DE: CC BY 4.0; Sciensano BE: CC BY-NC-SA 4.0, non-commercial; BAG CH: open use with attribution; Basel-Stadt: CC BY 4.0; SSI DK: open with attribution; SLU SE: CC BY 4.0). Every value links back to its source on
 the [sources page](/sources). Attribution is preserved per source license.
 
 See the full source inventory and roadmap in the project plan.

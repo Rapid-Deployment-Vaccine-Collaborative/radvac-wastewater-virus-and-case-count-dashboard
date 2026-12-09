@@ -9,6 +9,7 @@ import { CANONICAL_COLUMNS } from "../ingestion/connectors/types";
 import { sciensanoSelect } from "../ingestion/connectors/sciensano-be";
 import { bagSelect, baselSelect } from "../ingestion/connectors/bag-ch";
 import { DK_NATIONAL, DK_REGIONS, parseSsiArchive, ssiSelect } from "../ingestion/connectors/ssi-dk";
+import { SE_PLANTS, findCsvLink, sluSelect } from "../ingestion/connectors/slu-se";
 import { unzip } from "../ingestion/lib/unzip";
 import { query } from "../ingestion/lib/duck";
 
@@ -165,4 +166,36 @@ test("SSI: reads regional SARS-CoV-2 and national flu A out of the weekly zip", 
     [DK_NATIONAL.admin1, "influenza_a", DK_NATIONAL.lat],
     ["Region Zealand", "sars_cov_2", DK_REGIONS["Region Zealand"].lat],
   ]);
+});
+
+// ---- Sweden (SLU via pathogens.se) ------------------------------------------------------
+test("SLU: copies/person/day, drops invalid/NA and other targets, keeps negatives as 0", async () => {
+  const head = "target,sample,sampling_date,city,inhabitants,copies_l,copies_day_inhabitant,pmmov_normalised,category,flow";
+  const f = await fixture({
+    slu: [
+      head,
+      "SARS CoV-2,w48y26upp,2026-11-23,Uppsala,180000,52000,3.1e7,1.2,Positive sample,45000000",
+      "RSV,w48y26upp,2026-11-23,Uppsala,180000,0,0,0,Negative sample,45000000",
+      "Influenza A virus,w48y26upp,2026-11-23,Uppsala,180000,NA,NA,NA,Invalid sample,45000000", // dropped
+      "Influenza B virus,w48y26lul,2026-11-23,Lulea,77000,800,NA,0.1,Positive sample,NA", // no flow → dropped
+      "PMMoV,w48y26upp,2026-11-23,Uppsala,180000,9e6,5e9,1000,Positive sample,45000000", // not a target
+      "Norovirus GII,w48y26upp,2026-11-23,Uppsala,180000,9e4,5e6,10,Positive sample,45000000", // not a target
+      "Influenza A virus,w48y26new,2026-11-23,Newtown,1000,10,7,0.1,Positive sample,1", // unknown plant kept
+    ].join("\n"),
+  });
+  const rows = await run(sluSelect("2026-12-09 00:00:00", f.slu));
+  assert.deepEqual(
+    rows.map((r) => [r.site_id, r.country, r.admin1, r.pathogen, r.d, r.value_raw, r.population_served]),
+    [
+      ["slu_se:newtown", "SE", "Newtown", "influenza_a", "2026-11-23", 7, 1000],
+      ["slu_se:uppsala", "SE", "Uppsala", "rsv", "2026-11-23", 0, 180000],
+      ["slu_se:uppsala", "SE", "Uppsala", "sars_cov_2", "2026-11-23", 3.1e7, 180000],
+    ],
+  );
+  assert.equal(rows[1].lat, SE_PLANTS.Uppsala.lat);
+  assert.equal(
+    findCsvLink('<a href="/media/dashboard_data/data_2026-12-08_Dpu7nJW.csv">'),
+    "https://www.pathogens.se/media/dashboard_data/data_2026-12-08_Dpu7nJW.csv",
+  );
+  assert.throws(() => findCsvLink("<p>no link</p>"));
 });

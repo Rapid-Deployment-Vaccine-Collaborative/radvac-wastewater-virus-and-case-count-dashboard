@@ -22,6 +22,7 @@ const COUNTRY_NAMES: Record<string, string> = {
   CH: "Switzerland",
   LI: "Liechtenstein",
   DK: "Denmark",
+  SE: "Sweden",
   AU: "Australia",
 };
 
