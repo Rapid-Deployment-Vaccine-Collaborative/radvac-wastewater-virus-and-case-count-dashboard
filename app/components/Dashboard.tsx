@@ -213,7 +213,7 @@ export default function Dashboard({ initial = WASTEWATER_DEFAULTS }: { initial?:
             <span>high</span>
           </div>
           <div style={{ marginTop: 4, color: "var(--muted)" }}>
-            marker size = # sites
+            marker size = # sites reporting (last 28 days)
             <div>Gray = latest sample over 90 days old</div>
           </div>
         </div>
