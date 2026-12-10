@@ -18,6 +18,8 @@ export interface WastewaterView {
   selection: { country: string; admin1: string } | null;
   seasonalCountry: string;
   logScale: boolean;
+  /** Countries ticked in the national trends legend (sorted). */
+  countries: string[];
 }
 
 export const WASTEWATER_DEFAULTS: WastewaterView = {
@@ -27,7 +29,11 @@ export const WASTEWATER_DEFAULTS: WastewaterView = {
   selection: null,
   seasonalCountry: "US",
   logScale: false,
+  countries: ["US"],
 };
+
+const COUNTRY_CODE = /^[A-Z]{2}(-[A-Z0-9]{1,3})?$/;
+const sameList = (a: string[], b: string[]) => a.join(",") === b.join(",");
 
 export function wastewaterQuery(v: WastewaterView): string {
   const d = WASTEWATER_DEFAULTS;
@@ -38,8 +44,10 @@ export function wastewaterQuery(v: WastewaterView): string {
   if (v.selection) qs.set("region", `${v.selection.country}:${v.selection.admin1}`);
   if (v.seasonalCountry !== d.seasonalCountry) qs.set("country", v.seasonalCountry);
   if (v.logScale) qs.set("log", "1");
-  // Colons are valid in a query string; keep region=US:CA readable.
-  return qs.toString().replace(/%3A/gi, ":");
+  const countries = [...v.countries].sort();
+  if (!sameList(countries, d.countries)) qs.set("countries", countries.join(","));
+  // Colons and commas are valid in a query string; keep region=US:CA, countries=SE,US readable.
+  return qs.toString().replace(/%3A/gi, ":").replace(/%2C/gi, ",");
 }
 
 export function parseWastewaterQuery(params: SearchParams): WastewaterView {
@@ -48,6 +56,8 @@ export function parseWastewaterQuery(params: SearchParams): WastewaterView {
   const region = one(params.region);
   const sep = region?.indexOf(":") ?? -1;
   const country = one(params.country)?.toUpperCase();
+  // Present but empty (countries=) means every country was unticked.
+  const countries = one(params.countries);
   return {
     view: one(params.view) === "seasonal" ? "seasonal" : d.view,
     pathogen: (PATHOGENS as readonly string[]).includes(pathogen ?? "")
@@ -58,8 +68,12 @@ export function parseWastewaterQuery(params: SearchParams): WastewaterView {
       region && sep > 0 && sep < region.length - 1
         ? { country: region.slice(0, sep).toUpperCase(), admin1: region.slice(sep + 1) }
         : null,
-    seasonalCountry: country && /^[A-Z]{2}(-[A-Z0-9]{1,3})?$/.test(country) ? country : d.seasonalCountry,
+    seasonalCountry: country && COUNTRY_CODE.test(country) ? country : d.seasonalCountry,
     logScale: one(params.log) === "1",
+    countries:
+      countries === undefined
+        ? d.countries
+        : [...new Set(countries.toUpperCase().split(",").filter((c) => COUNTRY_CODE.test(c)))].sort(),
   };
 }
 

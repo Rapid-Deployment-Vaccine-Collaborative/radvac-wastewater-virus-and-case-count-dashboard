@@ -17,6 +17,7 @@ test("wastewater view round-trips through the URL", () => {
     selection: { country: "NZ", admin1: "Hawke's Bay" },
     seasonalCountry: "CA",
     logScale: true,
+    countries: ["DK", "NZ", "US"],
   };
   assert.deepEqual(parse(wastewaterQuery(view)), view);
   assert.match(wastewaterQuery(view), /region=NZ:Hawke%27s\+Bay/);
@@ -49,4 +50,17 @@ test("clinical query omits defaults and includes range and overlay", () => {
     clinicalQuery({ ...base, map: "county", range: "all", overlay: true }),
     "pathogen=influenza&metric=ed_visits_pct&state=CA&map=county&range=all&overlay=1",
   );
+});
+
+test("trend countries ticked in the legend round-trip through the URL", () => {
+  const view = { ...WASTEWATER_DEFAULTS, countries: ["US-CO", "SE", "US"] };
+  const qs = wastewaterQuery(view);
+  assert.equal(qs, "pathogen=sars_cov_2&countries=SE,US,US-CO");
+  assert.deepEqual(parse(qs).countries, ["SE", "US", "US-CO"]);
+  // Default (US only) is omitted; unticking everything is kept as an empty list.
+  assert.doesNotMatch(wastewaterQuery(WASTEWATER_DEFAULTS), /countries/);
+  assert.equal(wastewaterQuery({ ...WASTEWATER_DEFAULTS, countries: [] }), "pathogen=sars_cov_2&countries=");
+  assert.deepEqual(parse("countries=").countries, []);
+  // Lower case is accepted; junk and duplicates are dropped.
+  assert.deepEqual(parse("countries=se,bogus!,SE,nl").countries, ["NL", "SE"]);
 });

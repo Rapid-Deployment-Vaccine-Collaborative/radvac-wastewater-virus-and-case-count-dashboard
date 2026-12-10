@@ -12,6 +12,7 @@ export interface TrendSeries {
   color: string;
   data: [string, number][]; // [weekISO, value]
   show?: boolean; // initial visibility; toggle via the legend checkbox
+  id?: string; // reported to onVisibilityChange (e.g. a country code)
   unit?: string; // source unit, used for the y axis in "units" mode
 }
 
@@ -39,11 +40,14 @@ export default function TrendChart({
   series,
   mode = "activity",
   xLabel = "Week",
+  onVisibilityChange,
 }: {
   series: TrendSeries[];
   mode?: TrendYMode;
   /** Legend label for the date, e.g. "Week starting" — says which day of the week it is. */
   xLabel?: string;
+  /** Called after a legend toggle: ids of the shown series, and of every series with an id. */
+  onVisibilityChange?: (shownIds: string[], allIds: string[]) => void;
 }) {
   const ref = useRef<HTMLDivElement>(null);
   const plotRef = useRef<uPlot | null>(null);
@@ -51,6 +55,8 @@ export default function TrendChart({
   const visibility = useRef(new Map<string, boolean>());
   // In units mode the axes depend on which series are shown, so a toggle rebuilds the plot.
   const [visVersion, setVisVersion] = useState(0);
+  const onVisibilityRef = useRef(onVisibilityChange);
+  onVisibilityRef.current = onVisibilityChange;
 
   const data = useMemo(() => align(series), [series]);
   // Rebuild when the mode or set/labels/units of series changes (not on every data tick),
@@ -126,6 +132,11 @@ export default function TrendChart({
             u.series.forEach((s, i) => {
               if (i > 0) visibility.current.set(String(s.label), !!s.show);
             });
+            if (series.some((s) => s.id))
+              onVisibilityRef.current?.(
+                series.filter((s, i) => s.id && u.series[i + 1]?.show).map((s) => s.id!),
+                series.filter((s) => s.id).map((s) => s.id!),
+              );
             if (mode === "units") setVisVersion((v) => v + 1);
           },
         ],

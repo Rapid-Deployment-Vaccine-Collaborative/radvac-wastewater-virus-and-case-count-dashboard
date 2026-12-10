@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import { PATHOGEN_LABELS, PATHOGENS, type Pathogen } from "@shared/schema";
 import {
   loadCoverage,
@@ -55,9 +55,6 @@ const COUNTRY_NAMES: Record<string, string> = {
   AU: "Australia",
 };
 
-// Countries plotted on the national trends chart by default; others toggle on via the legend.
-const DEFAULT_TREND_COUNTRIES = new Set(["US"]);
-
 export default function Dashboard({ initial = WASTEWATER_DEFAULTS }: { initial?: WastewaterView }) {
   const [view, setView] = useState(initial.view);
   const [seasonalCountry, setSeasonalCountry] = useState(initial.seasonalCountry);
@@ -73,6 +70,15 @@ export default function Dashboard({ initial = WASTEWATER_DEFAULTS }: { initial?:
   const [trendsUnits, setTrendsUnits] = useState<TrendsUnits | null>(null);
   const [unitsError, setUnitsError] = useState<string | null>(null);
   const [selection, setSelection] = useState<RegionSelection | null>(initial.selection);
+  // Countries ticked in the national trends legend (default US only); kept in the URL.
+  const [trendCountries, setTrendCountries] = useState<string[]>(initial.countries);
+  // Countries without data for this pathogen aren't in the legend, so they keep their state.
+  const onTrendVisibility = useCallback((shown: string[], all: string[]) => {
+    setTrendCountries((prev) => {
+      const next = [...new Set([...prev.filter((c) => !all.includes(c)), ...shown])].sort();
+      return prev.join(",") === next.join(",") ? prev : next;
+    });
+  }, []);
 
   useEffect(() => {
     Promise.all([loadMeta(), loadRegions(), loadTrends(), loadCoverage()])
@@ -116,7 +122,7 @@ export default function Dashboard({ initial = WASTEWATER_DEFAULTS }: { initial?:
 
   // Keep the URL in sync with the view so it can be shared or bookmarked.
   const query = wastewaterQuery({
-    view, pathogen, yMode, selection, seasonalCountry, logScale,
+    view, pathogen, yMode, selection, seasonalCountry, logScale, countries: trendCountries,
   });
   useEffect(() => {
     window.history.replaceState(null, "", `?${query}`);
@@ -157,10 +163,11 @@ export default function Dashboard({ initial = WASTEWATER_DEFAULTS }: { initial?:
         label: COUNTRY_NAMES[c] ?? c,
         color: COUNTRY_COLORS[c] ?? "#94a3c4",
         data: data!,
-        show: DEFAULT_TREND_COUNTRIES.has(c),
+        show: trendCountries.includes(c),
+        id: c,
         unit: unitOf(c),
       }));
-  }, [selection, trends, trendsUnits, yMode, pathogen, meta]);
+  }, [selection, trends, trendsUnits, yMode, pathogen, meta, trendCountries]);
 
   const seriesUnits = [...new Set(series.map((s) => s.unit).filter(Boolean))];
 
@@ -289,7 +296,8 @@ export default function Dashboard({ initial = WASTEWATER_DEFAULTS }: { initial?:
         ) : yMode === "units" && !trendsUnits ? (
           <p className="muted" role="status">Loading source-unit trends…</p>
         ) : series.length ? (
-          <TrendChart series={series} mode={yMode} xLabel="Week starting (Mon)" />
+          <TrendChart series={series} mode={yMode} xLabel="Week starting (Mon)"
+            onVisibilityChange={onTrendVisibility} />
         ) : (
           <p className="muted">No trend data for this selection yet.</p>
         )}
