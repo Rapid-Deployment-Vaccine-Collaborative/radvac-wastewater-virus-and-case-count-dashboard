@@ -182,6 +182,20 @@ export const SOURCES: SourceManifest[] = [
     implemented: true,
   },
   {
+    id: "phs_scot",
+    name: "Public Health Scotland (PHS) — COVID-19 wastewater surveillance (with SEPA)",
+    country: "GB-SCT",
+    region_label: "Scotland — ~110 treatment works, weekly averages, SARS-CoV-2 only",
+    pathogens: ["sars_cov_2"],
+    earliest: "2020-05",
+    access: "ckan",
+    license: "UK Open Government Licence v3.0",
+    homepage:
+      "https://www.opendata.nhs.scot/dataset/viral-respiratory-diseases-including-influenza-and-covid-19-data-in-scotland",
+    tier: "A",
+    implemented: true,
+  },
+  {
     id: "qld_au",
     name: "Queensland Health — Wastewater Surveillance",
     country: "AU",

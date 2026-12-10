@@ -91,7 +91,7 @@ export default function UnitsPage() {
             </li>
             <li>
               <strong>Countries can&apos;t be compared.</strong> Canada, the US, New Zealand,
-              the Netherlands, France, Germany, Belgium, Switzerland, Denmark, Sweden and Colorado report different measures on different scales, so each line gets its own axis. Two
+              the Netherlands, France, Germany, Belgium, Switzerland, Denmark, Sweden, Scotland and Colorado report different measures on different scales, so each line gets its own axis. Two
               lines at the same height can mean completely different things, so compare shapes, not
               heights, across countries.
             </li>

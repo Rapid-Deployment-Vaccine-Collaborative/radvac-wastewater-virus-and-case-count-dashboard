@@ -11,6 +11,7 @@ import { bagSelect, baselSelect } from "../ingestion/connectors/bag-ch";
 import { DK_NATIONAL, DK_REGIONS, parseSsiArchive, ssiSelect } from "../ingestion/connectors/ssi-dk";
 import { SE_PLANTS, findCsvLink, sluSelect } from "../ingestion/connectors/slu-se";
 import { CO_PLANTS, cdpheSelect, denverDate, parseFeatures, rowsToCsv } from "../ingestion/connectors/cdphe-co";
+import { SCOT_PLANTS, phsSelect } from "../ingestion/connectors/phs-scot";
 import { unzip } from "../ingestion/lib/unzip";
 import { query } from "../ingestion/lib/duck";
 
@@ -230,4 +231,28 @@ test("CDPHE: Lab Phase 3 only, Denver calendar day, own US-CO series", async () 
   );
   assert.equal(out[0].lat, CO_PLANTS.Boulder.lat);
   assert.equal(out[2].lat, null);
+});
+
+// ---- Scotland (PHS open data) -----------------------------------------------------------
+test("PHS Scotland: Mgc/p/d → copies/person/day, Tuesday of the Sat–Fri week, drops NA", async () => {
+  const head = "Season,ISOyear,WeekBeginning,WeekEnding,WastewaterTreatmentWork,Average(Mgc),Average(Mgc)QF,PercentCoverage";
+  const f = await fixture({
+    phs: [
+      head,
+      "2026/27,2026,20261128,20261204,Seafield,38.5,,100",
+      "2026/27,2026,20261128,20261204,Perth,0,,100", // non-detect kept as 0
+      "2026/27,2026,20261128,20261204,Hawick,NA,:,0", // no sample → dropped
+      "2026/27,2026,20261128,20261204,New Works,2.5,,100", // unknown plant kept
+    ].join("\n"),
+  });
+  const rows = await run(phsSelect("2026-12-10 00:00:00", f.phs));
+  assert.deepEqual(
+    rows.map((r) => [r.site_id, r.country, r.admin1, r.pathogen, r.d, r.value_raw, r.population_served]),
+    [
+      ["phs_scot:new_works", "GB-SCT", "Scotland", "sars_cov_2", "2026-12-01", 2.5e6, null],
+      ["phs_scot:perth", "GB-SCT", "NHS Tayside", "sars_cov_2", "2026-12-01", 0, 50990],
+      ["phs_scot:seafield", "GB-SCT", "NHS Lothian", "sars_cov_2", "2026-12-01", 38.5e6, 605569],
+    ],
+  );
+  assert.equal(rows[2].lat, SCOT_PLANTS.Seafield.lat);
 });
