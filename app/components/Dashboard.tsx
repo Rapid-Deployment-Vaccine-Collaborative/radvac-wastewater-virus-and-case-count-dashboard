@@ -74,6 +74,7 @@ export default function Dashboard({ initial = WASTEWATER_DEFAULTS }: { initial?:
   const [selection, setSelection] = useState<RegionSelection | null>(initial.selection);
   // Countries ticked in the national trends legend (default US only); kept in the URL.
   const [trendCountries, setTrendCountries] = useState<string[]>(initial.countries);
+  const [time, setTime] = useState(initial.time);
   // Countries without data for this pathogen aren't in the legend, so they keep their state.
   const onTrendVisibility = useCallback((shown: string[], all: string[]) => {
     setTrendCountries((prev) => {
@@ -124,7 +125,7 @@ export default function Dashboard({ initial = WASTEWATER_DEFAULTS }: { initial?:
 
   // Keep the URL in sync with the view so it can be shared or bookmarked.
   const query = wastewaterQuery({
-    view, pathogen, yMode, selection, seasonalCountry, logScale, countries: trendCountries,
+    view, pathogen, yMode, selection, seasonalCountry, logScale, countries: trendCountries, time,
   });
   useEffect(() => {
     window.history.replaceState(null, "", `?${query}`);
@@ -299,7 +300,7 @@ export default function Dashboard({ initial = WASTEWATER_DEFAULTS }: { initial?:
           <p className="muted" role="status">Loading source-unit trends…</p>
         ) : series.length ? (
           <TrendChart series={series} mode={yMode} xLabel="Week starting (Mon)"
-            onVisibilityChange={onTrendVisibility} />
+            onVisibilityChange={onTrendVisibility} time={time} onTimeChange={setTime} />
         ) : (
           <p className="muted">No trend data for this selection yet.</p>
         )}

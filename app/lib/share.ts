@@ -2,6 +2,7 @@
 // Defaults are omitted to keep links short; unknown or invalid values fall back to defaults.
 
 import { PATHOGENS, type Pathogen } from "@shared/schema";
+import { isTimeWindow } from "./time-window";
 
 export type SearchParams = Record<string, string | string[] | undefined>;
 
@@ -20,6 +21,8 @@ export interface WastewaterView {
   logScale: boolean;
   /** Countries ticked in the national trends legend (sorted). */
   countries: string[];
+  /** Trends chart time window (see time-window.ts); "" = all data. */
+  time: string;
 }
 
 export const WASTEWATER_DEFAULTS: WastewaterView = {
@@ -30,6 +33,7 @@ export const WASTEWATER_DEFAULTS: WastewaterView = {
   seasonalCountry: "US",
   logScale: false,
   countries: ["US"],
+  time: "",
 };
 
 const COUNTRY_CODE = /^[A-Z]{2}(-[A-Z0-9]{1,3})?$/;
@@ -46,6 +50,7 @@ export function wastewaterQuery(v: WastewaterView): string {
   if (v.logScale) qs.set("log", "1");
   const countries = [...v.countries].sort();
   if (!sameList(countries, d.countries)) qs.set("countries", countries.join(","));
+  if (v.time) qs.set("time", v.time);
   // Colons and commas are valid in a query string; keep region=US:CA, countries=SE,US readable.
   return qs.toString().replace(/%3A/gi, ":").replace(/%2C/gi, ",");
 }
@@ -58,6 +63,7 @@ export function parseWastewaterQuery(params: SearchParams): WastewaterView {
   const country = one(params.country)?.toUpperCase();
   // Present but empty (countries=) means every country was unticked.
   const countries = one(params.countries);
+  const time = one(params.time) ?? "";
   return {
     view: one(params.view) === "seasonal" ? "seasonal" : d.view,
     pathogen: (PATHOGENS as readonly string[]).includes(pathogen ?? "")
@@ -70,6 +76,7 @@ export function parseWastewaterQuery(params: SearchParams): WastewaterView {
         : null,
     seasonalCountry: country && COUNTRY_CODE.test(country) ? country : d.seasonalCountry,
     logScale: one(params.log) === "1",
+    time: isTimeWindow(time) ? time : d.time,
     countries:
       countries === undefined
         ? d.countries

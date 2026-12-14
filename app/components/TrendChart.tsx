@@ -1,9 +1,10 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { type CSSProperties, useEffect, useMemo, useRef, useState } from "react";
 import type uPlot from "uplot";
 import "uplot/dist/uPlot.min.css";
 import { fmtCount } from "../lib/format";
+import { TIME_PRESETS, resolveTimeWindow, timeWindowFrom } from "../lib/time-window";
 
 export type TrendYMode = "activity" | "units";
 
@@ -41,6 +42,9 @@ export default function TrendChart({
   mode = "activity",
   xLabel = "Week",
   onVisibilityChange,
+  time: timeProp,
+  onTimeChange,
+  presets = true,
 }: {
   series: TrendSeries[];
   mode?: TrendYMode;
@@ -48,6 +52,11 @@ export default function TrendChart({
   xLabel?: string;
   /** Called after a legend toggle: ids of the shown series, and of every series with an id. */
   onVisibilityChange?: (shownIds: string[], allIds: string[]) => void;
+  /** Visible time window (see lib/time-window); uncontrolled when omitted. */
+  time?: string;
+  onTimeChange?: (time: string) => void;
+  /** Show the 6M / 1Y / 2Y / All buttons above the slider. */
+  presets?: boolean;
 }) {
   const ref = useRef<HTMLDivElement>(null);
   const plotRef = useRef<uPlot | null>(null);
@@ -59,6 +68,22 @@ export default function TrendChart({
   onVisibilityRef.current = onVisibilityChange;
 
   const data = useMemo(() => align(series), [series]);
+
+  // Time window: controlled by the page when it passes `time`, otherwise local.
+  const [localTime, setLocalTime] = useState("");
+  const time = timeProp ?? localTime;
+  const setTime = (t: string) => (onTimeChange ? onTimeChange(t) : setLocalTime(t));
+  const setTimeRef = useRef(setTime);
+  setTimeRef.current = setTime;
+  const xs = data[0] as number[];
+  const [winMin, winMax] = xs.length ? resolveTimeWindow(time, xs) : [0, 0];
+  const windowRef = useRef<[number, number]>([winMin, winMax]);
+  windowRef.current = [winMin, winMax];
+  const applyWindow = (plot: uPlot | null) => {
+    if (!plot || !xs.length) return;
+    const [min, max] = windowRef.current;
+    if (plot.scales.x.min !== min || plot.scales.x.max !== max) plot.setScale("x", { min, max });
+  };
   // Rebuild when the mode or set/labels/units of series changes (not on every data tick),
   // and on legend toggles in units mode.
   const rebuildKey = [
@@ -127,6 +152,22 @@ export default function TrendChart({
       },
       axes: [{ ...AXIS, grid: GRID }, ...yAxes],
       hooks: {
+        // Drag-to-zoom on the plot moves the slider too.
+        setSelect: [
+          (u) => {
+            if (u.select.width < 2) return;
+            const x = u.data[0] as number[];
+            const min = u.posToVal(u.select.left, "x");
+            const max = u.posToVal(u.select.left + u.select.width, "x");
+            setTimeRef.current(timeWindowFrom(min, max, x));
+          },
+        ],
+        ready: [
+          (u) => {
+            // Double-click resets to all data.
+            u.over.addEventListener("dblclick", () => setTimeRef.current(""));
+          },
+        ],
         setSeries: [
           (u) => {
             u.series.forEach((s, i) => {
@@ -166,6 +207,7 @@ export default function TrendChart({
       if (cancelled || !el.isConnected) return;
       plot = new UPlot(opts, data, el);
       plotRef.current = plot;
+      applyWindow(plot);
       ro = new ResizeObserver(() => {
         plot?.setSize({ width: el.clientWidth, height: 320 });
       });
@@ -184,7 +226,49 @@ export default function TrendChart({
   // Update data in place when values change without a full rebuild.
   useEffect(() => {
     plotRef.current?.setData(data);
+    applyWindow(plotRef.current);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [data]);
 
-  return <div ref={ref} className="trend-chart" style={{ width: "100%" }} />;
+  // Move the plot to the window whenever it changes.
+  useEffect(() => {
+    applyWindow(plotRef.current);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [winMin, winMax]);
+
+  // Slider handles snap to the data's dates (weeks).
+  const n = xs.length;
+  let lo = 0;
+  while (lo < n - 1 && xs[lo] < winMin) lo++;
+  let hi = n - 1;
+  while (hi > lo && xs[hi] > winMax) hi--;
+  const fmt = (s: number | undefined) => (s == null ? "" : new Date(s * 1000).toISOString().slice(0, 10));
+  const setIdx = (a: number, b: number) => setTime(timeWindowFrom(xs[a], xs[b], xs));
+
+  return (
+    <div className="trend-chart-wrap">
+      {n > 1 && (
+        <div className="time-window" role="group" aria-label="Time range">
+          {presets && TIME_PRESETS.map((p) => (
+            <button key={p.id || "all"} className={`chip ${time === p.id ? "active" : ""}`}
+              aria-pressed={time === p.id} onClick={() => setTime(p.id)}>
+              {p.label}
+            </button>
+          ))}
+          <div className="range-slider" style={{
+            "--lo": `${(lo / (n - 1)) * 100}%`, "--hi": `${(hi / (n - 1)) * 100}%`,
+          } as CSSProperties}>
+            <input type="range" min={0} max={n - 1} value={lo} aria-label="Start date"
+              onChange={(e) => setIdx(Math.min(+e.target.value, hi - 1), hi)} />
+            <input type="range" min={0} max={n - 1} value={hi} aria-label="End date"
+              onChange={(e) => setIdx(lo, Math.max(+e.target.value, lo + 1))} />
+          </div>
+          <span className="time-window-label">
+            {fmt(xs[lo])} → {fmt(xs[hi])}
+          </span>
+        </div>
+      )}
+      <div ref={ref} className="trend-chart" style={{ width: "100%" }} />
+    </div>
+  );
 }

@@ -18,6 +18,7 @@ test("wastewater view round-trips through the URL", () => {
     seasonalCountry: "CA",
     logScale: true,
     countries: ["DK", "NZ", "US"],
+    time: "2025-01-06..2026-03-02",
   };
   assert.deepEqual(parse(wastewaterQuery(view)), view);
   assert.match(wastewaterQuery(view), /region=NZ:Hawke%27s\+Bay/);
@@ -63,4 +64,12 @@ test("trend countries ticked in the legend round-trip through the URL", () => {
   assert.deepEqual(parse("countries=").countries, []);
   // Lower case is accepted; junk and duplicates are dropped.
   assert.deepEqual(parse("countries=se,bogus!,SE,nl").countries, ["NL", "SE"]);
+});
+
+test("trend time window: presets, fixed and open-ended ranges, junk rejected", () => {
+  assert.equal(parse("time=1y").time, "1y");
+  assert.equal(parse("time=2025-01-06..").time, "2025-01-06..");
+  assert.equal(wastewaterQuery({ ...WASTEWATER_DEFAULTS, time: "6m" }), "pathogen=sars_cov_2&time=6m");
+  for (const bad of ["5y", "2025-01-06", "2026-03-02..2025-01-06", "x..y", "2025-01-06..2026-03-02..x"])
+    assert.equal(parse(`time=${bad}`).time, "", bad);
 });
