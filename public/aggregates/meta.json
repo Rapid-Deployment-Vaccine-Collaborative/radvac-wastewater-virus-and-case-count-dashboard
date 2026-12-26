@@ -1,1 +1,1 @@
-{"total_rows":1306432,"pathogens":["influenza_b","sars_cov_2","measles","mpox","rsv","influenza_a"],"countries":["CA","BE","DK","US","NL","NZ","CH","LI","GB-SCT","SE","US-CO","FR","DE"],"generated_at":"2026-12-25T16:44:08.934Z"}
+{"total_rows":1306432,"pathogens":["sars_cov_2","influenza_b","influenza_a","measles","mpox","rsv"],"countries":["DK","FR","DE","SE","US-CO","US","NZ","NL","CH","LI","GB-SCT","BE","CA"],"generated_at":"2026-12-26T15:52:13.512Z"}
